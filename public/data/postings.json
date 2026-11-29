@@ -1,15 +1,7 @@
 {
- "updated_at": "2026-11-28T21:40:07+00:00",
+ "updated_at": "2026-11-29T02:57:46+00:00",
  "count": 5154,
  "sources": {
-  "list:SpeedyApply AI/ML": {
-   "ok": true,
-   "fetched": 664
-  },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 199
-  },
   "list:SpeedyApply US": {
    "ok": true,
    "fetched": 801
@@ -18,37 +10,45 @@
    "ok": true,
    "fetched": 80
   },
-  "greenhouse:faire": {
+  "list:SpeedyApply AI/ML": {
    "ok": true,
-   "fetched": 71
+   "fetched": 664
   },
-  "greenhouse:stripe": {
+  "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
-   "fetched": 771
+   "fetched": 199
   },
   "greenhouse:figma": {
    "ok": true,
    "fetched": 140
   },
-  "list:CSCareers (vanshb03)": {
+  "greenhouse:cloudflare": {
    "ok": true,
-   "fetched": 2474
+   "fetched": 532
+  },
+  "greenhouse:stripe": {
+   "ok": true,
+   "fetched": 771
+  },
+  "greenhouse:faire": {
+   "ok": true,
+   "fetched": 71
+  },
+  "greenhouse:dropbox": {
+   "ok": true,
+   "fetched": 51
   },
   "greenhouse:databricks": {
    "ok": true,
    "fetched": 889
   },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 532
-  },
   "greenhouse:samsara": {
    "ok": true,
-   "fetched": 299
+   "fetched": 298
   },
-  "greenhouse:dropbox": {
+  "greenhouse:affirm": {
    "ok": true,
-   "fetched": 51
+   "fetched": 218
   },
   "greenhouse:airbnb": {
    "ok": true,
@@ -56,59 +56,59 @@
   },
   "greenhouse:pinterest": {
    "ok": true,
-   "fetched": 165
-  },
-  "greenhouse:affirm": {
-   "ok": true,
-   "fetched": 218
+   "fetched": 164
   },
   "greenhouse:robinhood": {
    "ok": true,
    "fetched": 162
   },
-  "greenhouse:lyft": {
+  "greenhouse:coinbase": {
    "ok": true,
-   "fetched": 143
+   "fetched": 257
   },
-  "greenhouse:hootsuite": {
+  "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 16
+   "fetched": 2473
   },
   "greenhouse:instacart": {
    "ok": true,
    "fetched": 97
   },
-  "list:Simplify Summer 2027": {
+  "greenhouse:lyft": {
    "ok": true,
-   "fetched": 4661
+   "fetched": 143
   },
   "greenhouse:okta": {
    "ok": true,
    "fetched": 360
   },
-  "greenhouse:coinbase": {
+  "greenhouse:hootsuite": {
    "ok": true,
-   "fetched": 256
-  },
-  "greenhouse:scaleai": {
-   "ok": true,
-   "fetched": 158
+   "fetched": 16
   },
   "greenhouse:discord": {
    "ok": true,
    "fetched": 30
   },
-  "greenhouse:doordashusa": {
+  "greenhouse:reddit": {
    "ok": true,
-   "fetched": 401
+   "fetched": 149
+  },
+  "greenhouse:scaleai": {
+   "ok": true,
+   "fetched": 158
+  },
+  "greenhouse:duolingo": {
+   "ok": true,
+   "fetched": 54
   },
   "greenhouse:roblox": {
    "ok": true,
    "fetched": 257
   },
-  "greenhouse:reddit": {
+  "greenhouse:doordashusa": {
    "ok": true,
-   "fetched": 149
+   "fetched": 401
   },
   "greenhouse:anthropic": {
    "ok": true,
@@ -118,25 +118,21 @@
    "ok": true,
    "fetched": 107
   },
-  "greenhouse:duolingo": {
-   "ok": true,
-   "fetched": 54
-  },
   "greenhouse:brex": {
    "ok": true,
    "fetched": 266
-  },
-  "greenhouse:datadog": {
-   "ok": true,
-   "fetched": 392
   },
   "greenhouse:twitch": {
    "ok": true,
    "fetched": 54
   },
-  "greenhouse:mongodb": {
+  "greenhouse:datadog": {
    "ok": true,
-   "fetched": 424
+   "fetched": 392
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 4666
   },
   "greenhouse:gitlab": {
    "ok": true,
@@ -146,17 +142,29 @@
    "ok": true,
    "fetched": 349
   },
-  "ashby:linear": {
+  "greenhouse:mongodb": {
    "ok": true,
-   "fetched": 30
+   "fetched": 424
   },
   "greenhouse:elastic": {
    "ok": true,
    "fetched": 376
   },
+  "ashby:linear": {
+   "ok": true,
+   "fetched": 30
+  },
   "ashby:cohere": {
    "ok": true,
    "fetched": 121
+  },
+  "ashby:wealthsimple": {
+   "ok": true,
+   "fetched": 36
+  },
+  "ashby:1password": {
+   "ok": true,
+   "fetched": 79
   },
   "ashby:notion": {
    "ok": true,
@@ -166,21 +174,13 @@
    "ok": true,
    "fetched": 183
   },
-  "ashby:snowflake": {
-   "ok": true,
-   "fetched": 380
-  },
-  "ashby:wealthsimple": {
-   "ok": true,
-   "fetched": 36
-  },
   "ashby:plaid": {
    "ok": true,
    "fetched": 144
   },
-  "ashby:1password": {
+  "ashby:snowflake": {
    "ok": true,
-   "fetched": 79
+   "fetched": 380
   },
   "ashby:openai": {
    "ok": true,
@@ -190,6 +190,10 @@
    "ok": true,
    "fetched": 100
   },
+  "workday:Capital One": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:RBC (students)": {
    "ok": true,
    "fetched": 39
@@ -198,19 +202,15 @@
    "ok": true,
    "fetched": 41
   },
-  "workday:Capital One": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
   },
-  "workday:Clio": {
-   "ok": true,
-   "fetched": 170
-  },
   "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
@@ -218,15 +218,15 @@
    "ok": true,
    "fetched": 8
   },
-  "workday:Motorola Solutions": {
+  "workday:Clio": {
+   "ok": true,
+   "fetched": 170
+  },
+  "workday:NVIDIA": {
    "ok": true,
    "fetched": 200
   },
   "workday:RBC": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:NVIDIA": {
    "ok": true,
    "fetched": 200
   },
@@ -238,6 +238,10 @@
    "ok": true,
    "fetched": 126
   },
+  "workday:Intel": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:TD Bank": {
    "ok": true,
    "fetched": 200
@@ -245,13 +249,27 @@
   "workday:BMO": {
    "ok": true,
    "fetched": 200
-  },
-  "workday:Intel": {
-   "ok": true,
-   "fetched": 200
   }
  },
  "postings": [
+  {
+   "id": "8834a5409c15",
+   "company": "General Dynamics Mission Systems",
+   "title": "Electrical Design Engineer-Hardware Intern",
+   "locations": [
+    "Pittsfield, MA"
+   ],
+   "url": "https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-11-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-11-28"
+  },
   {
    "id": "d1d0127a5902",
    "company": "Home Depot",
@@ -267,6 +285,26 @@
    "pay": null,
    "regions": [
     "Canada"
+   ],
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "c617f2a63e22",
+   "company": "ManTech",
+   "title": "C++ Developer Intern",
+   "locations": [
+    "Lexington Park, MD"
+   ],
+   "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-25",
+   "pay": null,
+   "regions": [
+    "US"
    ],
    "first_seen": "2026-11-28"
   },
@@ -681,28 +719,6 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "e6b2de8972a7",
-   "company": "Tyler Technologies",
-   "title": "Software Development Intern - Summer 2027",
-   "locations": [
-    "Yarmouth, ME",
-    "Orono, ME",
-    "Falmouth, ME"
-   ],
-   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-28"
-  },
-  {
    "id": "6bc6520ebeac",
    "company": "Texas Instruments",
    "title": "Information Technology Intern - Data Engineering",
@@ -991,13 +1007,13 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "c75c43c3e6a5",
+   "id": "86a3301d89a6",
    "company": "Samsara",
    "title": "Account Development Representative Intern - Atlanta",
    "locations": [
     "Atlanta, Georgia, United States"
    ],
-   "url": "https://www.samsara.com/company/careers/roles/8325373?gh_jid=8325373",
+   "url": "https://www.samsara.com/company/careers/roles/8325057?gh_jid=8325057",
    "source": "Greenhouse",
    "category": "Other",
    "terms": [],
@@ -1009,13 +1025,13 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "8657d5b1c947",
+   "id": "bb117e8c264a",
    "company": "Samsara",
    "title": "Account Development Representative Intern - Phoenix",
    "locations": [
     "Phoenix, Arizona, United States"
    ],
-   "url": "https://www.samsara.com/company/careers/roles/8319784?gh_jid=8319784",
+   "url": "https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371",
    "source": "Greenhouse",
    "category": "Other",
    "terms": [],
@@ -7395,6 +7411,24 @@
    "first_seen": "2026-11-26"
   },
   {
+   "id": "d13c1cab20e5",
+   "company": "Amazon",
+   "title": "Associate Delivery Consultant Intern – AIML, AWS Professional Services",
+   "locations": [
+    "Toronto, Ontario, CAN"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10601560/associate-delivery-consultant-intern-aiml-aws-professional-services",
+   "source": "Amazon",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-10",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-11-26"
+  },
+  {
    "id": "f838ee898c65",
    "company": "Zoox",
    "title": "AI Engineering Intern - Operational Safety - Summer 2027",
@@ -7411,24 +7445,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "d13c1cab20e5",
-   "company": "Amazon",
-   "title": "Associate Delivery Consultant Intern – AIML, AWS Professional Services",
-   "locations": [
-    "Toronto, Ontario, CAN"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10601560/associate-delivery-consultant-intern-aiml-aws-professional-services",
-   "source": "Amazon",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-06",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-11-26"
   },
@@ -9646,24 +9662,6 @@
    "pay": null,
    "regions": [
     "Canada"
-   ],
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "76ec494be531",
-   "company": "Bosch Group",
-   "title": "Internship in AI-Driven Innovation Management",
-   "locations": [
-    "Leinfelden-Echterdingen, BW, DE"
-   ],
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163456519",
-   "source": "SmartRecruiters",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-24",
-   "pay": null,
-   "regions": [
-    "US"
    ],
    "first_seen": "2026-11-24"
   },
