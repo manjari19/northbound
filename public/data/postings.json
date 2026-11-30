@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-11-29T20:23:07+00:00",
- "count": 5130,
+ "updated_at": "2026-11-30T02:09:49+00:00",
+ "count": 5125,
  "sources": {
+  "list:SpeedyApply AI/ML": {
+   "ok": true,
+   "fetched": 660
+  },
+  "list:Canadian Tech Internships (negarprh)": {
+   "ok": true,
+   "fetched": 196
+  },
+  "list:SpeedyApply International": {
+   "ok": true,
+   "fetched": 80
+  },
+  "list:SpeedyApply US": {
+   "ok": true,
+   "fetched": 794
+  },
+  "greenhouse:figma": {
+   "ok": true,
+   "fetched": 140
+  },
   "greenhouse:stripe": {
    "ok": true,
    "fetched": 771
   },
   "greenhouse:databricks": {
    "ok": true,
-   "fetched": 889
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 532
-  },
-  "greenhouse:figma": {
-   "ok": true,
-   "fetched": 140
-  },
-  "list:SpeedyApply International": {
-   "ok": true,
-   "fetched": 80
-  },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 199
-  },
-  "greenhouse:faire": {
-   "ok": true,
-   "fetched": 71
-  },
-  "list:SpeedyApply US": {
-   "ok": true,
-   "fetched": 794
-  },
-  "greenhouse:samsara": {
-   "ok": true,
-   "fetched": 310
+   "fetched": 887
   },
   "greenhouse:dropbox": {
    "ok": true,
    "fetched": 51
   },
-  "list:SpeedyApply AI/ML": {
+  "greenhouse:samsara": {
    "ok": true,
-   "fetched": 660
+   "fetched": 312
+  },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 533
+  },
+  "greenhouse:faire": {
+   "ok": true,
+   "fetched": 71
   },
   "greenhouse:affirm": {
    "ok": true,
@@ -52,23 +52,15 @@
   },
   "greenhouse:airbnb": {
    "ok": true,
-   "fetched": 200
+   "fetched": 199
   },
   "greenhouse:pinterest": {
    "ok": true,
    "fetched": 164
   },
-  "greenhouse:coinbase": {
-   "ok": true,
-   "fetched": 257
-  },
-  "greenhouse:okta": {
-   "ok": true,
-   "fetched": 360
-  },
   "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 2471
+   "fetched": 2470
   },
   "greenhouse:lyft": {
    "ok": true,
@@ -78,25 +70,41 @@
    "ok": true,
    "fetched": 162
   },
+  "greenhouse:okta": {
+   "ok": true,
+   "fetched": 359
+  },
+  "greenhouse:coinbase": {
+   "ok": true,
+   "fetched": 257
+  },
   "greenhouse:instacart": {
    "ok": true,
    "fetched": 97
-  },
-  "greenhouse:discord": {
-   "ok": true,
-   "fetched": 30
   },
   "greenhouse:hootsuite": {
    "ok": true,
    "fetched": 16
   },
-  "greenhouse:reddit": {
+  "greenhouse:discord": {
    "ok": true,
-   "fetched": 149
+   "fetched": 30
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 634
   },
   "greenhouse:scaleai": {
    "ok": true,
    "fetched": 158
+  },
+  "greenhouse:reddit": {
+   "ok": true,
+   "fetched": 149
+  },
+  "greenhouse:doordashusa": {
+   "ok": true,
+   "fetched": 401
   },
   "greenhouse:roblox": {
    "ok": true,
@@ -106,65 +114,49 @@
    "ok": true,
    "fetched": 54
   },
-  "greenhouse:anthropic": {
+  "greenhouse:asana": {
    "ok": true,
-   "fetched": 634
-  },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 4656
+   "fetched": 107
   },
   "greenhouse:brex": {
    "ok": true,
    "fetched": 262
   },
-  "greenhouse:datadog": {
-   "ok": true,
-   "fetched": 392
-  },
-  "greenhouse:doordashusa": {
-   "ok": true,
-   "fetched": 401
-  },
-  "greenhouse:asana": {
-   "ok": true,
-   "fetched": 107
-  },
   "greenhouse:verkada": {
    "ok": true,
    "fetched": 349
-  },
-  "greenhouse:mongodb": {
-   "ok": true,
-   "fetched": 424
-  },
-  "greenhouse:twitch": {
-   "ok": true,
-   "fetched": 54
   },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 244
   },
+  "greenhouse:twitch": {
+   "ok": true,
+   "fetched": 54
+  },
+  "greenhouse:datadog": {
+   "ok": true,
+   "fetched": 392
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 4651
+  },
   "greenhouse:elastic": {
    "ok": true,
-   "fetched": 376
+   "fetched": 374
+  },
+  "greenhouse:mongodb": {
+   "ok": true,
+   "fetched": 424
   },
   "ashby:linear": {
    "ok": true,
    "fetched": 30
   },
-  "ashby:cohere": {
-   "ok": true,
-   "fetched": 122
-  },
   "ashby:notion": {
    "ok": true,
    "fetched": 174
-  },
-  "ashby:wealthsimple": {
-   "ok": true,
-   "fetched": 36
   },
   "ashby:ramp": {
    "ok": true,
@@ -174,13 +166,21 @@
    "ok": true,
    "fetched": 79
   },
-  "ashby:snowflake": {
+  "ashby:cohere": {
    "ok": true,
-   "fetched": 380
+   "fetched": 122
+  },
+  "ashby:wealthsimple": {
+   "ok": true,
+   "fetched": 36
   },
   "ashby:plaid": {
    "ok": true,
    "fetched": 144
+  },
+  "ashby:snowflake": {
+   "ok": true,
+   "fetched": 380
   },
   "ashby:openai": {
    "ok": true,
@@ -194,17 +194,21 @@
    "ok": true,
    "fetched": 35
   },
-  "workday:Capital One": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:SOTI": {
    "ok": true,
    "fetched": 41
   },
+  "workday:Capital One": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
+  },
+  "workday:Clio": {
+   "ok": true,
+   "fetched": 170
   },
   "workday:Salesforce": {
    "ok": true,
@@ -218,9 +222,9 @@
    "ok": true,
    "fetched": 9
   },
-  "workday:Clio": {
+  "workday:RBC": {
    "ok": true,
-   "fetched": 170
+   "fetched": 200
   },
   "workday:NVIDIA": {
    "ok": true,
@@ -230,15 +234,11 @@
    "ok": true,
    "fetched": 200
   },
-  "workday:RBC": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:Intel": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:TD Bank": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:BMO": {
    "ok": true,
    "fetched": 200
   },
@@ -246,7 +246,7 @@
    "ok": true,
    "fetched": 126
   },
-  "workday:BMO": {
+  "workday:Intel": {
    "ok": true,
    "fetched": 200
   }
@@ -600,6 +600,28 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "e6b2de8972a7",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-11-29"
+  },
+  {
    "id": "2a54e3ad9803",
    "company": "TTM Technologies",
    "title": "Software Engineer Intern",
@@ -849,13 +871,13 @@
    "first_seen": "2026-11-29"
   },
   {
-   "id": "cf4b762f7ff6",
+   "id": "bb117e8c264a",
    "company": "Samsara",
    "title": "Account Development Representative Intern - Phoenix",
    "locations": [
     "Phoenix, Arizona, United States"
    ],
-   "url": "https://www.samsara.com/company/careers/roles/8325056?gh_jid=8325056",
+   "url": "https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371",
    "source": "Greenhouse",
    "category": "Other",
    "terms": [],
@@ -6917,24 +6939,6 @@
    "url": "https://go.vansh.nyc/1Ku",
    "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-24",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ead95b205543",
-   "company": "PricewaterhouseCoopers (PwC)",
-   "title": "Software Engineering Intern, Tax Innovation Delivery Experience (TIDE)",
-   "locations": [
-    "United States"
-   ],
-   "url": "https://go.vansh.nyc/1L7",
-   "source": "CSCareers (vanshb03)",
-   "category": "Software",
    "terms": [],
    "posted": "2026-11-24",
    "pay": null,
@@ -27000,25 +27004,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "b9dec50521c9",
-   "company": "Cisco",
-   "title": "Software Engineer Full Stack / Backend I Co-op",
-   "locations": [
-    "San Jose, CA",
-    "Carlsbad, CA"
-   ],
-   "url": "https://go.vansh.nyc/gP",
-   "source": "CSCareers (vanshb03)",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-10-23",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "5684c2994c53",
    "company": "Multiply Labs",
    "title": "Software Intern",
@@ -46992,25 +46977,6 @@
    "first_seen": "2026-11-13"
   },
   {
-   "id": "3e26b343d498",
-   "company": "Trane Technologies",
-   "title": "Product Management Engineering Co-op",
-   "locations": [
-    "Pueblo, CO",
-    "Grand Rapids, MI"
-   ],
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-10435",
-   "source": "Simplify Summer 2027",
-   "category": "Product",
-   "terms": [],
-   "posted": "2026-11-13",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
    "id": "311132343a9e",
    "company": "Texas Instruments",
    "title": "Analog Design Engineer Intern - Power",
@@ -47234,26 +47200,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "38d8604f5d84",
-   "company": "Canadian Tire",
-   "title": "Programmer Analyst Intern (Winter 2027)",
-   "locations": [
-    "Mississauga, ON"
-   ],
-   "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Programmer-Analyst-Intern--12-months----Winter-2027_JR167748",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Other",
-   "terms": [
-    "Winter 2027"
-   ],
-   "posted": "2026-11-13",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-11-13"
   },
@@ -57897,26 +57843,6 @@
    "first_seen": "2026-11-04"
   },
   {
-   "id": "623b53708f25",
-   "company": "Arlo Technologies",
-   "title": "AI Engineer Co-op, Global Equities (Summer 2027)",
-   "locations": [
-    "Toronto, ON"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Global-Equities--AI-Engineer--16-Months--Co-op-_R-0000187401-2",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-03",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-11-04"
-  },
-  {
    "id": "23ba1bf3588c",
    "company": "Itron",
    "title": "Data Analytics and Automation Intern - Finance",
@@ -66069,24 +65995,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "461dd4a54e6f",
-   "company": "Thales",
-   "title": "Tools and Process Development Intern",
-   "locations": [
-    "Montreal, QC"
-   ],
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Montreal/Stagiaire-en-dveloppement-outils---processus-outill_R0343987-1",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-10-23",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-10-29"
   },
