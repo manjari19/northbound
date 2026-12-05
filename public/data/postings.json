@@ -1,20 +1,24 @@
 {
- "updated_at": "2026-12-05T10:30:00+00:00",
- "count": 5041,
+ "updated_at": "2026-12-05T18:54:20+00:00",
+ "count": 5039,
  "sources": {
-  "list:SpeedyApply US": {
+  "list:SpeedyApply AI/ML": {
    "ok": true,
-   "fetched": 740
+   "fetched": 631
   },
   "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
    "fetched": 207
   },
-  "list:SpeedyApply AI/ML": {
+  "list:SpeedyApply US": {
    "ok": true,
-   "fetched": 631
+   "fetched": 740
   },
   "list:SpeedyApply International": {
+   "ok": true,
+   "fetched": 73
+  },
+  "greenhouse:faire": {
    "ok": true,
    "fetched": 73
   },
@@ -22,25 +26,25 @@
    "ok": true,
    "fetched": 132
   },
-  "greenhouse:stripe": {
+  "greenhouse:samsara": {
    "ok": true,
-   "fetched": 750
+   "fetched": 291
   },
   "greenhouse:cloudflare": {
    "ok": true,
    "fetched": 539
   },
-  "greenhouse:databricks": {
+  "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 847
+   "fetched": 2581
   },
-  "greenhouse:faire": {
+  "greenhouse:affirm": {
    "ok": true,
-   "fetched": 73
+   "fetched": 225
   },
-  "greenhouse:samsara": {
+  "greenhouse:stripe": {
    "ok": true,
-   "fetched": 298
+   "fetched": 750
   },
   "greenhouse:dropbox": {
    "ok": true,
@@ -48,35 +52,15 @@
   },
   "greenhouse:pinterest": {
    "ok": true,
-   "fetched": 144
+   "fetched": 145
   },
-  "greenhouse:affirm": {
+  "greenhouse:databricks": {
    "ok": true,
-   "fetched": 226
-  },
-  "list:CSCareers (vanshb03)": {
-   "ok": true,
-   "fetched": 2579
+   "fetched": 847
   },
   "greenhouse:airbnb": {
    "ok": true,
    "fetched": 191
-  },
-  "greenhouse:coinbase": {
-   "ok": true,
-   "fetched": 259
-  },
-  "greenhouse:okta": {
-   "ok": true,
-   "fetched": 360
-  },
-  "greenhouse:hootsuite": {
-   "ok": true,
-   "fetched": 17
-  },
-  "greenhouse:instacart": {
-   "ok": true,
-   "fetched": 104
   },
   "greenhouse:lyft": {
    "ok": true,
@@ -84,19 +68,43 @@
   },
   "greenhouse:robinhood": {
    "ok": true,
-   "fetched": 182
+   "fetched": 181
   },
-  "greenhouse:scaleai": {
+  "greenhouse:instacart": {
    "ok": true,
-   "fetched": 160
+   "fetched": 104
+  },
+  "greenhouse:coinbase": {
+   "ok": true,
+   "fetched": 259
+  },
+  "greenhouse:hootsuite": {
+   "ok": true,
+   "fetched": 17
+  },
+  "greenhouse:okta": {
+   "ok": true,
+   "fetched": 360
   },
   "greenhouse:discord": {
    "ok": true,
    "fetched": 32
   },
+  "greenhouse:scaleai": {
+   "ok": true,
+   "fetched": 160
+  },
+  "greenhouse:roblox": {
+   "ok": true,
+   "fetched": 257
+  },
   "greenhouse:anthropic": {
    "ok": true,
-   "fetched": 668
+   "fetched": 667
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 4468
   },
   "greenhouse:duolingo": {
    "ok": true,
@@ -106,18 +114,6 @@
    "ok": true,
    "fetched": 171
   },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 4471
-  },
-  "greenhouse:roblox": {
-   "ok": true,
-   "fetched": 257
-  },
-  "greenhouse:datadog": {
-   "ok": true,
-   "fetched": 392
-  },
   "greenhouse:doordashusa": {
    "ok": true,
    "fetched": 401
@@ -126,65 +122,69 @@
    "ok": true,
    "fetched": 111
   },
-  "greenhouse:mongodb": {
+  "greenhouse:twitch": {
    "ok": true,
-   "fetched": 432
+   "fetched": 53
+  },
+  "greenhouse:datadog": {
+   "ok": true,
+   "fetched": 392
   },
   "greenhouse:brex": {
    "ok": true,
-   "fetched": 262
+   "fetched": 260
   },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 231
   },
+  "greenhouse:elastic": {
+   "ok": true,
+   "fetched": 364
+  },
   "greenhouse:verkada": {
    "ok": true,
    "fetched": 341
   },
-  "greenhouse:twitch": {
+  "greenhouse:mongodb": {
    "ok": true,
-   "fetched": 53
-  },
-  "greenhouse:elastic": {
-   "ok": true,
-   "fetched": 364
+   "fetched": 432
   },
   "ashby:linear": {
    "ok": true,
    "fetched": 30
   },
-  "ashby:cohere": {
-   "ok": true,
-   "fetched": 113
-  },
-  "ashby:notion": {
-   "ok": true,
-   "fetched": 177
-  },
   "ashby:wealthsimple": {
    "ok": true,
    "fetched": 31
-  },
-  "ashby:ramp": {
-   "ok": true,
-   "fetched": 185
   },
   "ashby:1password": {
    "ok": true,
    "fetched": 72
   },
-  "ashby:snowflake": {
+  "ashby:notion": {
    "ok": true,
-   "fetched": 398
+   "fetched": 177
+  },
+  "ashby:cohere": {
+   "ok": true,
+   "fetched": 113
+  },
+  "ashby:ramp": {
+   "ok": true,
+   "fetched": 185
+  },
+  "ashby:openai": {
+   "ok": true,
+   "fetched": 884
   },
   "ashby:plaid": {
    "ok": true,
    "fetched": 140
   },
-  "ashby:openai": {
+  "ashby:snowflake": {
    "ok": true,
-   "fetched": 884
+   "fetched": 398
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -210,21 +210,21 @@
    "ok": true,
    "fetched": 174
   },
-  "workday:Salesforce": {
+  "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
-  "workday:Autodesk": {
-   "ok": true,
-   "fetched": 10
-  },
-  "workday:Motorola Solutions": {
+  "workday:Salesforce": {
    "ok": true,
    "fetched": 200
   },
   "workday:RBC": {
    "ok": true,
    "fetched": 200
+  },
+  "workday:Autodesk": {
+   "ok": true,
+   "fetched": 10
   },
   "workday:NVIDIA": {
    "ok": true,
@@ -252,6 +252,64 @@
   }
  },
  "postings": [
+  {
+   "id": "20a44d2bae2f",
+   "company": "Seven Research",
+   "title": "Machine Learning Engineer Intern",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-05",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "033513b631e9",
+   "company": "Seven Research",
+   "title": "Machine Learning Engineer Intern",
+   "locations": [
+    "New York, NY"
+   ],
+   "url": "https://go.vansh.nyc/1Tc",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-05",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "52371cde3275",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-04",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
   {
    "id": "6261e373d805",
    "company": "Starfish Space",
@@ -430,6 +488,26 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "b7f0d4b03be4",
+   "company": "Roche",
+   "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-03",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "883e5b3f26ed",
    "company": "Air Combat Effectiveness Consulting Group",
    "title": "AI Application Developer Intern",
@@ -459,6 +537,28 @@
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-10-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "e6b2de8972a7",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-21",
    "pay": null,
    "regions": [
     "US"
@@ -499,6 +599,42 @@
     "Summer 2027"
    ],
    "posted": "2026-09-09",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "c75c43c3e6a5",
+   "company": "Samsara",
+   "title": "Account Development Representative Intern - Atlanta",
+   "locations": [
+    "Atlanta, Georgia, United States"
+   ],
+   "url": "https://www.samsara.com/company/careers/roles/8325373?gh_jid=8325373",
+   "source": "Greenhouse",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-08-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "bb117e8c264a",
+   "company": "Samsara",
+   "title": "Account Development Representative Intern - Phoenix",
+   "locations": [
+    "Phoenix, Arizona, United States"
+   ],
+   "url": "https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371",
+   "source": "Greenhouse",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-08-21",
    "pay": null,
    "regions": [
     "US"
@@ -4948,26 +5084,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "70b72ff68ccb",
-   "company": "RTX",
-   "title": "Electro-Optics Systems Engineer Intern",
-   "locations": [
-    "El Segundo, CA"
-   ],
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electro-Optics-Systems-Engineer-Intern--Summer-2027-_01880582",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-13",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "d18401c36b05",
    "company": "Aptiv",
    "title": "Linux Software Development Intern",
@@ -5840,42 +5956,6 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-08-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "86a3301d89a6",
-   "company": "Samsara",
-   "title": "Account Development Representative Intern - Atlanta",
-   "locations": [
-    "Atlanta, Georgia, United States"
-   ],
-   "url": "https://www.samsara.com/company/careers/roles/8325057?gh_jid=8325057",
-   "source": "Greenhouse",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-08-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "618eca47ce81",
-   "company": "Samsara",
-   "title": "Account Development Representative Intern - Phoenix",
-   "locations": [
-    "Phoenix, Arizona, United States"
-   ],
-   "url": "https://www.samsara.com/company/careers/roles/8099799?gh_jid=8099799",
-   "source": "Greenhouse",
-   "category": "Other",
-   "terms": [],
    "posted": "2026-08-21",
    "pay": null,
    "regions": [
@@ -7927,26 +8007,6 @@
    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794",
    "source": "Simplify Summer 2027",
    "category": "Product",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-01",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "d6ab0adae39b",
-   "company": "Northrop Grumman",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Chandler, AZ"
-   ],
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
    "terms": [
     "Summer 2027"
    ],
@@ -59747,106 +59807,6 @@
    "source": "Simplify Summer 2027",
    "category": "Hardware",
    "terms": [],
-   "posted": "2026-11-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "be5293a4b1c0",
-   "company": "DreamWorks Animation",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "NYC"
-   ],
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160659459",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "059090aa7f2b",
-   "company": "DreamWorks Animation",
-   "title": "Streaming Platforms – Product Management Intern",
-   "locations": [
-    "NYC"
-   ],
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249",
-   "source": "Simplify Summer 2027",
-   "category": "Product",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "6406416c2a77",
-   "company": "DreamWorks Animation",
-   "title": "Media Tech: Data – AI & Machine Learning Intern",
-   "locations": [
-    "NYC"
-   ],
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160650767",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "65f5074f3ece",
-   "company": "DreamWorks Animation",
-   "title": "Media Tech: Product & Engineering Intern",
-   "locations": [
-    "NYC"
-   ],
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "41cbc57ee140",
-   "company": "DreamWorks Animation",
-   "title": "Media Tech: Data – AI & Machine Learning Intern",
-   "locations": [
-    "Universal City, LA"
-   ],
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160649935",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
    "posted": "2026-11-09",
    "pay": null,
    "regions": [
