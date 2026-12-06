@@ -1,134 +1,134 @@
 {
- "updated_at": "2026-12-06T08:43:10+00:00",
- "count": 5003,
+ "updated_at": "2026-12-06T17:47:08+00:00",
+ "count": 5063,
  "sources": {
-  "list:SpeedyApply US": {
-   "ok": true,
-   "fetched": 730
-  },
   "list:SpeedyApply International": {
    "ok": true,
    "fetched": 70
+  },
+  "list:Canadian Tech Internships (negarprh)": {
+   "ok": true,
+   "fetched": 212
+  },
+  "list:SpeedyApply US": {
+   "ok": true,
+   "fetched": 730
   },
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 624
   },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 214
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 539
-  },
   "greenhouse:figma": {
    "ok": true,
    "fetched": 132
-  },
-  "greenhouse:faire": {
-   "ok": true,
-   "fetched": 73
-  },
-  "greenhouse:samsara": {
-   "ok": true,
-   "fetched": 291
-  },
-  "greenhouse:pinterest": {
-   "ok": true,
-   "fetched": 145
-  },
-  "greenhouse:dropbox": {
-   "ok": true,
-   "fetched": 78
   },
   "greenhouse:stripe": {
    "ok": true,
    "fetched": 750
   },
+  "greenhouse:faire": {
+   "ok": true,
+   "fetched": 73
+  },
+  "greenhouse:databricks": {
+   "ok": true,
+   "fetched": 845
+  },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 540
+  },
+  "greenhouse:dropbox": {
+   "ok": true,
+   "fetched": 78
+  },
+  "greenhouse:samsara": {
+   "ok": true,
+   "fetched": 297
+  },
   "greenhouse:affirm": {
    "ok": true,
    "fetched": 226
   },
-  "list:CSCareers (vanshb03)": {
+  "greenhouse:pinterest": {
    "ok": true,
-   "fetched": 2590
-  },
-  "greenhouse:databricks": {
-   "ok": true,
-   "fetched": 846
+   "fetched": 145
   },
   "greenhouse:airbnb": {
    "ok": true,
    "fetched": 191
   },
-  "greenhouse:coinbase": {
-   "ok": true,
-   "fetched": 259
-  },
-  "greenhouse:robinhood": {
-   "ok": true,
-   "fetched": 179
-  },
   "greenhouse:okta": {
    "ok": true,
    "fetched": 358
-  },
-  "greenhouse:lyft": {
-   "ok": true,
-   "fetched": 147
-  },
-  "greenhouse:hootsuite": {
-   "ok": true,
-   "fetched": 17
   },
   "greenhouse:instacart": {
    "ok": true,
    "fetched": 104
   },
-  "greenhouse:scaleai": {
+  "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 160
+   "fetched": 2596
+  },
+  "greenhouse:robinhood": {
+   "ok": true,
+   "fetched": 179
+  },
+  "greenhouse:lyft": {
+   "ok": true,
+   "fetched": 147
+  },
+  "greenhouse:coinbase": {
+   "ok": true,
+   "fetched": 259
+  },
+  "greenhouse:hootsuite": {
+   "ok": true,
+   "fetched": 17
   },
   "greenhouse:discord": {
    "ok": true,
    "fetched": 32
   },
-  "greenhouse:roblox": {
+  "greenhouse:reddit": {
    "ok": true,
-   "fetched": 257
+   "fetched": 171
+  },
+  "greenhouse:scaleai": {
+   "ok": true,
+   "fetched": 160
   },
   "greenhouse:duolingo": {
    "ok": true,
    "fetched": 58
   },
-  "greenhouse:reddit": {
+  "greenhouse:roblox": {
    "ok": true,
-   "fetched": 171
-  },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 667
-  },
-  "greenhouse:twitch": {
-   "ok": true,
-   "fetched": 53
+   "fetched": 259
   },
   "greenhouse:asana": {
    "ok": true,
    "fetched": 111
   },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 4460
-  },
   "greenhouse:brex": {
    "ok": true,
    "fetched": 260
   },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 667
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 4527
+  },
   "greenhouse:datadog": {
    "ok": true,
    "fetched": 392
+  },
+  "greenhouse:twitch": {
+   "ok": true,
+   "fetched": 53
   },
   "greenhouse:verkada": {
    "ok": true,
@@ -136,7 +136,7 @@
   },
   "greenhouse:doordashusa": {
    "ok": true,
-   "fetched": 401
+   "fetched": 402
   },
   "greenhouse:gitlab": {
    "ok": true,
@@ -146,21 +146,21 @@
    "ok": true,
    "fetched": 432
   },
-  "greenhouse:elastic": {
-   "ok": true,
-   "fetched": 366
-  },
   "ashby:linear": {
    "ok": true,
    "fetched": 30
   },
-  "ashby:ramp": {
+  "greenhouse:elastic": {
    "ok": true,
-   "fetched": 185
+   "fetched": 366
   },
   "ashby:cohere": {
    "ok": true,
    "fetched": 113
+  },
+  "ashby:ramp": {
+   "ok": true,
+   "fetched": 185
   },
   "ashby:wealthsimple": {
    "ok": true,
@@ -174,13 +174,13 @@
    "ok": true,
    "fetched": 72
   },
-  "ashby:plaid": {
-   "ok": true,
-   "fetched": 140
-  },
   "ashby:snowflake": {
    "ok": true,
    "fetched": 399
+  },
+  "ashby:plaid": {
+   "ok": true,
+   "fetched": 140
   },
   "ashby:openai": {
    "ok": true,
@@ -194,10 +194,6 @@
    "ok": true,
    "fetched": 37
   },
-  "workday:Capital One": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:SOTI": {
    "ok": true,
    "fetched": 41
@@ -206,11 +202,19 @@
    "ok": true,
    "fetched": 0
   },
-  "workday:Salesforce": {
+  "workday:Capital One": {
    "ok": true,
    "fetched": 200
   },
+  "workday:Clio": {
+   "ok": true,
+   "fetched": 174
+  },
   "workday:Motorola Solutions": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Salesforce": {
    "ok": true,
    "fetched": 200
   },
@@ -218,19 +222,15 @@
    "ok": true,
    "fetched": 10
   },
-  "workday:Clio": {
+  "workday:RBC": {
    "ok": true,
-   "fetched": 174
+   "fetched": 200
   },
   "workday:NVIDIA": {
    "ok": true,
    "fetched": 200
   },
   "workday:Adobe": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:RBC": {
    "ok": true,
    "fetched": 200
   },
@@ -252,6 +252,43 @@
   }
  },
  "postings": [
+  {
+   "id": "53df0a9a69b9",
+   "company": "Intel",
+   "title": "GPU Compiler Engineer Intern",
+   "locations": [
+    "Hillsboro, OR",
+    "Folsom, CA"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-05",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "0dccacc69aa8",
+   "company": "Squarepoint Capital",
+   "title": "Software Developer Intern",
+   "locations": [
+    "Montreal, Canada"
+   ],
+   "url": "https://go.vansh.nyc/1Tw",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-05",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-06"
+  },
   {
    "id": "cb622fc19075",
    "company": "CCC Intelligent Solutions",
@@ -290,6 +327,25 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "d6a0698d8895",
+   "company": "Rescale",
+   "title": "HPC Engineer Intern, Services",
+   "locations": [
+    "Remote",
+    "United States"
+   ],
+   "url": "https://go.vansh.nyc/1Tt",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-04",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "82bdef5acdfe",
    "company": "Synopsys",
    "title": "Technical Engineering Intern",
@@ -299,6 +355,26 @@
    "url": "https://synopsys.avature.net/careers/JobDetail/19923",
    "source": "Simplify Summer 2027",
    "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-03",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "289b2262d86e",
+   "company": "TE Connectivity",
+   "title": "Product Management Intern",
+   "locations": [
+    "Middletown, PA"
+   ],
+   "url": "https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
    "terms": [
     "Summer 2027"
    ],
@@ -329,6 +405,200 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "98e0e9cca678",
+   "company": "Skyworks",
+   "title": "Component Engineering Co-op",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-12-01",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "b81aa6c9debb",
+   "company": "Capital Blue Cross",
+   "title": "AI-Assisted Development Intern",
+   "locations": [
+    "Harrisburg, PA"
+   ],
+   "url": "https://go.vansh.nyc/1Tx",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-11-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "758279e4aa07",
+   "company": "Colgate-Palmolive",
+   "title": "Data Analyst & Visualization Intern",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://jobs.colgate.com/job/New-York-Data-Analyst-&-Visualization-Intern-NY-10001/1454046500/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-11-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "d0d12ba5eebf",
+   "company": "Skyworks",
+   "title": "Firmware Co-op",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-11-24",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "9db33816e441",
+   "company": "Skyworks",
+   "title": "Radio Frequency Application Co-op",
+   "locations": [
+    "Woburn, MA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-20",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "e0209369a733",
+   "company": "Toyota Research Institute",
+   "title": "Research Intern - Spatial Intelligence for Robotics",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-11-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "cf4f12e7cfce",
+   "company": "Skyworks",
+   "title": "Product Test Engineer Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-10",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "208463868270",
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern - Human-Robot Interaction",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-11-05",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "194cd8ed8816",
+   "company": "Skyworks",
+   "title": "RF Design Automation & Validation Co-op",
+   "locations": [
+    "Andover, MA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Andover-RF-Design-Automation-&-Validation-SummerFall-Co-Op-(June-Dec-'27)-MA-01810/1447657600/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-11-04",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "d28956b29b88",
+   "company": "Skyworks",
+   "title": "Timing Analog Mixed Signal Design Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-03",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "0f03f13ee277",
    "company": "ByteDance",
    "title": "Software Development Engineer Intern, Network Automation",
@@ -340,6 +610,210 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-11-01",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "dade13bce0b2",
+   "company": "Toyota Research Institute",
+   "title": "Human Interactive Driving Research Intern - Perception for Driving at the Limits",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "url": "https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-10-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "ba9342ffbe96",
+   "company": "Skyworks",
+   "title": "Digital Systems Engineering Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-10-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "d6aaba0460df",
+   "company": "Skyworks",
+   "title": "Characterization Engineering Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444641100/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-10-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "bb8bdf14c113",
+   "company": "Skyworks",
+   "title": "Product Management Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [],
+   "posted": "2026-10-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "a5dd5a351d5d",
+   "company": "Skyworks",
+   "title": "RFIC Design Co-op",
+   "locations": [
+    "Thousand Oaks, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Newbury-Park-RFIC-Design-WinterSpring-Co-Op-(Jan-June-'27)-CA-91320/1444696000/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-10-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "c45327a0421a",
+   "company": "Skyworks",
+   "title": "Test Engineer Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-10-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "fcbad7f3d4b7",
+   "company": "Skyworks",
+   "title": "Test Engineer Intern",
+   "locations": [
+    "Chandler, AZ"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Chandler-Test-Engineering-Intern-MN-85226/1444336900/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-10-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "899f4801a76e",
+   "company": "Skyworks",
+   "title": "Software Engineer Intern - Software R&D",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-10-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "9f0d58119c87",
+   "company": "Skyworks",
+   "title": "Database Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Apopka-Database-Intern-FL-32703/1443734000/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-10-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "72ff30042962",
+   "company": "Skyworks",
+   "title": "Physical Verification Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Greensboro-Physical-Verification-Intern-NC-27409/1443878500/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-10-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "d4672d9c2814",
+   "company": "TE Connectivity",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Webster, NY"
+   ],
+   "url": "https://careers.te.com/job/Webster-Software-Engineering-Intern-NY-14580-9709/1440124000/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-10-14",
    "pay": null,
    "regions": [
     "US"
@@ -365,6 +839,652 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "43aad6e52fb0",
+   "company": "Skyworks",
+   "title": "Technician Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1438866700/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-10-09",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "5a7e73196b1b",
+   "company": "Skyworks",
+   "title": "Product Engineering Co-op",
+   "locations": [
+    "Cedar Rapids, IA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Cedar-Rapids-Product-Engineering-SummerFall-Co-Op-(Jun-Dec-2027)-IA-52411/1436821600/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-10-05",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "bc99fda68d5e",
+   "company": "Skyworks",
+   "title": "Power Amplifier Design Co-op",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-Design-Co-Op-(June-December-20270-CA-92617/1434623700/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-09-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "40cfbe22e372",
+   "company": "Skyworks",
+   "title": "Characterization Engineer Co-op",
+   "locations": [
+    "Thousand Oaks, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-91320/1434277600/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "c5943112c1ab",
+   "company": "Skyworks",
+   "title": "AI/ML Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-09-24",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "1612652c52d4",
+   "company": "Skyworks",
+   "title": "Agentic Mixed-Signal Verification Platform Co-op",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-Agentic-Mixed-Signal-Verification-Platform-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1433417400/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-09-24",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "eab9afd7e10a",
+   "company": "Colgate-Palmolive",
+   "title": "Customer Experience Service Center Analyst Intern",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "url": "https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-23",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "0faa72e50d3c",
+   "company": "Colgate-Palmolive",
+   "title": "CX Measurement Analyst Intern",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "url": "https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-23",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "42bdea0923c4",
+   "company": "Colgate-Palmolive",
+   "title": "Digital Product Management Intern",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "url": "https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-23",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "44ba2098d4c2",
+   "company": "Skyworks",
+   "title": "RFIC Design Co-op",
+   "locations": [
+    "Andover, MA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1432466000/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-22",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "bd34ad0a0848",
+   "company": "Skyworks",
+   "title": "Analog IC Design Co-op",
+   "locations": [
+    "Cedar Rapids, IA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Cedar-Rapids-Analog-IC-Design-Co-Op-(SummerFall-2027)-IA-52411/1432667400/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-09-22",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "85a6d28ec8aa",
+   "company": "Skyworks",
+   "title": "Product Engineering Co-op",
+   "locations": [
+    "Ottawa, ON, Canada"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Ottawa-Product-Engineering-Co-Op-(Jan-Dec-2027)-ON-K2K-3G7/1432258100/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "43370ea35ede",
+   "company": "Skyworks",
+   "title": "Product Test Engineer Co-op",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Austin-Co-Op-TX-78702/1431937600/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "4319a02ab647",
+   "company": "Skyworks",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "94fed6a5c279",
+   "company": "Skyworks",
+   "title": "Timing IC-Validation Intern",
+   "locations": [
+    "Austin, TX"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Austin-Timing-IC-Validation-Summer-Intern-TX-78702/1431925700/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "043bcf6c2476",
+   "company": "Skyworks",
+   "title": "Radio Frequency Design Engineer Co-op",
+   "locations": [
+    "Andover, MA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Andover-RF-Design-Engineering-Co-Op-(Jan-June-'27)-MA-01810/1431943000/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "405a06b5ee65",
+   "company": "Skyworks",
+   "title": "Applications Engineer Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431936000/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "3906b5dee208",
+   "company": "Skyworks",
+   "title": "Digital Design Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431940600/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "42ef94742eab",
+   "company": "Skyworks",
+   "title": "Electronic Design Automation Co-op - Jan-June",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/San-Jose-Electronic-Design-Automation-WinterSpring-Co-Op-(Jan-June-'27)-CA-95134/1431890800/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "42089477741f",
+   "company": "Skyworks",
+   "title": "BAW Development Co-op",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-BAW-Development-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1430510400/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-09-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "fe19bc6f35fb",
+   "company": "Skyworks",
+   "title": "RF Filter Design / BAW Development Co-op",
+   "locations": [
+    "Andover, MA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Andover-RF-Filter-Design-BAW-development-Co-Op-(WinterSpring-2027)-MA-01810/1430090300/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-09-15",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "a3cfe5a3e535",
+   "company": "Skyworks",
+   "title": "Product/Test Engineering Co-op",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-(Jan-June-2027)-CA-95035/1429765300/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-09-14",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "54df88508ddb",
+   "company": "Skyworks",
+   "title": "RF Module Design Co-op",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/San-Jose-RF-Module-Design-SummerFall-Co-Op-(June-Dec-'27)-CA-95134/1428432300/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-10",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "9cbeae04b3d5",
+   "company": "Skyworks",
+   "title": "Test Engineering Co-op",
+   "locations": [
+    "Ottawa, ON, Canada"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Ottawa-Test-Engineering-Co-op-ON-K2K-3G7/1428189300/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-09-09",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "6f6924316b19",
+   "company": "Skyworks",
+   "title": "Radio Frequency Module Design Intern",
+   "locations": [
+    "Cedar Rapids, IA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Module-Design-Summer-Intern-IA-52411/1427591700/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-08",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "40fa46fd894a",
+   "company": "Skyworks",
+   "title": "RFIC Design Co-op",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-RFIC-Design-Co-Op-(WinterSpring-2027)-CA-92617/1426588600/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-09-03",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "c99cc8152d26",
+   "company": "Skyworks",
+   "title": "Radio Frequency Test Engineering Co-op",
+   "locations": [
+    "Woburn, MA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Woburn-RF-Test-Engineering-Co-Op-(January-'27-June-'27)-MA-01801/1425856400/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-09-02",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "73394968b6c2",
+   "company": "Skyworks",
+   "title": "Data Engineering Co-op",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-08-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "67753324a2bd",
+   "company": "Skyworks",
+   "title": "Power Amplifier IC Design Co-op",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-IC-Design-Co-Op-(WinterSpring-2027)-CA-92617/1423918700/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-08-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "db2e897d5867",
+   "company": "Skyworks",
+   "title": "RFIC Design Co-op",
+   "locations": [
+    "Ottawa, ON, Canada"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Ottawa-RFIC-Design-12-month-Co-op-(May-'27-April-'28)-ON-K2K-3G7/1430374900/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027"
+   ],
+   "posted": "2026-08-26",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "17943157be7d",
+   "company": "Skyworks",
+   "title": "RF Modules Co-op",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/San-Jose-RF-Modules-SummerFall-Co-Op-(June-Dec-'27)-CA-95134/1422357700/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-08-24",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "c35f733b8f3c",
+   "company": "Skyworks",
+   "title": "Radio Frequency Front End Modules Co-op",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/San-Jose-RF-Front-End-Modules-SummerFall-Co-Op-(June-Dec-'27)-CA-95134/1422359300/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-08-24",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "8657d5b1c947",
    "company": "Samsara",
    "title": "Account Development Representative Intern - Phoenix",
@@ -376,6 +1496,106 @@
    "category": "Other",
    "terms": [],
    "posted": "2026-08-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "38b29c21f4b1",
+   "company": "Skyworks",
+   "title": "Radio Frequency Integrated Circuit Design Co-op",
+   "locations": [
+    "Ottawa, ON, Canada"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Ottawa-RFIC-Design-Co-Op-(May-2027-April-2028)-ON-K2K-3G7/1421212400/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-08-19",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "bfcb3b8f2841",
+   "company": "Skyworks",
+   "title": "Analog Design Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Austin-Analog-Design-Intern-TX-78702/1420551800/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-08-18",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "d3db522ec305",
+   "company": "Skyworks",
+   "title": "Audio AI Engineer Intern",
+   "locations": [
+    "Hillsboro, OR"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-08-14",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "8dc6b596d5ec",
+   "company": "Skyworks",
+   "title": "Bulk and Surface Acoustic Filter Design Co-op",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-BAWSAW-Filter-Design-Co-Op-(WinterSpring-2027)-CA-92617/1419333200/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-08-13",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "37c5f786754b",
+   "company": "Skyworks",
+   "title": "Semiconductor Module Design Co-op",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Irvine-Semiconductor-Module-Design-Co-Op-(WinterSpring-2027)-CA-92617/1418787500/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-08-12",
    "pay": null,
    "regions": [
     "US"
@@ -20834,24 +22054,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "66fa64db3ae6",
-   "company": "Capital Blue Cross",
-   "title": "Intern-AI-Assisted Development",
-   "locations": [
-    "Harrisburg, PA"
-   ],
-   "url": "https://careers-capbluecross.icims.com/jobs/5237/intern-ai-assisted-development/job",
-   "source": "SpeedyApply AI/ML",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-27",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "d0f07a5667cc",
    "company": "Atoms",
    "title": "Software Engineer Intern",
@@ -24624,6 +25826,24 @@
    "first_seen": "2026-11-23"
   },
   {
+   "id": "19f6cad28c1c",
+   "company": "ZOLL Medical Corporation",
+   "title": "Software Engineering Intern",
+   "locations": [
+    "Chelmsford, MA"
+   ],
+   "url": "https://go.vansh.nyc/1HW",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-11-23",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-11-23"
+  },
+  {
    "id": "64e4d072af0a",
    "company": "Intel",
    "title": "Intern – Software Asset Management Analyst",
@@ -25129,24 +26349,6 @@
    "url": "https://go.vansh.nyc/1Hu",
    "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-22",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "19f6cad28c1c",
-   "company": "Idaho National Laboratory",
-   "title": "Digital Engineering Intern",
-   "locations": [
-    "Idaho Falls, ID"
-   ],
-   "url": "https://go.vansh.nyc/1Hw",
-   "source": "CSCareers (vanshb03)",
-   "category": "Software",
    "terms": [],
    "posted": "2026-11-22",
    "pay": null,
@@ -47728,24 +48930,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "855b33635990",
-   "company": "Biohub",
-   "title": "AI Research Scientist Intern",
-   "locations": [
-    "New York City, NY +1"
-   ],
-   "url": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
-   "source": "SpeedyApply AI/ML",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "10aad998cd42",
    "company": "EFI Foundation",
    "title": "Research Intern/Fellow",
@@ -48725,6 +49909,27 @@
    "first_seen": "2026-11-20"
   },
   {
+   "id": "855b33635990",
+   "company": "Biohub",
+   "title": "AI Research Scientist Intern",
+   "locations": [
+    "Redwood City, CA",
+    "NYC"
+   ],
+   "url": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-20",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-11-20"
+  },
+  {
    "id": "50883bd11e84",
    "company": "RosaicLabs",
    "title": "CPU Architecture & Performance Engineer Intern",
@@ -49668,24 +50873,6 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-11-19",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "6fde48cf9f3e",
-   "company": "Texas Instruments",
-   "title": "Systems Engineer Intern - Gan",
-   "locations": [
-    "Dallas, TX"
-   ],
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020388",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [],
    "posted": "2026-11-19",
    "pay": null,
    "regions": [
