@@ -1,154 +1,146 @@
 {
- "updated_at": "2026-12-17T19:14:40+00:00",
- "count": 5242,
+ "updated_at": "2026-12-17T23:00:03+00:00",
+ "count": 5261,
  "sources": {
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 4549
+  },
+  "greenhouse:stripe": {
+   "ok": true,
+   "fetched": 743
+  },
+  "greenhouse:databricks": {
+   "ok": true,
+   "fetched": 765
+  },
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 617
+  },
+  "list:Canadian Tech Internships (negarprh)": {
+   "ok": true,
+   "fetched": 182
   },
   "list:SpeedyApply US": {
    "ok": true,
    "fetched": 679
   },
-  "list:SpeedyApply International": {
-   "ok": true,
-   "fetched": 57
-  },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 185
-  },
   "greenhouse:figma": {
    "ok": true,
-   "fetched": 157
-  },
-  "greenhouse:databricks": {
-   "ok": true,
-   "fetched": 774
-  },
-  "greenhouse:faire": {
-   "ok": true,
-   "fetched": 69
+   "fetched": 156
   },
   "greenhouse:cloudflare": {
    "ok": true,
-   "fetched": 556
+   "fetched": 555
   },
-  "greenhouse:stripe": {
+  "greenhouse:faire": {
    "ok": true,
-   "fetched": 742
-  },
-  "list:CSCareers (vanshb03)": {
-   "ok": true,
-   "fetched": 2836
-  },
-  "greenhouse:samsara": {
-   "ok": true,
-   "fetched": 302
+   "fetched": 64
   },
   "greenhouse:dropbox": {
    "ok": true,
-   "fetched": 82
+   "fetched": 81
   },
-  "greenhouse:pinterest": {
+  "greenhouse:samsara": {
    "ok": true,
-   "fetched": 133
+   "fetched": 306
   },
   "greenhouse:affirm": {
    "ok": true,
-   "fetched": 217
+   "fetched": 214
+  },
+  "greenhouse:pinterest": {
+   "ok": true,
+   "fetched": 131
   },
   "greenhouse:airbnb": {
    "ok": true,
-   "fetched": 178
-  },
-  "greenhouse:robinhood": {
-   "ok": true,
-   "fetched": 213
+   "fetched": 180
   },
   "greenhouse:okta": {
    "ok": true,
    "fetched": 338
   },
-  "list:Simplify Summer 2027": {
+  "greenhouse:robinhood": {
    "ok": true,
-   "fetched": 4537
+   "fetched": 214
   },
   "greenhouse:coinbase": {
    "ok": true,
-   "fetched": 225
-  },
-  "greenhouse:lyft": {
-   "ok": true,
-   "fetched": 145
+   "fetched": 223
   },
   "greenhouse:instacart": {
    "ok": true,
-   "fetched": 102
-  },
-  "greenhouse:hootsuite": {
-   "ok": true,
-   "fetched": 18
+   "fetched": 100
   },
   "greenhouse:doordashusa": {
    "ok": true,
    "fetched": 405
   },
+  "greenhouse:lyft": {
+   "ok": true,
+   "fetched": 147
+  },
+  "greenhouse:hootsuite": {
+   "ok": true,
+   "fetched": 18
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 721
+  },
   "greenhouse:scaleai": {
    "ok": true,
-   "fetched": 156
+   "fetched": 154
+  },
+  "greenhouse:roblox": {
+   "ok": true,
+   "fetched": 251
   },
   "greenhouse:discord": {
    "ok": true,
    "fetched": 25
   },
-  "greenhouse:anthropic": {
+  "greenhouse:reddit": {
    "ok": true,
-   "fetched": 719
-  },
-  "greenhouse:roblox": {
-   "ok": true,
-   "fetched": 252
+   "fetched": 174
   },
   "greenhouse:duolingo": {
    "ok": true,
    "fetched": 61
   },
-  "greenhouse:reddit": {
+  "greenhouse:verkada": {
    "ok": true,
-   "fetched": 179
+   "fetched": 362
+  },
+  "greenhouse:twitch": {
+   "ok": true,
+   "fetched": 41
   },
   "greenhouse:datadog": {
    "ok": true,
    "fetched": 404
   },
-  "greenhouse:twitch": {
+  "greenhouse:mongodb": {
    "ok": true,
-   "fetched": 40
+   "fetched": 449
   },
   "greenhouse:asana": {
    "ok": true,
-   "fetched": 118
-  },
-  "greenhouse:mongodb": {
-   "ok": true,
-   "fetched": 450
+   "fetched": 116
   },
   "greenhouse:brex": {
    "ok": true,
    "fetched": 274
   },
-  "greenhouse:gitlab": {
-   "ok": true,
-   "fetched": 237
-  },
   "greenhouse:elastic": {
    "ok": true,
-   "fetched": 310
+   "fetched": 311
   },
-  "greenhouse:verkada": {
+  "greenhouse:gitlab": {
    "ok": true,
-   "fetched": 361
+   "fetched": 235
   },
   "ashby:linear": {
    "ok": true,
@@ -158,53 +150,65 @@
    "ok": true,
    "fetched": 128
   },
-  "ashby:wealthsimple": {
-   "ok": true,
-   "fetched": 20
-  },
   "ashby:notion": {
    "ok": true,
-   "fetched": 170
-  },
-  "ashby:1password": {
-   "ok": true,
-   "fetched": 59
+   "fetched": 171
   },
   "ashby:ramp": {
    "ok": true,
    "fetched": 183
   },
-  "ashby:snowflake": {
+  "list:SpeedyApply International": {
    "ok": true,
-   "fetched": 407
+   "fetched": 57
+  },
+  "ashby:wealthsimple": {
+   "ok": true,
+   "fetched": 20
+  },
+  "list:CSCareers (vanshb03)": {
+   "ok": true,
+   "fetched": 2840
+  },
+  "ashby:1password": {
+   "ok": true,
+   "fetched": 59
   },
   "ashby:plaid": {
    "ok": true,
    "fetched": 133
   },
-  "ashby:openai": {
+  "ashby:snowflake": {
    "ok": true,
-   "fetched": 893
+   "fetched": 405
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
    "fetched": 100
   },
+  "ashby:openai": {
+   "ok": true,
+   "fetched": 884
+  },
   "workday:SOTI": {
    "ok": true,
    "fetched": 37
-  },
-  "workday:Netflix": {
-   "ok": true,
-   "fetched": 0
   },
   "workday:Capital One": {
    "ok": true,
    "fetched": 200
   },
+  "workday:Netflix": {
+   "ok": true,
+   "fetched": 0
+  },
   "workday:RBC (students)": {
    "ok": true,
    "fetched": 149
+  },
+  "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
   },
   "workday:Clio": {
    "ok": true,
@@ -217,10 +221,6 @@
   "workday:Autodesk": {
    "ok": true,
    "fetched": 5
-  },
-  "workday:Salesforce": {
-   "ok": true,
-   "fetched": 200
   },
   "workday:NVIDIA": {
    "ok": true,
@@ -238,10 +238,6 @@
    "ok": true,
    "fetched": 200
   },
-  "amazon": {
-   "ok": true,
-   "fetched": 124
-  },
   "workday:Intel": {
    "ok": true,
    "fetched": 200
@@ -249,6 +245,10 @@
   "workday:BMO": {
    "ok": true,
    "fetched": 200
+  },
+  "amazon": {
+   "ok": true,
+   "fetched": 124
   }
  },
  "postings": [
@@ -407,6 +407,206 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "1411e0e6a333",
+   "company": "Skyworks",
+   "title": "AI Engineering Co-op",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "b2de33552532",
+   "company": "PhysicsX",
+   "title": "Research Scientist Intern",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "c2f31bda331e",
+   "company": "TechInsights",
+   "title": "Junior Data Analyst Co-op",
+   "locations": [
+    "Ottawa, ON, Canada"
+   ],
+   "url": "https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "0ad814f7ffc0",
+   "company": "Synopsys",
+   "title": "Simulation and Analysis Design Intern",
+   "locations": [
+    "Canonsburg, PA"
+   ],
+   "url": "https://synopsys.avature.net/careers/JobDetail/20126",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "89454cc695b4",
+   "company": "Nokia",
+   "title": "Applied AI/ML Research Solutions Intern",
+   "locations": [
+    "New Providence, NJ"
+   ],
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "ff1ce5197d80",
+   "company": "Nokia",
+   "title": "AI-RAN Systems Intern",
+   "locations": [
+    "New Jersey"
+   ],
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "7977301af82c",
+   "company": "Resources for the Future",
+   "title": "Summer Research Intern - Building a Climate-Related Financial Risk Dashboard",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "bc71c7452e26",
+   "company": "Planet Labs",
+   "title": "Radiometry Software Engineering Intern - Calibration & Validation",
+   "locations": [
+    "SF"
+   ],
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "8b2e395c381b",
+   "company": "Intuitive Surgical",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "5e1502f98b55",
+   "company": "Paccar",
+   "title": "Software Development Intern",
+   "locations": [
+    "McKinney, TX"
+   ],
+   "url": "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "420d34653ccb",
    "company": "Clario",
    "title": "Software Engineer Intern",
@@ -443,13 +643,13 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "0958555d3141",
-   "company": "Monolithic Power Systems, Inc.",
-   "title": "iOS / iPadOS Engineering Intern",
+   "id": "d13af0d918ee",
+   "company": "Schonfeld",
+   "title": "Software Engineering Intern",
    "locations": [
-    "San Jose, CA"
+    "Greenwich, CT"
    ],
-   "url": "https://go.vansh.nyc/23N",
+   "url": "https://go.vansh.nyc/23W",
    "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [],
@@ -607,22 +807,38 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "74cf06ba6dec",
+   "id": "e512489500eb",
    "company": "Motorola Solutions",
-   "title": "Android Platform Software Engineering Intern - Summer 2027",
+   "title": "2027 Software Engineering Summer Internship",
    "locations": [
-    "Plantation, FL, More..."
+    "Plantation, FL"
    ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125",
    "source": "Workday",
    "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
+   "terms": [],
    "posted": "2026-12-17",
    "pay": null,
    "regions": [
     "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "7c3fdeb8174e",
+   "company": "TD Bank",
+   "title": "Intern/Co-op – TDS CIB",
+   "locations": [
+    "Toronto, Ontario"
+   ],
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Intern---Co-Op-I_R_1528484",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2026-12-17"
   },
@@ -735,6 +951,24 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "e8a032e2f4d7",
+   "company": "Adobe",
+   "title": "2027 Intern - User Researcher",
+   "locations": [
+    "San Jose"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "3b4e973586b1",
    "company": "Smartsheet",
    "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
@@ -831,26 +1065,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "2c3680d09c4e",
-   "company": "Bank of Montreal",
-   "title": "Global Markets Analyst Intern - Quantitative",
-   "locations": [
-    "Toronto, ON, Canada"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
-   "source": "Simplify Summer 2027",
-   "category": "Quant",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-16",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-17"
   },
@@ -998,6 +1212,198 @@
    "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318",
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "74cf06ba6dec",
+   "company": "Motorola Solutions",
+   "title": "Android Platform Software Engineering Intern - Summer 2027",
+   "locations": [
+    "Plantation, FL, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "45e49b0a7240",
+   "company": "Analog Devices",
+   "title": "RF Design Engineer Intern",
+   "locations": [
+    "Wilmington, MA"
+   ],
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "0501201e65b7",
+   "company": "RTX",
+   "title": "Networking and Machine Learning Research Intern",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "e447a3920f3f",
+   "company": "RTX",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Cedar Rapids, IA"
+   ],
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "de3aa3025b43",
+   "company": "Kontoor Brands",
+   "title": "Data Science Intern - Demand Planning",
+   "locations": [
+    "Greensboro, NC"
+   ],
+   "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "0a252ae469d8",
+   "company": "VELCO",
+   "title": "GIS Intern",
+   "locations": [
+    "Rutland, VT"
+   ],
+   "url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "ff0cce8c1c55",
+   "company": "Boston Dynamics",
+   "title": "Systems Test Engineer Intern",
+   "locations": [
+    "Waltham, MA"
+   ],
+   "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "0c1eb00c4964",
+   "company": "Monolithic Power Systems",
+   "title": "iOS / iPadOS Engineer Intern",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "0916d64f8cb6",
+   "company": "HUB",
+   "title": "Student Programmer Analyst Intern",
+   "locations": [
+    "Edmonton, AB, Canada"
+   ],
+   "url": "https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "20cd3a6b4881",
+   "company": "Figure AI",
+   "title": "Developer Productivity Intern",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://go.vansh.nyc/235",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
    "terms": [],
    "posted": "2026-12-16",
    "pay": null,
@@ -1179,6 +1585,42 @@
    "url": "https://go.vansh.nyc/23L",
    "source": "CSCareers (vanshb03)",
    "category": "Software",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "0293f0d83f26",
+   "company": "Takeda",
+   "title": "Quality Systems & Data Analytics Intern",
+   "locations": [
+    "Hayden, MA"
+   ],
+   "url": "https://go.vansh.nyc/241",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "b5c71740e937",
+   "company": "Koch",
+   "title": "Data Engineering Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://go.vansh.nyc/242",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
    "terms": [],
    "posted": "2026-12-16",
    "pay": null,
@@ -1660,6 +2102,26 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "e34d2f03b091",
+   "company": "Major League Baseball",
+   "title": "Baseball Operations Intern - Development & Analysis",
+   "locations": [
+    "Cleveland, OH"
+   ],
+   "url": "https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "16bce58f9884",
    "company": "Mackenzie Investments",
    "title": "AI Program Intern",
@@ -1894,6 +2356,26 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "7860b150385a",
+   "company": "Callaway Golf",
+   "title": "Business Data Reporting and Analytics Intern",
+   "locations": [
+    "Carlsbad, CA"
+   ],
+   "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "520fd551fe3a",
    "company": "Paccar",
    "title": "Product & Market Intelligence Intern",
@@ -1961,6 +2443,26 @@
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-12-07",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "cf49376278a2",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - Finance",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-04",
    "pay": null,
    "regions": [
     "US"
@@ -2058,6 +2560,24 @@
    "pay": null,
    "regions": [
     "Canada"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "e4e085bea681",
+   "company": "Vanguard",
+   "title": "Investment Management Fintech Strategies Intern",
+   "locations": [
+    "Malvern, PA"
+   ],
+   "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331",
+   "source": "Simplify Summer 2027",
+   "category": "Quant",
+   "terms": [],
+   "posted": "2026-11-30",
+   "pay": null,
+   "regions": [
+    "US"
    ],
    "first_seen": "2026-12-17"
   },
@@ -2945,6 +3465,28 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "e6b2de8972a7",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "794aeffdc99d",
    "company": "Qualcomm",
    "title": "Product Management Intern",
@@ -3184,6 +3726,28 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-09-01",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "a73fc904329e",
+   "company": "Vanguard",
+   "title": "Technical Product Manager Intern",
+   "locations": [
+    "Dallas, TX",
+    "Malvern, PA",
+    "Charlotte, NC"
+   ],
+   "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-08-31",
    "pay": null,
    "regions": [
     "US"
@@ -13563,64 +14127,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "c0c79665df15",
-   "company": "RBC",
-   "title": "2027 Wealth Management, Summer Advisor Channel Sales Co-op (8 month)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Advisor-Channel-Sales-Co-op--8-month-_R-0000194743-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "e25f854ef2af",
-   "company": "RBC",
-   "title": "2027 Summer - HR, CM Emerging Talent Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--CM-Emerging-Talent-Intern--4-Months-_R-0000194964-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "e66f8154fcd6",
-   "company": "RBC",
-   "title": "2027 Summer - CRE, Global Workplace Experience & Design Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CRE--Global-Workplace-Experience---Design-Intern--4-Months-_R-0000194670",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "7f839e22e7e1",
    "company": "Royal Bank of Canada",
    "title": "Developer Co-op - Software Developer",
@@ -14024,14 +14530,14 @@
   },
   {
    "id": "d22ec08905fe",
-   "company": "RBC",
-   "title": "2027 Summer - HR, AI Engineer Intern (4 Months)",
+   "company": "Royal Bank of Canada",
+   "title": "AI Engineer Intern",
    "locations": [
-    "TORONTO, Ontario, Canada"
+    "Toronto, ON, Canada"
    ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607",
-   "source": "Workday",
-   "category": "Data & ML",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
    "terms": [
     "Summer 2027"
    ],
@@ -24322,6 +24828,26 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "fcd74f2cbc1f",
+   "company": "Smartsheet",
+   "title": "Software Engineering Intern - Table Team",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-07",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "667a137febd4",
    "company": "Synopsys",
    "title": "R&D Intern - AI-Driven FPGA",
@@ -25453,26 +25979,6 @@
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
    "terms": [],
-   "posted": "2026-12-06",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "fcd74f2cbc1f",
-   "company": "Smartsheet",
-   "title": "Software Engineering Intern - Table Team",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
    "posted": "2026-12-06",
    "pay": null,
    "regions": [
@@ -30190,26 +30696,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "cc701100718e",
-   "company": "4AG Robotics",
-   "title": "Multidisciplinary Data Analyst Co-op (Winter 2027)",
-   "locations": [
-    "Remote, Canada"
-   ],
-   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Data & ML",
-   "terms": [
-    "Winter 2027"
-   ],
-   "posted": "2026-12-03",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "2af2472258de",
    "company": "Canadian Tire",
    "title": "Business Analyst Student Intern (Winter 2027)",
@@ -34017,17 +34503,17 @@
   {
    "id": "23e1b5678d29",
    "company": "Affirm",
-   "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+   "title": "Software Engineer Intern - Machine Learning - Summer 2027 - Early Career",
    "locations": [
-    "San Francisco, California, United States"
+    "San Francisco, CA"
    ],
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-   "source": "Greenhouse",
+   "source": "SpeedyApply US",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-10-02",
+   "posted": "2026-10-03",
    "pay": null,
    "regions": [
     "US"
@@ -51509,18 +51995,16 @@
   },
   {
    "id": "fb5e31be6fdc",
-   "company": "Notion",
-   "title": "Software Engineering Intern, Frontend (Summer 2027)",
+   "company": "Match Group",
+   "title": "iOS Engineer Intern",
    "locations": [
-    "New York, New York",
-    "San Francisco, California"
+    "Los Angeles, CA",
+    "Palo Alto, CA"
    ],
-   "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
-   "source": "Ashby",
+   "url": "https://go.vansh.nyc/1kp",
+   "source": "CSCareers (vanshb03)",
    "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
+   "terms": [],
    "posted": "2026-11-05",
    "pay": null,
    "regions": [
@@ -57543,24 +58027,6 @@
    "url": "https://go.vansh.nyc/hO",
    "source": "CSCareers (vanshb03)",
    "category": "Product",
-   "terms": [],
-   "posted": "2026-10-23",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "7ca612fe5a67",
-   "company": "Figure AI",
-   "title": "Developer Productivity Intern",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "url": "https://go.vansh.nyc/hT",
-   "source": "CSCareers (vanshb03)",
-   "category": "Software",
    "terms": [],
    "posted": "2026-10-23",
    "pay": null,
@@ -67481,25 +67947,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "5feebaf35ac8",
-   "company": "PsiQuantum",
-   "title": "Quantum Architecture Intern",
-   "locations": [
-    "Palo Alto, CA",
-    "Brisbane QLD, Australia"
-   ],
-   "url": "https://www.psiquantum.com/apply?gh_jid=6536805003",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [],
-   "posted": "2026-11-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "2111db8f9548",
    "company": "Truveta",
    "title": "Software Engineer Intern",
@@ -74196,26 +74643,6 @@
    "first_seen": "2026-11-09"
   },
   {
-   "id": "e3b2a8c877f9",
-   "company": "Notion",
-   "title": "Software Engineering Intern - Frontend - Summer 2027",
-   "locations": [
-    "New York City, NY +1"
-   ],
-   "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
-   "source": "SpeedyApply US",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-07",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-08"
-  },
-  {
    "id": "2f7b293d9818",
    "company": "Notion",
    "title": "Software Engineering Intern - iOS - Summer 2027",
@@ -74249,6 +74676,26 @@
     "Summer 2027"
    ],
    "posted": "2026-11-07",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-11-08"
+  },
+  {
+   "id": "e3b2a8c877f9",
+   "company": "Notion",
+   "title": "Software Engineering Intern, Full Stack (Summer 2027)",
+   "locations": [
+    "San Francisco, California"
+   ],
+   "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+   "source": "Ashby",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-06",
    "pay": null,
    "regions": [
     "US"
@@ -83381,24 +83828,6 @@
    "first_seen": "2026-10-29"
   },
   {
-   "id": "1553675de2c9",
-   "company": "Lawrence Livermore National Laboratory (LLNL)",
-   "title": "Astronomy & Astrophysics Intern - Postdoctoral Researcher",
-   "locations": [
-    "Livermore, CA"
-   ],
-   "url": "https://jobs.smartrecruiters.com/LLNL/3743990016166956",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-10-15",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-10-29"
-  },
-  {
    "id": "894a95599554",
    "company": "Texas Instruments",
    "title": "Web Marketing Intern - Front-end Developer",
@@ -89772,24 +90201,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "id": "2c84e1b77017",
-   "company": "Mercor",
-   "title": "Research Scientist Intern",
-   "locations": [
-    "SF"
-   ],
-   "url": "https://jobs.ashbyhq.com/mercor/e6502490-37c6-471a-9ffb-cf397764c518/application?embed=true",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-10-05",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-10-21"
-  },
-  {
    "id": "80c04d6443fa",
    "company": "Bobyard",
    "title": "Computer Vision Research Engineer Intern",
@@ -95766,24 +96177,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "id": "42987fc72c5b",
-   "company": "Amazon",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Toronto, ON"
-   ],
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-09-11",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-10-21"
-  },
-  {
    "id": "d7e46c5a9980",
    "company": "Garmin",
    "title": "Software Engineer Intern",
@@ -97362,13 +97755,13 @@
   },
   {
    "id": "dadaed3e236a",
-   "company": "Scaleai",
-   "title": "Software Engineering Intern (Summer 2027)",
+   "company": "Scale AI",
+   "title": "Software Engineer Intern - Summer 2027",
    "locations": [
-    "San Francisco, CA"
+    "SF"
    ],
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-   "source": "Greenhouse",
+   "source": "Simplify Summer 2027",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -98192,27 +98585,6 @@
    "url": "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253299",
    "source": "Simplify Summer 2027",
    "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-01",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "24b06bdcaab8",
-   "company": "Pella",
-   "title": "Data Engineer Intern - Summer 2027",
-   "locations": [
-    "Pella, IA",
-    "Urbandale, IA"
-   ],
-   "url": "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253304",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
