@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-19T18:44:16+00:00",
- "count": 5278,
+ "updated_at": "2026-12-19T21:59:19+00:00",
+ "count": 5286,
  "sources": {
+  "list:Canadian Tech Internships (negarprh)": {
+   "ok": true,
+   "fetched": 223
+  },
+  "list:SpeedyApply AI/ML": {
+   "ok": true,
+   "fetched": 622
+  },
   "list:SpeedyApply US": {
    "ok": true,
    "fetched": 660
@@ -10,81 +18,73 @@
    "ok": true,
    "fetched": 57
   },
-  "list:SpeedyApply AI/ML": {
-   "ok": true,
-   "fetched": 622
-  },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 223
-  },
-  "greenhouse:stripe": {
-   "ok": true,
-   "fetched": 741
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 561
-  },
   "greenhouse:figma": {
    "ok": true,
    "fetched": 152
-  },
-  "greenhouse:databricks": {
-   "ok": true,
-   "fetched": 745
-  },
-  "greenhouse:dropbox": {
-   "ok": true,
-   "fetched": 78
   },
   "greenhouse:faire": {
    "ok": true,
    "fetched": 69
   },
-  "greenhouse:pinterest": {
+  "greenhouse:stripe": {
    "ok": true,
-   "fetched": 129
+   "fetched": 741
   },
-  "greenhouse:affirm": {
+  "greenhouse:databricks": {
    "ok": true,
-   "fetched": 219
+   "fetched": 745
+  },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 561
   },
   "greenhouse:samsara": {
    "ok": true,
-   "fetched": 314
+   "fetched": 313
+  },
+  "greenhouse:affirm": {
+   "ok": true,
+   "fetched": 218
   },
   "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 2910
+   "fetched": 2923
+  },
+  "greenhouse:dropbox": {
+   "ok": true,
+   "fetched": 78
+  },
+  "greenhouse:pinterest": {
+   "ok": true,
+   "fetched": 129
   },
   "greenhouse:airbnb": {
    "ok": true,
    "fetched": 189
   },
-  "greenhouse:robinhood": {
+  "greenhouse:coinbase": {
    "ok": true,
-   "fetched": 214
-  },
-  "greenhouse:okta": {
-   "ok": true,
-   "fetched": 331
-  },
-  "greenhouse:instacart": {
-   "ok": true,
-   "fetched": 82
+   "fetched": 221
   },
   "greenhouse:lyft": {
    "ok": true,
    "fetched": 141
   },
+  "greenhouse:instacart": {
+   "ok": true,
+   "fetched": 82
+  },
+  "greenhouse:robinhood": {
+   "ok": true,
+   "fetched": 215
+  },
+  "greenhouse:okta": {
+   "ok": true,
+   "fetched": 331
+  },
   "greenhouse:hootsuite": {
    "ok": true,
    "fetched": 18
-  },
-  "greenhouse:coinbase": {
-   "ok": true,
-   "fetched": 221
   },
   "greenhouse:discord": {
    "ok": true,
@@ -94,18 +94,6 @@
    "ok": true,
    "fetched": 152
   },
-  "greenhouse:reddit": {
-   "ok": true,
-   "fetched": 175
-  },
-  "greenhouse:duolingo": {
-   "ok": true,
-   "fetched": 61
-  },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 726
-  },
   "list:Simplify Summer 2027": {
    "ok": true,
    "fetched": 4521
@@ -114,29 +102,25 @@
    "ok": true,
    "fetched": 256
   },
-  "greenhouse:doordashusa": {
+  "greenhouse:reddit": {
    "ok": true,
-   "fetched": 389
+   "fetched": 175
   },
-  "greenhouse:twitch": {
+  "greenhouse:anthropic": {
    "ok": true,
-   "fetched": 46
+   "fetched": 727
+  },
+  "greenhouse:duolingo": {
+   "ok": true,
+   "fetched": 61
   },
   "greenhouse:asana": {
    "ok": true,
    "fetched": 116
   },
-  "greenhouse:verkada": {
+  "greenhouse:doordashusa": {
    "ok": true,
-   "fetched": 361
-  },
-  "greenhouse:brex": {
-   "ok": true,
-   "fetched": 283
-  },
-  "greenhouse:gitlab": {
-   "ok": true,
-   "fetched": 228
+   "fetched": 388
   },
   "greenhouse:mongodb": {
    "ok": true,
@@ -146,33 +130,49 @@
    "ok": true,
    "fetched": 392
   },
+  "greenhouse:twitch": {
+   "ok": true,
+   "fetched": 46
+  },
+  "greenhouse:gitlab": {
+   "ok": true,
+   "fetched": 228
+  },
+  "greenhouse:verkada": {
+   "ok": true,
+   "fetched": 361
+  },
+  "greenhouse:brex": {
+   "ok": true,
+   "fetched": 283
+  },
   "greenhouse:elastic": {
    "ok": true,
    "fetched": 324
-  },
-  "ashby:cohere": {
-   "ok": true,
-   "fetched": 135
   },
   "ashby:linear": {
    "ok": true,
    "fetched": 32
   },
+  "ashby:ramp": {
+   "ok": true,
+   "fetched": 183
+  },
   "ashby:1password": {
    "ok": true,
    "fetched": 62
   },
-  "ashby:wealthsimple": {
+  "ashby:cohere": {
    "ok": true,
-   "fetched": 21
+   "fetched": 135
   },
   "ashby:notion": {
    "ok": true,
    "fetched": 173
   },
-  "ashby:ramp": {
+  "ashby:wealthsimple": {
    "ok": true,
-   "fetched": 183
+   "fetched": 21
   },
   "ashby:plaid": {
    "ok": true,
@@ -194,11 +194,19 @@
    "ok": true,
    "fetched": 33
   },
+  "workday:Capital One": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
   },
-  "workday:Capital One": {
+  "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
@@ -206,21 +214,13 @@
    "ok": true,
    "fetched": 149
   },
-  "workday:Clio": {
-   "ok": true,
-   "fetched": 173
-  },
-  "workday:Motorola Solutions": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:Salesforce": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:Autodesk": {
    "ok": true,
    "fetched": 5
+  },
+  "workday:Clio": {
+   "ok": true,
+   "fetched": 173
   },
   "workday:NVIDIA": {
    "ok": true,
@@ -234,19 +234,19 @@
    "ok": true,
    "fetched": 200
   },
-  "workday:TD Bank": {
-   "ok": true,
-   "fetched": 200
-  },
   "amazon": {
    "ok": true,
    "fetched": 123
   },
-  "workday:Intel": {
+  "workday:TD Bank": {
    "ok": true,
    "fetched": 200
   },
   "workday:BMO": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Intel": {
    "ok": true,
    "fetched": 200
   }
@@ -285,6 +285,26 @@
    "category": "Software",
    "terms": [
     "Winter 2027"
+   ],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "c5d8a1a725a8",
+   "company": "Astera Labs",
+   "title": "Signal Integrity Engineer Intern",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Fall 2027"
    ],
    "posted": "2026-12-19",
    "pay": null,
@@ -377,6 +397,24 @@
    "url": "https://go.vansh.nyc/25X",
    "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "7f3c231842db",
+   "company": "Setpoint Medical Corporation",
+   "title": "Software/Firmware Engineering Co-op",
+   "locations": [
+    "Valencia, CA"
+   ],
+   "url": "https://go.vansh.nyc/26b",
+   "source": "CSCareers (vanshb03)",
+   "category": "Hardware",
    "terms": [],
    "posted": "2026-12-18",
    "pay": null,
@@ -540,6 +578,26 @@
    "source": "SpeedyApply AI/ML",
    "category": "Data & ML",
    "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "9f5d96170c03",
+   "company": "CSL",
+   "title": "Co-Op Data Science / Analytics - Spring 2027",
+   "locations": [
+    "King of Prussia, PA"
+   ],
+   "url": "https://csl.wd1.myworkdayjobs.com/en-US/csl_external/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294684",
+   "source": "SpeedyApply AI/ML",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027"
+   ],
    "posted": "2026-12-18",
    "pay": null,
    "regions": [
@@ -723,26 +781,6 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "8344651c9cca",
-   "company": "CSL",
-   "title": "Data Science / Analytics Co-op",
-   "locations": [
-    "King of Prussia, PA"
-   ],
-   "url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294684",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Winter 2027"
-   ],
-   "posted": "2026-12-17",
    "pay": null,
    "regions": [
     "US"
@@ -2118,6 +2156,26 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "faacbf4df3a5",
+   "company": "OCLC",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Dublin, OH"
+   ],
+   "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-06",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "bb8351d03c1b",
    "company": "Intel",
    "title": "IT LTG Student Systems Analyst",
@@ -2818,6 +2876,24 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "3676fb630937",
+   "company": "Propio",
+   "title": "AI Engineering Intern",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "url": "https://go.vansh.nyc/268",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-10-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "a416ab326eda",
    "company": "General Motors",
    "title": "2027 Summer Intern - Onboard Autonomy - Embodied AI - Masters",
@@ -2856,6 +2932,45 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "592d164251ae",
+   "company": "Tenstorrent",
+   "title": "RISC-5 CPU Intern",
+   "locations": [
+    "Boston, MA",
+    "Austin, TX",
+    "Santa Clara, CA",
+    "Fort Collins, CO"
+   ],
+   "url": "https://go.vansh.nyc/267",
+   "source": "CSCareers (vanshb03)",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-10-06",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "46c1f7432a0f",
+   "company": "Acuity",
+   "title": "Data and AI Intern",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "url": "https://go.vansh.nyc/266",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-09-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "f60c5b4ae9a2",
    "company": "Astranis Space Technologies",
    "title": "Flight Software Intern - Summer 2027",
@@ -2870,6 +2985,28 @@
     "Summer 2027"
    ],
    "posted": "2026-09-23",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "e6b2de8972a7",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-21",
    "pay": null,
    "regions": [
     "US"
@@ -2947,6 +3084,24 @@
    "terms": [
     "Summer 2027"
    ],
+   "posted": "2026-09-03",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "1bb85e348c30",
+   "company": "Schonfeld",
+   "title": "Business Analytics Intern",
+   "locations": [
+    "New York, NY"
+   ],
+   "url": "https://go.vansh.nyc/261",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
    "posted": "2026-09-03",
    "pay": null,
    "regions": [
@@ -3038,6 +3193,25 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-09-01",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "3de7c36782c1",
+   "company": "Skyworks",
+   "title": "Data Engineering Co-op",
+   "locations": [
+    "Remote",
+    "United States"
+   ],
+   "url": "https://go.vansh.nyc/260",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-08-27",
    "pay": null,
    "regions": [
     "US"
@@ -10122,27 +10296,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "1a308935385e",
-   "company": "Qualcomm",
-   "title": "Government Technologies Engineering Intern - Qgov",
-   "locations": [
-    "Boulder, CO",
-    "San Diego, CA"
-   ],
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720740540",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-17"
-  },
-  {
    "id": "c563d481aebb",
    "company": "Qualcomm",
    "title": "Machine Learning and Artificial Intelligence Engineering Intern",
@@ -10203,6 +10356,27 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "1a308935385e",
+   "company": "Qualcomm",
+   "title": "Government Technologies Engineering Intern - Qgov",
+   "locations": [
+    "Boulder, CO",
+    "San Diego, CA"
+   ],
+   "url": "https://qualcomm.eightfold.ai/careers/job/446720740540",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "ab3588f5898a",
    "company": "Qualcomm",
    "title": "Automotive Engineer Intern",
@@ -10215,7 +10389,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-09-18",
+   "posted": "2026-09-17",
    "pay": null,
    "regions": [
     "US"
@@ -19579,26 +19753,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "2dd7665ba614",
-   "company": "OCLC",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Dublin, OH"
-   ],
-   "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-06",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "175bd292f8b9",
    "company": "Give and Go",
    "title": "Data Analyst Intern",
@@ -22953,7 +23107,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-09-09",
+   "posted": "2026-09-08",
    "pay": null,
    "regions": [
     "US"
@@ -86236,28 +86390,6 @@
    "first_seen": "2026-10-29"
   },
   {
-   "id": "e72412a9689a",
-   "company": "Ernst & Young",
-   "title": "Vector Capitalization Intern - Multiple Teams",
-   "locations": [
-    "Houston, TX",
-    "Dallas, TX",
-    "Atlanta, GA"
-   ],
-   "url": "https://eyglobal.yello.co/jobs/LBmQQDFgzrEW53QwXVMXLw?job_board_id=c1riT--B2O-KySgYWsZO1Q",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-04",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-10-29"
-  },
-  {
    "id": "1281cd41dde3",
    "company": "Powertown",
    "title": "Forward Deployed Engineer Intern",
@@ -86287,6 +86419,28 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-09-04",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-10-29"
+  },
+  {
+   "id": "e72412a9689a",
+   "company": "Ernst & Young",
+   "title": "Vector Capitalization Intern - Multiple Teams",
+   "locations": [
+    "Houston, TX",
+    "Dallas, TX",
+    "Atlanta, GA"
+   ],
+   "url": "https://eyglobal.yello.co/jobs/LBmQQDFgzrEW53QwXVMXLw?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-03",
    "pay": null,
    "regions": [
     "US"
