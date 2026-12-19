@@ -1,30 +1,22 @@
 {
- "updated_at": "2026-12-19T08:29:08+00:00",
- "count": 5202,
+ "updated_at": "2026-12-19T14:32:44+00:00",
+ "count": 5294,
  "sources": {
-  "list:SpeedyApply US": {
-   "ok": true,
-   "fetched": 664
-  },
   "list:SpeedyApply International": {
    "ok": true,
    "fetched": 58
   },
-  "list:SpeedyApply AI/ML": {
+  "list:SpeedyApply US": {
    "ok": true,
-   "fetched": 618
-  },
-  "greenhouse:databricks": {
-   "ok": true,
-   "fetched": 745
-  },
-  "greenhouse:stripe": {
-   "ok": true,
-   "fetched": 742
+   "fetched": 664
   },
   "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
    "fetched": 231
+  },
+  "list:SpeedyApply AI/ML": {
+   "ok": true,
+   "fetched": 618
   },
   "greenhouse:figma": {
    "ok": true,
@@ -34,17 +26,33 @@
    "ok": true,
    "fetched": 69
   },
-  "greenhouse:dropbox": {
-   "ok": true,
-   "fetched": 78
-  },
   "greenhouse:cloudflare": {
    "ok": true,
    "fetched": 561
   },
+  "list:CSCareers (vanshb03)": {
+   "ok": true,
+   "fetched": 2905
+  },
+  "greenhouse:dropbox": {
+   "ok": true,
+   "fetched": 78
+  },
+  "greenhouse:stripe": {
+   "ok": true,
+   "fetched": 741
+  },
   "greenhouse:samsara": {
    "ok": true,
    "fetched": 312
+  },
+  "greenhouse:affirm": {
+   "ok": true,
+   "fetched": 219
+  },
+  "greenhouse:databricks": {
+   "ok": true,
+   "fetched": 745
   },
   "greenhouse:pinterest": {
    "ok": true,
@@ -54,17 +62,17 @@
    "ok": true,
    "fetched": 189
   },
-  "greenhouse:affirm": {
+  "greenhouse:okta": {
    "ok": true,
-   "fetched": 219
+   "fetched": 331
+  },
+  "greenhouse:coinbase": {
+   "ok": true,
+   "fetched": 221
   },
   "greenhouse:robinhood": {
    "ok": true,
    "fetched": 214
-  },
-  "list:CSCareers (vanshb03)": {
-   "ok": true,
-   "fetched": 2906
   },
   "greenhouse:lyft": {
    "ok": true,
@@ -74,25 +82,25 @@
    "ok": true,
    "fetched": 82
   },
-  "greenhouse:okta": {
+  "list:Simplify Summer 2027": {
    "ok": true,
-   "fetched": 331
-  },
-  "greenhouse:coinbase": {
-   "ok": true,
-   "fetched": 221
-  },
-  "greenhouse:hootsuite": {
-   "ok": true,
-   "fetched": 18
+   "fetched": 4519
   },
   "greenhouse:discord": {
    "ok": true,
    "fetched": 23
   },
-  "greenhouse:doordashusa": {
+  "greenhouse:hootsuite": {
    "ok": true,
-   "fetched": 389
+   "fetched": 18
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 726
+  },
+  "greenhouse:scaleai": {
+   "ok": true,
+   "fetched": 152
   },
   "greenhouse:duolingo": {
    "ok": true,
@@ -106,49 +114,41 @@
    "ok": true,
    "fetched": 258
   },
-  "greenhouse:anthropic": {
+  "greenhouse:doordashusa": {
    "ok": true,
-   "fetched": 726
-  },
-  "greenhouse:scaleai": {
-   "ok": true,
-   "fetched": 152
-  },
-  "greenhouse:asana": {
-   "ok": true,
-   "fetched": 116
-  },
-  "greenhouse:twitch": {
-   "ok": true,
-   "fetched": 46
+   "fetched": 389
   },
   "greenhouse:datadog": {
    "ok": true,
    "fetched": 392
   },
-  "greenhouse:brex": {
+  "greenhouse:twitch": {
    "ok": true,
-   "fetched": 283
+   "fetched": 46
+  },
+  "greenhouse:mongodb": {
+   "ok": true,
+   "fetched": 455
   },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 228
   },
+  "greenhouse:asana": {
+   "ok": true,
+   "fetched": 116
+  },
+  "greenhouse:brex": {
+   "ok": true,
+   "fetched": 283
+  },
   "greenhouse:verkada": {
    "ok": true,
    "fetched": 361
   },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 4518
-  },
   "greenhouse:elastic": {
    "ok": true,
    "fetched": 324
-  },
-  "greenhouse:mongodb": {
-   "ok": true,
-   "fetched": 455
   },
   "ashby:linear": {
    "ok": true,
@@ -158,77 +158,41 @@
    "ok": true,
    "fetched": 62
   },
+  "ashby:cohere": {
+   "ok": true,
+   "fetched": 135
+  },
   "ashby:wealthsimple": {
    "ok": true,
    "fetched": 21
-  },
-  "ashby:ramp": {
-   "ok": true,
-   "fetched": 183
   },
   "ashby:notion": {
    "ok": true,
    "fetched": 173
   },
-  "ashby:plaid": {
+  "ashby:ramp": {
    "ok": true,
-   "fetched": 129
+   "fetched": 183
   },
   "ashby:snowflake": {
    "ok": true,
    "fetched": 404
   },
-  "ashby:cohere": {
+  "ashby:plaid": {
    "ok": true,
-   "fetched": 135
+   "fetched": 129
   },
   "ashby:openai": {
    "ok": true,
-   "fetched": 908
-  },
-  "workday:NVIDIA": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
+   "fetched": 907
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
    "fetched": 100
   },
-  "workday:Motorola Solutions": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:TD Bank": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:Clio": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:RBC (students)": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:RBC": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:Adobe": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
   "workday:SOTI": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:BMO": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:Intel": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "fetched": 33
   },
   "workday:Netflix": {
    "ok": true,
@@ -238,20 +202,76 @@
    "ok": true,
    "fetched": 200
   },
+  "workday:Clio": {
+   "ok": true,
+   "fetched": 173
+  },
+  "workday:RBC (students)": {
+   "ok": true,
+   "fetched": 149
+  },
   "workday:Autodesk": {
    "ok": true,
    "fetched": 5
   },
-  "amazon": {
+  "workday:Motorola Solutions": {
    "ok": true,
-   "fetched": 123
+   "fetched": 200
   },
   "workday:Salesforce": {
    "ok": true,
    "fetched": 200
+  },
+  "workday:RBC": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:NVIDIA": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Adobe": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:TD Bank": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Intel": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:BMO": {
+   "ok": true,
+   "fetched": 200
+  },
+  "amazon": {
+   "ok": true,
+   "fetched": 123
   }
  },
  "postings": [
+  {
+   "id": "e2e69c63c11f",
+   "company": "Tesla",
+   "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://www.tesla.com/careers/search/job/293527",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
   {
    "id": "63e5f5d467c3",
    "company": "Redwood Research",
@@ -283,6 +303,114 @@
    "terms": [
     "Summer 2027"
    ],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "0153a22b1389",
+   "company": "Motorola Solutions",
+   "title": "Firmware Validation, Co-Op",
+   "locations": [
+    "Vancouver, Canada"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836",
+   "source": "Workday",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2f3f4ffa287d",
+   "company": "RBC (students)",
+   "title": "2027 Enterprise Strategic Client Group, Sports Advisory & Global Investment Office Summer Intern (3 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise-Strategic-Client-Group--Sports-Advisory---Global-Investment-Office-Summer-Intern--3-months-_R-0000195696",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "59379ad712fa",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "EDMONTON, Alberta, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/EDMONTON-Alberta-Canada/Client-Advisor-Intern_R-0000195351",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "111b88f649ed",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "BURLINGTON, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BURLINGTON-Ontario-Canada/Client-Advisor-Intern_R-0000195615",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "23d96167d97f",
+   "company": "Intel",
+   "title": "Facilities Services Undergraduate Intern",
+   "locations": [
+    "US, Arizona, Phoenix"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "a6c8994f8659",
+   "company": "Intel",
+   "title": "Graduate Technical Intern - Foundry Construction Engineering",
+   "locations": [
+    "US, Arizona, Phoenix"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
    "posted": "2026-12-18",
    "pay": null,
    "regions": [
@@ -331,6 +459,799 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "f836b866cca7",
+   "company": "TD Bank",
+   "title": "Intern/Co-op - TD Wealth",
+   "locations": [
+    "Toronto, Ontario"
+   ],
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Intern-Co-op---TD-Wealth_R_1528480",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "7c3fdeb8174e",
+   "company": "TD Bank",
+   "title": "Intern/Co-op – TDS CIB",
+   "locations": [
+    "Toronto, Ontario"
+   ],
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Intern---Co-Op-I_R_1528484",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "e7cf9ee667f3",
+   "company": "RBC (students)",
+   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (WAM)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--WAM-_R-0000195478",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "58935ed23b85",
+   "company": "RBC (students)",
+   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (8 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--8-months-_R-0000195442",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "594a12364400",
+   "company": "RBC (students)",
+   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (4 months)",
+   "locations": [
+    "VANCOUVER, British Columbia, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--4-months-_R-0000195476",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "6da82c717426",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Summer Student (4 months)",
+   "locations": [
+    "SASKATOON, Saskatchewan, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/SASKATOON-Saskatchewan-Canada/XMLNAME-2027-Wealth-Management--Summer-Student--4-months-_R-0000195543",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2bf6cc583859",
+   "company": "RBC",
+   "title": "2027 Summer - CLAO, Communications & Engagement Coordinator Intern (8 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Communications---Engagement-Coordinator-Intern--8-Months-_R-0000195049",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "5e072dbb1538",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "KELOWNA, British Columbia, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/KELOWNA-British-Columbia-Canada/Client-Advisor-Intern_R-0000194830",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "15cea7e46838",
+   "company": "RBC",
+   "title": "Financial Planner Intern",
+   "locations": [
+    "YELLOWKNIFE, Northwest Territories, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/YELLOWKNIFE-Northwest-Territories-Canada/Financial-Planner-Intern_R-0000195263",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "e8a032e2f4d7",
+   "company": "Adobe",
+   "title": "2027 Intern - User Researcher",
+   "locations": [
+    "San Jose"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "c11c0dc25480",
+   "company": "Nokia",
+   "title": "Opto-Electronic Integration Research Co-op",
+   "locations": [
+    "New Providence, NJ"
+   ],
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "c9aa9cb2657d",
+   "company": "Motorola Solutions",
+   "title": "Systems Engineering Intern - 2027 Internship (Hybrid) / Stagiaire en ingénierie des systèmes - Stage pratique 2027 (Hybride)",
+   "locations": [
+    "Gatineau, Canada, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Systems-Engineering-Intern---2027-Internship--Hybrid----Stagiaire-en-ingnierie-des-systmes---Stage-pratique-2027--Hybride-_R70706",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "23923c1e49e9",
+   "company": "Motorola Solutions",
+   "title": "Presale Business Manager - Summer 2027 Internship",
+   "locations": [
+    "Linthicum, MD, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Linthicum-MD/Presale-Business-Manager---Summer-2027-Internship_R69724",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "b5dfae7c3ba6",
+   "company": "TD Bank",
+   "title": "Actuarial Intern/Co-op (Summer 2027)",
+   "locations": [
+    "Toronto, Ontario"
+   ],
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Summer-2027-_R_1528168",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "71cfb7d679b0",
+   "company": "TD Bank",
+   "title": "Commercial National Accounts Intern/Co-op",
+   "locations": [
+    "Toronto, Ontario"
+   ],
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Commercial-National-Accounts-Intern-Co-op_R_1526446",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "cabb97b9f2c8",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management , Summer Intern",
+   "locations": [
+    "VAUGHAN, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VAUGHAN-Ontario-Canada/XMLNAME-2027-Wealth-Management---Summer-Intern_R-0000194622",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "107578e3662c",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Summer Co-Op (4 months)",
+   "locations": [
+    "170 BLOOR ST W:TORONTO"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/170-BLOOR-ST-WTORONTO/XMLNAME-2027-Wealth-Management--Summer-Co-Op--4-months-_R-0000195380",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "cdca7a25ceba",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Summer Student (4 months)",
+   "locations": [
+    "NORTH BATTLEFORD, Saskatchewan, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/NORTH-BATTLEFORD-Saskatchewan-Canada/XMLNAME-2027-Wealth-Management--Summer-Student--4-months-_R-0000195310",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "b6a579a9332a",
+   "company": "RBC",
+   "title": "Banking Advisor Intern",
+   "locations": [
+    "MILTON, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MILTON-Ontario-Canada/Banking-Advisor-Intern_R-0000195264",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "09d023d12dce",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "MILTON, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MILTON-Ontario-Canada/Client-Advisor-Intern_R-0000195267",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "7b99093013d3",
+   "company": "Intel",
+   "title": "Facilities Technician Intern",
+   "locations": [
+    "US, Arizona, Phoenix"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "fb7af15aad76",
+   "company": "Motorola Solutions",
+   "title": "Upgrade Operations Engineering 2027 Intern",
+   "locations": [
+    "Greater Chicago Area, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-2027-Intern_R71544-1",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "6357663e4b73",
+   "company": "Motorola Solutions",
+   "title": "Public Safety Product Operations Intern - Summer 2027 Internship",
+   "locations": [
+    "Chicago, IL, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "dea7a5156419",
+   "company": "Motorola Solutions",
+   "title": "Communications Systems Engineering Intern (2027 Internship) - In Office",
+   "locations": [
+    "Allen, TX (TX139)"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Communications-Systems-Engineering-Intern--2027-Internship----In-Office_R70065",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "08748d4ecb35",
+   "company": "RBC (students)",
+   "title": "Summer 2027, Personal Banking- Client Advisor Student Intern",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern_R-0000195288-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "7d97a5c53f7d",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "WINDSOR, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/WINDSOR-Ontario-Canada/Client-Advisor-Intern_R-0000195439",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "b1c39749f085",
+   "company": "RBC",
+   "title": "Summer 2027 - CRE, Global Supplier Management Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Summer-2027---CRE--Global-Supplier-Management-Intern--4-Months-_R-0000195178",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "f0fbb57d0d5b",
+   "company": "RBC",
+   "title": "2027 Summer - HR, Benefits Delivery Intern (4 Months)",
+   "locations": [
+    "MISSISSAUGA, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Summer---HR--Benefits-Delivery-Intern--4-Months-_R-0000194305",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "03cab766b5a3",
+   "company": "RBC",
+   "title": "2027 Summer - HR, Pension Delivery Intern (4 Months)",
+   "locations": [
+    "MISSISSAUGA, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Summer---HR--Pension-Delivery-Intern--4-Months-_R-0000194221-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "9167510f6fbe",
+   "company": "RBC",
+   "title": "2027 Summer - Actuarial Analyst Intern (4-16 Months)",
+   "locations": [
+    "MISSISSAUGA, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Summer---Actuarial-Analyst-Intern--4-16-Months-_R-0000035680",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "7064d509db61",
+   "company": "RBC",
+   "title": "2027 Summer - ECCO, Process Risk COE Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Process-Risk-COE-Intern--4-Months-_R-0000194379",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "3bb12a504b3c",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "SEPT-ÎLES, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/SEPT-LES-Quebec-Canada/Client-Advisor-Intern_R-0000193542-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "8bc39f2762c8",
+   "company": "RBC",
+   "title": "Relationship Manager, Business Markets Intern",
+   "locations": [
+    "LLOYDMINSTER, Alberta, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/LLOYDMINSTER-Alberta-Canada/Relationship-Manager--Business-Markets-Intern_R-0000195234-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "073108ec1be9",
+   "company": "Adobe",
+   "title": "2027 Intern - Integrated GTM Strategy",
+   "locations": [
+    "San Jose"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "b541f5105d4a",
+   "company": "Intel",
+   "title": "Agentic AI - Data Science & Analytics (Graduate Intern)",
+   "locations": [
+    "US, Oregon, Hillsboro"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-15",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "176dd38e7a8b",
+   "company": "RBC (students)",
+   "title": "2027 Summer - Client Advisor Student Intern",
+   "locations": [
+    "QUÉBEC, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/QUBEC-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195202",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-14",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "1c075b21ba4e",
+   "company": "RBC (students)",
+   "title": "2027 Summer - Client Advisor Student Intern",
+   "locations": [
+    "MONTRÉAL, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195188",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-14",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "43b8b3e0900f",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management , Summer Intern",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2026-Wealth-Management---Summer-Intern_R-0000194615",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-14",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "22a88efb5c81",
+   "company": "RBC (students)",
+   "title": "2027 Summer - Client Advisor Student Intern",
+   "locations": [
+    "ROUYN-NORANDA, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/ROUYN-NORANDA-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195006",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-14",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2d492771e1dc",
+   "company": "RBC (students)",
+   "title": "2027 Summer - Client Advisor Student Intern",
+   "locations": [
+    "GATINEAU, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/GATINEAU-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195003",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-14",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "d6bcd88824e5",
+   "company": "RBC (students)",
+   "title": "2027 Summer - Client Advisor Student Intern",
+   "locations": [
+    "SAINT-JEAN-SUR-RICHELIEU, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/SAINT-JEAN-SUR-RICHELIEU-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000194986",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-14",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "cdadaf38446b",
+   "company": "RBC (students)",
+   "title": "2027 Summer - Client Advisor Student Intern",
+   "locations": [
+    "SHERBROOKE, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/SHERBROOKE-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000194979",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-14",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "e3a10bb9b759",
    "company": "Workday",
    "title": "Data Scientist Intern",
@@ -345,6 +1266,60 @@
    "pay": null,
    "regions": [
     "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2bacc45b47f9",
+   "company": "RBC (students)",
+   "title": "2027 PH&N IC, Investment Strategy & Solutions Summer Co-Op (4 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-IC--Investment-Strategy---Solutions-Summer-Co-Op--4-months-_R-0000194282",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-11",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "91ec5335c0e7",
+   "company": "RBC (students)",
+   "title": "2027 PH&N IC, Investment Strategy & Solutions Summer Co-Op (4 months)",
+   "locations": [
+    "MONTRÉAL, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/XMLNAME-2027-PH-N-IC--Investment-Strategy---Solutions-Summer-Co-Op--4-months-_R-0000194321",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-11",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "20c276618700",
+   "company": "SOTI",
+   "title": "Quality Assurance Specialist Intern - (May 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern----May-2027---12-Months-_R10793-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-11",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2026-12-19"
   },
@@ -365,6 +1340,797 @@
    "pay": null,
    "regions": [
     "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "a18605cdb657",
+   "company": "Motorola Solutions",
+   "title": "Test Engineering Summer Internship 2027",
+   "locations": [
+    "Greater Chicago Area"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-10",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "a6230da39cbd",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Summer UX Designer Intern (4-8 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-UX-Designer-Intern--4-8-months-_R-0000194779",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-10",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "761552201e3c",
+   "company": "SOTI",
+   "title": "Quality Assurance Specialist Intern - Android (May 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern---Android--May-2027---12-Months-_R10651",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-10",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "46b358a8dada",
+   "company": "RBC (students)",
+   "title": "Summer 2027- Indigenous Student Internship, Quebec",
+   "locations": [
+    "800 RUE DE LA GAUCHETIÈRE O, SUITE 4021:MONTRÉAL"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/800-RUE-DE-LA-GAUCHETIRE-O-SUITE-4021MONTRAL/Summer-2027--Indigenous-Student-Internship--Quebec_R-0000194628",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-09",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "3f5f3434e285",
+   "company": "GE Vernova",
+   "title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+   "locations": [
+    "Washington, DC",
+    "Cambridge, UK"
+   ],
+   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "20b594a3b59a",
+   "company": "SOTI",
+   "title": "Quality Assurance Specialist Intern - (January 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern----January-27--12--Months-_R10770",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "b1f242249126",
+   "company": "SOTI",
+   "title": "Software Developer in Test Intern (May 2027 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-in-Test-Intern--May-2027-12-Months-_R10676",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "fb5103ed54cb",
+   "company": "SOTI",
+   "title": "Software Developer Intern - Android (May 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "58b45fbdc122",
+   "company": "SOTI",
+   "title": "Software Developer Intern (May 2027 - 12 months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "61ae24bb317d",
+   "company": "SOTI",
+   "title": "Software Developer Intern - SOTI XSight (May 2027 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-07",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "84d4c8b4e5e0",
+   "company": "SOTI",
+   "title": "Quality Assurance Specialist Intern - SOTI Connect (January 2027 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern---SOTI-Connect--January-2027-12-Months-_R10555",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-07",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ebb38f3d4dc6",
+   "company": "SOTI",
+   "title": "QA Intern (May 2027, 12 months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/QA-Intern--May-2027--12-months-_R10610",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-07",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "bb8351d03c1b",
+   "company": "Intel",
+   "title": "IT LTG Student Systems Analyst",
+   "locations": [
+    "Costa Rica, San Jose"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/IT-LTG-Student-Systems-Analyst_JR0288638",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-03",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "956babc2b1ab",
+   "company": "Motorola Solutions",
+   "title": "Cyber Security - 2027 Summer Internship (Chicago Hybrid)",
+   "locations": [
+    "Chicago, IL, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-02",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2d29ec499903",
+   "company": "Motorola Solutions",
+   "title": "SOC Analyst Intern (2027 Internship Program)",
+   "locations": [
+    "San Antonio, TX"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/SOC-Analyst-Intern--2027-Internship-Program-_R70855",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-01",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "aa99460051c7",
+   "company": "SOTI",
+   "title": "Field & Channel Marketing Intern (Jan 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Field---Channel-Marketing-Intern--Jan-2027---12-Months-_R10765",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-30",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "3755f8ef5a15",
+   "company": "NVIDIA",
+   "title": "Cost Accountant Intern, Global Operations and Manufacturing - Summer 2027",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-25",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "27ce66dc3263",
+   "company": "Zoox",
+   "title": "Process Improvement Intern - Customer Support",
+   "locations": [
+    "Foster City, CA"
+   ],
+   "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "23cd292c1925",
+   "company": "Motorola Solutions",
+   "title": "Software System Technologist Intern (Summer 2027 Internship)",
+   "locations": [
+    "Allen, TX (TX139)"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "bf63cf409c95",
+   "company": "Motorola Solutions",
+   "title": "Software System Technologist Intern (Summer 2027 Internship)",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "69a113c03ebf",
+   "company": "Motorola Solutions",
+   "title": "Repair Effectiveness Internship Summer 2027",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Repair-Effectiveness-Internship-Summer-2027_R68426",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "3881eeb8d0c7",
+   "company": "Motorola Solutions",
+   "title": "Global Sales Operations - 2027 Internship",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Global-Sales-Operations---2027-Internship_R69254",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "bb7f7ebda211",
+   "company": "Motorola Solutions",
+   "title": "Presales Business Manager - Internship 2027",
+   "locations": [
+    "Allen, TX (TX139), More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Presales-Business-Manager---Internship-2027_R70094",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "acbae2b2236a",
+   "company": "Motorola Solutions",
+   "title": "Quality & Process Engineer Summer Internship 2027",
+   "locations": [
+    "Elgin, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Elgin-IL/Quality---Process-Engineer-Summer-Internship-2027_R68673",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "0a08693697a7",
+   "company": "Motorola Solutions",
+   "title": "COEE Presales System Engineer (2027 Internship)",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/COEE-Presales-System-Engineer--2027-Internship-_R68359",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "77bfc6f12569",
+   "company": "Motorola Solutions",
+   "title": "Supply Chain Internship - Summer 2027 (Hybrid)",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Supply-Chain-Internship---Summer-2027--Hybrid-_R69245",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "a030833e17da",
+   "company": "Motorola Solutions",
+   "title": "Junior Presales Business Manager (Ecosystem) - Internship 2027",
+   "locations": [
+    "Allen, TX (TX139), More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Junior-Presales-Business-Manager--Ecosystem----Internship-2027_R69243",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "855a1c855e3e",
+   "company": "RBC (students)",
+   "title": "Intern",
+   "locations": [
+    "Denver, Colorado, United States of America"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/Denver-Colorado-United-States-of-America/Intern_R-0000089779",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ea4a0c1d46c4",
+   "company": "RBC (students)",
+   "title": "Summer Intern",
+   "locations": [
+    "Mequon, Wisconsin, United States of America"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/Mequon-Wisconsin-United-States-of-America/Summer-Intern_R-0000088830",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ce1e4ab1f2ad",
+   "company": "RBC (students)",
+   "title": "Financial Solutions Intern",
+   "locations": [
+    "Fort Collins, Colorado, United States of America"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/Fort-Collins-Colorado-United-States-of-America/Financial-Solutions-Intern_R-0000081516",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "a5a60561d4f2",
+   "company": "RBC (students)",
+   "title": "Summer Intern",
+   "locations": [
+    "Minneapolis, Minnesota, United States of America"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/Minneapolis-Minnesota-United-States-of-America/Summer-Intern_R-0000084927",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "914c65ec7f17",
+   "company": "SOTI",
+   "title": "Associate Product Manager Intern (SOTI Connect) (May 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-Connect---May-2027---12-Months-_R10615",
+   "source": "Workday",
+   "category": "Product",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "5edb914d5730",
+   "company": "SOTI",
+   "title": "Product Marketing Intern – (May 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Product-Marketing-Intern----May-2027---12-Months-_R10567-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "b9fe9ad98bdb",
+   "company": "Adobe",
+   "title": "2027 Intern - Experience Researcher",
+   "locations": [
+    "San Jose"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Experience-Researcher_R172996",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "de1246871026",
+   "company": "Adobe",
+   "title": "2027 Intern - Brand Creative",
+   "locations": [
+    "San Francisco"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "7cc5f0f0ea85",
+   "company": "Adobe",
+   "title": "2027 Intern - Video Production",
+   "locations": [
+    "San Francisco"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Video-Production_R173409",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2b8dd3e7c08a",
+   "company": "Adobe",
+   "title": "2027 Intern - Sales Velocity Analyst",
+   "locations": [
+    "New York"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/XMLNAME-2027-Intern---Sales-Velocity-Analyst_R171869",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ecbaa06a45ab",
+   "company": "Adobe",
+   "title": "2027 Intern - Emerging Technology & Innovation",
+   "locations": [
+    "San Jose"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "e843e47d7faa",
+   "company": "Adobe",
+   "title": "2027 Intern - FP&A Finance & Reporting",
+   "locations": [
+    "San Jose"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---FP-A-Finance---Reporting_R173005",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "f33f4413e290",
+   "company": "Adobe",
+   "title": "2027 Intern - Digital Strategy Analyst, Strategic Advisory",
+   "locations": [
+    "New York"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/XMLNAME-2027-Intern---Digital-Strategy-Analyst_R171828",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "c14fd32925e4",
+   "company": "Intel",
+   "title": "Compiler Engineering Graduate Intern",
+   "locations": [
+    "Canada, Toronto"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "93704f5c03af",
+   "company": "Intel",
+   "title": "PnP Lab Eng. Intern Worker",
+   "locations": [
+    "Costa Rica, San Jose"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/PnP-Lab-Eng-Intern-Worker_JR0289168",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "72745dd3f8e4",
+   "company": "Intel",
+   "title": "Intel Foundry/PCC Semiconductor Manufacturing Student Technician – ICE Program",
+   "locations": [
+    "US, Oregon, Hillsboro"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-PCC-Semiconductor-Manufacturing-Student-Technician---ICE-Program_JR0288600",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
    ],
    "first_seen": "2026-12-19"
   },
@@ -405,6 +2171,48 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "e6b2de8972a7",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "65c794fa391c",
+   "company": "North Atlantic Industries",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Bohemia, NY"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501273",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-14",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "f461350a0ca1",
    "company": "Amazon",
    "title": "Software Development Engineer Intern, ROBOTICS - 2027",
@@ -419,6 +2227,26 @@
    "pay": null,
    "regions": [
     "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "53410baf3531",
+   "company": "Dick's Sporting Goods",
+   "title": "Retail Analytics Intern - Corporate Internship",
+   "locations": [
+    "Pittsburgh, PA"
+   ],
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Retail-Analytics---Summer-2027-Corporate-Internship_202608785-1",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-07",
+   "pay": null,
+   "regions": [
+    "US"
    ],
    "first_seen": "2026-12-19"
   },
@@ -1730,64 +3558,6 @@
    "source": "SpeedyApply US",
    "category": "Software",
    "terms": [],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "aa4a2c4b295e",
-   "company": "Motorola Solutions",
-   "title": "2027 Software Engineering Summer Internship",
-   "locations": [
-    "Plantation, FL"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125",
-   "source": "SpeedyApply US",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "8b517e2735e4",
-   "company": "Motorola Solutions",
-   "title": "Intern - Applications Engineer I - Software - Spring 2027",
-   "locations": [
-    "Los Angeles, CA"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752",
-   "source": "SpeedyApply US",
-   "category": "Software",
-   "terms": [
-    "Winter 2027"
-   ],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "5c60963a0bf0",
-   "company": "Motorola Solutions",
-   "title": "Android Platform Software Engineering Intern - Summer 2027",
-   "locations": [
-    "Plantation, FL +1"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
-   "source": "SpeedyApply US",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
    "posted": "2026-12-18",
    "pay": null,
    "regions": [
@@ -3454,6 +5224,64 @@
    "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "aa4a2c4b295e",
+   "company": "Motorola Solutions",
+   "title": "2027 Software Engineering Summer Internship",
+   "locations": [
+    "Plantation, FL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "8b517e2735e4",
+   "company": "Motorola Solutions",
+   "title": "Intern - Applications Engineer I - Software (Spring 2027)",
+   "locations": [
+    "Los Angeles, CA"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "5c60963a0bf0",
+   "company": "Motorola Solutions",
+   "title": "Android Platform Software Engineering Intern - Summer 2027",
+   "locations": [
+    "Plantation, FL, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
    "posted": "2026-12-17",
    "pay": null,
    "regions": [
@@ -8133,26 +9961,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "f15455a90a3c",
-   "company": "HP Inc.",
-   "title": "Software and Engineering Intern - Imaging and Print",
-   "locations": [
-    "Corvallis, OR"
-   ],
-   "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-08-27",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-17"
-  },
-  {
    "id": "dc996dd87158",
    "company": "AmerisourceBergen",
    "title": "IT Software Development Intern",
@@ -10298,13 +12106,13 @@
   },
   {
    "id": "409551c6733b",
-   "company": "Royal Bank of Canada",
-   "title": "Technical Systems Analyst Co-op - Technology & Operations",
+   "company": "RBC",
+   "title": "2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months",
    "locations": [
-    "Toronto, ON, Canada"
+    "TORONTO, Ontario, Canada"
    ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
-   "source": "Simplify Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
+   "source": "Workday",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -11066,13 +12874,13 @@
   },
   {
    "id": "96f9d72d6765",
-   "company": "Royal Bank of Canada",
-   "title": "Procurement Analyst Intern",
+   "company": "RBC",
+   "title": "2027 Summer - CAO, Procurement Analyst Intern (4 Months)",
    "locations": [
-    "Toronto, ON, Canada"
+    "TORONTO, Ontario, Canada"
    ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1",
-   "source": "Simplify Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1",
+   "source": "Workday",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
@@ -14276,12 +16084,12 @@
   {
    "id": "ea9a764424f4",
    "company": "Motorola Solutions",
-   "title": "Software Developer Intern",
+   "title": "Software Development Intern - Summer 2027 Internship",
    "locations": [
-    "Utah"
+    "Utah Remote Work"
    ],
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -17643,26 +19451,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "ae4d81aebfed",
-   "company": "Propio Language Services",
-   "title": "Data Analytics Intern",
-   "locations": [
-    "Overland Park, KS"
-   ],
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-08",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "e7e617836952",
    "company": "ArchWell Health",
    "title": "Medical Economics Intern",
@@ -20604,26 +22392,6 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "20b213ad6c38",
-   "company": "Hologic",
-   "title": "Software Engineer Co-op",
-   "locations": [
-    "Marlborough, MA"
-   ],
-   "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [
-    "Winter 2027"
-   ],
-   "posted": "2026-12-10",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-11"
-  },
-  {
    "id": "ee196417436d",
    "company": "BioMarin",
    "title": "Data Management Science Intern",
@@ -22586,12 +24354,12 @@
   {
    "id": "26b5af24c7a9",
    "company": "Motorola Solutions",
-   "title": "Embedded Software Intern",
+   "title": "2027 Summer Internship - Embedded Software",
    "locations": [
     "Schaumburg, IL"
    ],
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Hardware",
    "terms": [
     "Summer 2027"
@@ -23629,12 +25397,12 @@
   {
    "id": "2493a3c9a62d",
    "company": "Motorola Solutions",
-   "title": "Edge AI Engineer Intern",
+   "title": "Edge AI Engineering Intern (Summer 2027)",
    "locations": [
     "Plantation, FL"
    ],
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
@@ -23649,13 +25417,13 @@
   {
    "id": "eee47e16836b",
    "company": "Motorola Solutions",
-   "title": "Audio Software Engineering Intern",
+   "title": "Audio Software Engineering Intern (Summer 2027)",
    "locations": [
     "Plantation, FL"
    ],
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
+   "source": "Workday",
+   "category": "Software",
    "terms": [
     "Summer 2027"
    ],
@@ -28454,13 +30222,13 @@
   },
   {
    "id": "edd9d311965d",
-   "company": "Royal Bank of Canada",
-   "title": "Data Team Co-op",
+   "company": "RBC (students)",
+   "title": "2027 PH&N Institutional, Summer Data Team Co-Op (4 months)",
    "locations": [
-    "Vancouver, BC, Canada"
+    "VANCOUVER, British Columbia, Canada"
    ],
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
@@ -30264,26 +32032,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "0d99ec6acf09",
-   "company": "Motorola Solutions",
-   "title": "Data Scientist Intern - Summer 2027 Internship Program",
-   "locations": [
-    "Schaumburg, IL"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
-   "source": "SpeedyApply AI/ML",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-04",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "ba8b99133e9d",
    "company": "Oshkosh",
    "title": "Autonomy Intern - Summer 2027",
@@ -30377,6 +32125,26 @@
    "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
    "terms": [],
+   "posted": "2026-12-03",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "0d99ec6acf09",
+   "company": "Motorola Solutions",
+   "title": "Data Scientist Intern (Summer 2027 Internship Program)",
+   "locations": [
+    "Schaumburg, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
    "posted": "2026-12-03",
    "pay": null,
    "regions": [
@@ -34546,12 +36314,12 @@
   {
    "id": "2729a56ee225",
    "company": "SOTI",
-   "title": "Software Developer Intern - Full-Stack Development",
+   "title": "Software Developer Intern - Full-Stack Development (May 2027 - 12 months)",
    "locations": [
-    "Mississauga, ON, Canada"
+    "Mississauga, Canada – Meadowvale Office (HQ)"
    ],
    "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Software",
    "terms": [],
    "posted": "2026-12-01",
@@ -38034,26 +39802,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "a5f5248736f4",
-   "company": "Trane Technologies",
-   "title": "AI Intern - AI Product Management - AI Controls Integration",
-   "locations": [
-    "Montreal, QC, Canada"
-   ],
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-7608",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-08-31",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-02"
   },
@@ -45149,12 +46897,12 @@
   {
    "id": "a23f91b2a93a",
    "company": "Motorola Solutions",
-   "title": "Systems Engineering Intern",
+   "title": "North America (NA) Systems Engineering Operations Internship - 2027",
    "locations": [
-    "Chicago, IL"
+    "Chicago, IL, More..."
    ],
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/North-America--NA--Systems-Engineering-Operations-Internship----2027_R70657",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Software",
    "terms": [],
    "posted": "2026-11-11",
@@ -46527,27 +48275,6 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-10-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "dc807a8fd3f4",
-   "company": "Microsoft",
-   "title": "Researcher Intern - Coreai",
-   "locations": [
-    "Redmond, WA",
-    "Mountain View, CA"
-   ],
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-15",
    "pay": null,
    "regions": [
     "US"
@@ -60430,12 +62157,12 @@
   {
    "id": "6284f526c729",
    "company": "Adobe",
-   "title": "Security Engineer Intern",
+   "title": "2027 Intern - Security Engineer",
    "locations": [
-    "San Jose, CA"
+    "San Jose"
    ],
-   "url": "https://go.vansh.nyc/cM",
-   "source": "CSCareers (vanshb03)",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001",
+   "source": "Workday",
    "category": "Software",
    "terms": [],
    "posted": "2026-10-15",
@@ -67339,26 +69066,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "3c2a7ae28f3a",
-   "company": "North Atlantic Industries",
-   "title": "Electrical Engineer Power Intern",
-   "locations": [
-    "Bohemia, NY"
-   ],
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501161",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "d58e5a55cbb0",
    "company": "Honeywell Aerospace",
    "title": "Software Engineer Intern",
@@ -68095,12 +69802,12 @@
   {
    "id": "d5e8cc91ef74",
    "company": "Motorola Solutions",
-   "title": "Electrical Engineer Intern",
+   "title": "Electrical Engineering Intern-Summer 2027",
    "locations": [
     "Plantation, FL"
    ],
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Hardware",
    "terms": [
     "Summer 2027"
@@ -83119,12 +84826,12 @@
   {
    "id": "87d89c6681b7",
    "company": "SOTI",
-   "title": "Associate Product Manager Intern",
+   "title": "Associate Product Manager Intern (SOTI XSight) (May 2027 - 12 Months)",
    "locations": [
-    "Mississauga, ON, Canada"
+    "Mississauga, Canada – Meadowvale Office (HQ)"
    ],
    "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-XSight---May-2027---12-Months-_R10614",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Product",
    "terms": [
     "Summer 2027"
@@ -86122,13 +87829,13 @@
   {
    "id": "b0b91c37d9fe",
    "company": "Adobe",
-   "title": "AI & Architecture Intern",
+   "title": "2027 Intern - AI & Architecture",
    "locations": [
-    "San Jose, CA"
+    "San Jose"
    ],
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
+   "source": "Workday",
+   "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
@@ -98311,9 +100018,9 @@
    "company": "Stripe",
    "title": "Data Analyst, Intern",
    "locations": [
-    "New York, Seattle, South San Francisco HQ"
+    "Toronto"
    ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194287",
    "source": "Greenhouse",
    "category": "Data & ML",
    "terms": [
@@ -98324,7 +100031,7 @@
    "posted": "2026-08-31",
    "pay": "$60/hr",
    "regions": [
-    "US"
+    "Canada"
    ],
    "first_seen": "2026-10-21"
   },
