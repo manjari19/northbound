@@ -1,30 +1,34 @@
 {
- "updated_at": "2026-12-20T17:10:33+00:00",
- "count": 5252,
+ "updated_at": "2026-12-20T20:41:10+00:00",
+ "count": 5255,
  "sources": {
-  "list:SpeedyApply US": {
+  "greenhouse:stripe": {
    "ok": true,
-   "fetched": 659
-  },
-  "list:SpeedyApply International": {
-   "ok": true,
-   "fetched": 57
+   "fetched": 740
   },
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 621
   },
-  "greenhouse:faire": {
+  "list:SpeedyApply US": {
    "ok": true,
-   "fetched": 69
+   "fetched": 659
   },
   "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
-   "fetched": 228
+   "fetched": 224
   },
-  "list:CSCareers (vanshb03)": {
+  "greenhouse:databricks": {
    "ok": true,
-   "fetched": 2926
+   "fetched": 744
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 4519
+  },
+  "list:SpeedyApply International": {
+   "ok": true,
+   "fetched": 57
   },
   "greenhouse:figma": {
    "ok": true,
@@ -34,37 +38,41 @@
    "ok": true,
    "fetched": 560
   },
-  "greenhouse:databricks": {
+  "greenhouse:faire": {
    "ok": true,
-   "fetched": 744
-  },
-  "greenhouse:stripe": {
-   "ok": true,
-   "fetched": 741
+   "fetched": 69
   },
   "greenhouse:samsara": {
    "ok": true,
-   "fetched": 308
-  },
-  "greenhouse:pinterest": {
-   "ok": true,
-   "fetched": 129
+   "fetched": 309
   },
   "greenhouse:dropbox": {
    "ok": true,
    "fetched": 78
   },
+  "greenhouse:airbnb": {
+   "ok": true,
+   "fetched": 190
+  },
   "greenhouse:affirm": {
    "ok": true,
    "fetched": 218
   },
-  "greenhouse:okta": {
+  "greenhouse:pinterest": {
    "ok": true,
-   "fetched": 331
+   "fetched": 129
   },
   "greenhouse:lyft": {
    "ok": true,
    "fetched": 141
+  },
+  "greenhouse:robinhood": {
+   "ok": true,
+   "fetched": 215
+  },
+  "greenhouse:hootsuite": {
+   "ok": true,
+   "fetched": 18
   },
   "greenhouse:instacart": {
    "ok": true,
@@ -74,13 +82,13 @@
    "ok": true,
    "fetched": 221
   },
-  "greenhouse:robinhood": {
+  "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 215
+   "fetched": 2933
   },
-  "list:Simplify Summer 2027": {
+  "greenhouse:okta": {
    "ok": true,
-   "fetched": 4519
+   "fetched": 330
   },
   "greenhouse:doordashusa": {
    "ok": true,
@@ -90,25 +98,13 @@
    "ok": true,
    "fetched": 23
   },
-  "greenhouse:scaleai": {
-   "ok": true,
-   "fetched": 152
-  },
-  "greenhouse:airbnb": {
-   "ok": true,
-   "fetched": 190
-  },
-  "greenhouse:hootsuite": {
-   "ok": true,
-   "fetched": 18
-  },
   "greenhouse:anthropic": {
    "ok": true,
    "fetched": 725
   },
-  "greenhouse:roblox": {
+  "greenhouse:scaleai": {
    "ok": true,
-   "fetched": 257
+   "fetched": 152
   },
   "greenhouse:reddit": {
    "ok": true,
@@ -118,6 +114,10 @@
    "ok": true,
    "fetched": 61
   },
+  "greenhouse:roblox": {
+   "ok": true,
+   "fetched": 257
+  },
   "greenhouse:datadog": {
    "ok": true,
    "fetched": 392
@@ -126,33 +126,41 @@
    "ok": true,
    "fetched": 116
   },
-  "greenhouse:twitch": {
-   "ok": true,
-   "fetched": 46
-  },
   "greenhouse:brex": {
    "ok": true,
    "fetched": 278
   },
-  "greenhouse:verkada": {
+  "greenhouse:twitch": {
    "ok": true,
-   "fetched": 361
+   "fetched": 46
   },
   "greenhouse:mongodb": {
    "ok": true,
    "fetched": 455
   },
-  "ashby:linear": {
-   "ok": true,
-   "fetched": 32
-  },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 228
   },
-  "ashby:cohere": {
+  "greenhouse:elastic": {
    "ok": true,
-   "fetched": 135
+   "fetched": 323
+  },
+  "greenhouse:verkada": {
+   "ok": true,
+   "fetched": 361
+  },
+  "ashby:ramp": {
+   "ok": true,
+   "fetched": 183
+  },
+  "ashby:linear": {
+   "ok": true,
+   "fetched": 32
+  },
+  "ashby:wealthsimple": {
+   "ok": true,
+   "fetched": 21
   },
   "ashby:1password": {
    "ok": true,
@@ -161,18 +169,6 @@
   "ashby:notion": {
    "ok": true,
    "fetched": 172
-  },
-  "ashby:ramp": {
-   "ok": true,
-   "fetched": 183
-  },
-  "greenhouse:elastic": {
-   "ok": true,
-   "fetched": 323
-  },
-  "ashby:wealthsimple": {
-   "ok": true,
-   "fetched": 21
   },
   "ashby:plaid": {
    "ok": true,
@@ -186,6 +182,10 @@
    "ok": true,
    "fetched": 904
   },
+  "ashby:cohere": {
+   "ok": true,
+   "fetched": 135
+  },
   "smartrecruiters:BoschGroup": {
    "ok": true,
    "fetched": 100
@@ -194,11 +194,19 @@
    "ok": true,
    "fetched": 33
   },
+  "workday:Capital One": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
   },
-  "workday:Capital One": {
+  "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
@@ -213,14 +221,6 @@
   "workday:Autodesk": {
    "ok": true,
    "fetched": 5
-  },
-  "workday:Motorola Solutions": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:Salesforce": {
-   "ok": true,
-   "fetched": 200
   },
   "workday:NVIDIA": {
    "ok": true,
@@ -238,15 +238,15 @@
    "ok": true,
    "fetched": 123
   },
+  "workday:Intel": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:TD Bank": {
    "ok": true,
    "fetched": 200
   },
   "workday:BMO": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:Intel": {
    "ok": true,
    "fetched": 200
   }
@@ -268,6 +268,114 @@
    "pay": null,
    "regions": [
     "Canada"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "7ba62a907599",
+   "company": "Spectrum Brands",
+   "title": "AI & Automation Development Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://go.vansh.nyc/26k",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "cbbfb7969221",
+   "company": "Chicago Transit Authority",
+   "title": "Transit Data Analyst Intern",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://go.vansh.nyc/26l",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "5ee307def57b",
+   "company": "Chicago Transit Authority",
+   "title": "Safety Computer Asset/Data Analysis Intern",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://go.vansh.nyc/26m",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "fb366b5293bd",
+   "company": "Chicago Transit Authority",
+   "title": "Safety Data Analyst Intern",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://go.vansh.nyc/26n",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "bf47208a800e",
+   "company": "Chicago Transit Authority",
+   "title": "Project and Data Analytics Intern",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://go.vansh.nyc/26o",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "333b5eb27e7a",
+   "company": "Saint-Gobain",
+   "title": "Manufacturing Data & Business Intelligence Intern",
+   "locations": [
+    "New York, NY"
+   ],
+   "url": "https://go.vansh.nyc/26p",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
    ],
    "first_seen": "2026-12-20"
   },
@@ -930,6 +1038,26 @@
    "first_seen": "2026-12-20"
   },
   {
+   "id": "61ec8cbcc9fc",
+   "company": "7-Eleven",
+   "title": "Data Engineer Intern",
+   "locations": [
+    "Irving, TX"
+   ],
+   "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-08",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
    "id": "072ac326d1e5",
    "company": "TikTok",
    "title": "Software Engineer Intern",
@@ -1500,6 +1628,24 @@
     "Fall 2027"
    ],
    "posted": "2026-09-24",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "d55735dc7b33",
+   "company": "Oshkosh",
+   "title": "Autonomy Engineering Intern",
+   "locations": [
+    "Frederick, MD"
+   ],
+   "url": "https://go.vansh.nyc/26j",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-09-14",
    "pay": null,
    "regions": [
     "US"
@@ -3093,26 +3239,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "7e39f117dc34",
-   "company": "Rockwell Automation",
-   "title": "Robotics Research Co-op, Computer Vision (Summer 2027)",
-   "locations": [
-    "Waterloo, ON"
-   ],
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-10",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
    "id": "a18605cdb657",
    "company": "Motorola Solutions",
    "title": "Test Engineering Summer Internship 2027",
@@ -4195,28 +4321,6 @@
     "Summer 2027"
    ],
    "posted": "2026-09-23",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "e6b2de8972a7",
-   "company": "Tyler Technologies",
-   "title": "Software Development Intern - Summer 2027",
-   "locations": [
-    "Yarmouth, ME",
-    "Orono, ME",
-    "Falmouth, ME"
-   ],
-   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-21",
    "pay": null,
    "regions": [
     "US"
@@ -7653,26 +7757,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "22e4bbc61ad4",
-   "company": "Rockwell Automation",
-   "title": "Robotics Integration & Development Co-op (Summer 2027)",
-   "locations": [
-    "Waterloo, ON"
-   ],
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-10",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-18"
   },
@@ -17203,24 +17287,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "41e198d0631b",
-   "company": "Oshkosh",
-   "title": "Autonomy Engineering Intern",
-   "locations": [
-    "Frederick, MD"
-   ],
-   "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417",
-   "source": "SpeedyApply AI/ML",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "1aa849781309",
    "company": "KION Group",
    "title": "Quality Intern",
@@ -23598,7 +23664,7 @@
   },
   {
    "id": "d93f509cbf33",
-   "company": "Rockwell Automation",
+   "company": "Proofpoint",
    "title": "Software Developer Co-op (Summer 2027)",
    "locations": [
     "Toronto, ON"
@@ -87005,26 +87071,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "id": "0b674ddd2c3f",
-   "company": "NVIDIA",
-   "title": "ASIC Verification Intern (Summer 2027)",
-   "locations": [
-    "Toronto, ON"
-   ],
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Hardware",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-19",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-10-21"
-  },
-  {
    "id": "393f51f38afd",
    "company": "DiDi Global",
    "title": "Research Intern - Scene Understanding and Planning",
@@ -99260,9 +99306,9 @@
    "company": "Stripe",
    "title": "Data Analyst, Intern",
    "locations": [
-    "Toronto"
+    "New York, Seattle, South San Francisco HQ"
    ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
    "source": "Greenhouse",
    "category": "Data & ML",
    "terms": [
@@ -99273,7 +99319,7 @@
    "posted": "2026-08-31",
    "pay": "$60/hr",
    "regions": [
-    "Canada"
+    "US"
    ],
    "first_seen": "2026-10-21"
   },
