@@ -1,30 +1,22 @@
 {
- "updated_at": "2026-12-19T21:59:19+00:00",
- "count": 5286,
+ "updated_at": "2026-12-20T00:44:54+00:00",
+ "count": 5243,
  "sources": {
-  "list:Canadian Tech Internships (negarprh)": {
+  "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 223
-  },
-  "list:SpeedyApply AI/ML": {
-   "ok": true,
-   "fetched": 622
-  },
-  "list:SpeedyApply US": {
-   "ok": true,
-   "fetched": 660
+   "fetched": 2923
   },
   "list:SpeedyApply International": {
    "ok": true,
    "fetched": 57
   },
-  "greenhouse:figma": {
+  "list:SpeedyApply US": {
    "ok": true,
-   "fetched": 152
+   "fetched": 660
   },
-  "greenhouse:faire": {
+  "list:SpeedyApply AI/ML": {
    "ok": true,
-   "fetched": 69
+   "fetched": 622
   },
   "greenhouse:stripe": {
    "ok": true,
@@ -38,21 +30,29 @@
    "ok": true,
    "fetched": 561
   },
-  "greenhouse:samsara": {
+  "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
-   "fetched": 313
+   "fetched": 223
+  },
+  "greenhouse:dropbox": {
+   "ok": true,
+   "fetched": 78
+  },
+  "greenhouse:faire": {
+   "ok": true,
+   "fetched": 69
   },
   "greenhouse:affirm": {
    "ok": true,
    "fetched": 218
   },
-  "list:CSCareers (vanshb03)": {
+  "greenhouse:figma": {
    "ok": true,
-   "fetched": 2923
+   "fetched": 152
   },
-  "greenhouse:dropbox": {
+  "greenhouse:samsara": {
    "ok": true,
-   "fetched": 78
+   "fetched": 312
   },
   "greenhouse:pinterest": {
    "ok": true,
@@ -62,9 +62,17 @@
    "ok": true,
    "fetched": 189
   },
+  "greenhouse:okta": {
+   "ok": true,
+   "fetched": 331
+  },
   "greenhouse:coinbase": {
    "ok": true,
    "fetched": 221
+  },
+  "greenhouse:robinhood": {
+   "ok": true,
+   "fetched": 215
   },
   "greenhouse:lyft": {
    "ok": true,
@@ -74,65 +82,61 @@
    "ok": true,
    "fetched": 82
   },
-  "greenhouse:robinhood": {
+  "list:Simplify Summer 2027": {
    "ok": true,
-   "fetched": 215
-  },
-  "greenhouse:okta": {
-   "ok": true,
-   "fetched": 331
+   "fetched": 4520
   },
   "greenhouse:hootsuite": {
    "ok": true,
    "fetched": 18
   },
-  "greenhouse:discord": {
+  "greenhouse:doordashusa": {
    "ok": true,
-   "fetched": 23
+   "fetched": 388
   },
   "greenhouse:scaleai": {
    "ok": true,
    "fetched": 152
   },
-  "list:Simplify Summer 2027": {
+  "greenhouse:discord": {
    "ok": true,
-   "fetched": 4521
-  },
-  "greenhouse:roblox": {
-   "ok": true,
-   "fetched": 256
-  },
-  "greenhouse:reddit": {
-   "ok": true,
-   "fetched": 175
-  },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 727
+   "fetched": 23
   },
   "greenhouse:duolingo": {
    "ok": true,
    "fetched": 61
   },
-  "greenhouse:asana": {
+  "greenhouse:anthropic": {
    "ok": true,
-   "fetched": 116
+   "fetched": 727
   },
-  "greenhouse:doordashusa": {
+  "greenhouse:reddit": {
    "ok": true,
-   "fetched": 388
+   "fetched": 175
   },
-  "greenhouse:mongodb": {
+  "greenhouse:roblox": {
    "ok": true,
-   "fetched": 455
+   "fetched": 256
   },
   "greenhouse:datadog": {
    "ok": true,
    "fetched": 392
   },
+  "greenhouse:mongodb": {
+   "ok": true,
+   "fetched": 455
+  },
+  "greenhouse:asana": {
+   "ok": true,
+   "fetched": 116
+  },
   "greenhouse:twitch": {
    "ok": true,
    "fetched": 46
+  },
+  "greenhouse:brex": {
+   "ok": true,
+   "fetched": 283
   },
   "greenhouse:gitlab": {
    "ok": true,
@@ -142,10 +146,6 @@
    "ok": true,
    "fetched": 361
   },
-  "greenhouse:brex": {
-   "ok": true,
-   "fetched": 283
-  },
   "greenhouse:elastic": {
    "ok": true,
    "fetched": 324
@@ -154,9 +154,9 @@
    "ok": true,
    "fetched": 32
   },
-  "ashby:ramp": {
+  "ashby:wealthsimple": {
    "ok": true,
-   "fetched": 183
+   "fetched": 21
   },
   "ashby:1password": {
    "ok": true,
@@ -168,23 +168,23 @@
   },
   "ashby:notion": {
    "ok": true,
-   "fetched": 173
+   "fetched": 172
   },
-  "ashby:wealthsimple": {
+  "ashby:ramp": {
    "ok": true,
-   "fetched": 21
+   "fetched": 183
   },
-  "ashby:plaid": {
+  "ashby:openai": {
    "ok": true,
-   "fetched": 129
+   "fetched": 906
   },
   "ashby:snowflake": {
    "ok": true,
    "fetched": 404
   },
-  "ashby:openai": {
+  "ashby:plaid": {
    "ok": true,
-   "fetched": 906
+   "fetched": 129
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -206,21 +206,21 @@
    "ok": true,
    "fetched": 200
   },
-  "workday:Motorola Solutions": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:RBC (students)": {
    "ok": true,
    "fetched": 149
   },
-  "workday:Autodesk": {
+  "workday:Motorola Solutions": {
    "ok": true,
-   "fetched": 5
+   "fetched": 200
   },
   "workday:Clio": {
    "ok": true,
    "fetched": 173
+  },
+  "workday:Autodesk": {
+   "ok": true,
+   "fetched": 5
   },
   "workday:NVIDIA": {
    "ok": true,
@@ -234,19 +234,19 @@
    "ok": true,
    "fetched": 200
   },
-  "amazon": {
-   "ok": true,
-   "fetched": 123
-  },
   "workday:TD Bank": {
    "ok": true,
    "fetched": 200
   },
-  "workday:BMO": {
+  "workday:Intel": {
    "ok": true,
    "fetched": 200
   },
-  "workday:Intel": {
+  "amazon": {
+   "ok": false,
+   "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  "workday:BMO": {
    "ok": true,
    "fetched": 200
   }
@@ -2934,7 +2934,7 @@
   {
    "id": "592d164251ae",
    "company": "Tenstorrent",
-   "title": "RISC-5 CPU Intern",
+   "title": "RISC-V CPU Intern",
    "locations": [
     "Boston, MA",
     "Austin, TX",
@@ -2992,28 +2992,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "e6b2de8972a7",
-   "company": "Tyler Technologies",
-   "title": "Software Development Intern - Summer 2027",
-   "locations": [
-    "Yarmouth, ME",
-    "Orono, ME",
-    "Falmouth, ME"
-   ],
-   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
    "id": "65c794fa391c",
    "company": "North Atlantic Industries",
    "title": "Software Engineer Intern",
@@ -3036,15 +3014,15 @@
   {
    "id": "f461350a0ca1",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern, ROBOTICS - 2027",
+   "title": "Robotics Software Development Engineer Intern",
    "locations": [
-    "Toronto, Ontario, CAN"
+    "Toronto, Canada"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10535280/software-development-engineer-intern-robotics-2027",
-   "source": "Amazon",
+   "url": "https://go.vansh.nyc/1Ws",
+   "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [],
-   "posted": "2026-09-09",
+   "posted": "2026-09-10",
    "pay": null,
    "regions": [
     "Canada"
@@ -9969,24 +9947,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "8c2c9f59d501",
-   "company": "Amazon",
-   "title": "Technical Program Manager Intern 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10589099/technical-program-manager-intern-2027",
-   "source": "Amazon",
-   "category": "Product",
-   "terms": [],
-   "posted": "2026-10-26",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-17"
-  },
-  {
    "id": "e230ac22707b",
    "company": "Rivian and Volkswagen Group Technologies",
    "title": "Software Engineer Intern - Vehicle Controls",
@@ -14096,13 +14056,13 @@
   {
    "id": "8b7a5bd710f6",
    "company": "Amazon",
-   "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+   "title": "NLP Engineer Intern - Artificial General Intelligence",
    "locations": [
-    "Boston, Massachusetts, USA"
+    "Boston, MA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
-   "source": "Amazon",
-   "category": "Software",
+   "url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
@@ -16493,46 +16453,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "65c79d2ff6de",
-   "company": "Amazon",
-   "title": "Marketing Intern - Fauna Robotics, Summer 2027",
-   "locations": [
-    "New York, New York, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10628252/marketing-intern-fauna-robotics-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "7ea5b6d76286",
-   "company": "Amazon",
-   "title": "Aerospace Manufacturing Engineer Intern - Summer 2027",
-   "locations": [
-    "Kirkland, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "1aa849781309",
    "company": "KION Group",
    "title": "Quality Intern",
@@ -17220,92 +17140,16 @@
   {
    "id": "bc4a2e83a1d2",
    "company": "Amazon",
-   "title": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
+   "title": "Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027",
    "locations": [
-    "Austin, Texas, USA"
+    "Austin, TX"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027",
-   "source": "Amazon",
+   "url": "https://www.amazon.jobs/jobs/10628679/apply",
+   "source": "SpeedyApply US",
    "category": "Hardware",
    "terms": [],
    "posted": "2026-12-11",
    "pay": "$53/hr",
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "eec5a8f35981",
-   "company": "Amazon",
-   "title": "Associate Engagement Manager Intern, AWS Professional Services",
-   "locations": [
-    "Arlington, Virginia, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10627154/associate-engagement-manager-intern-aws-professional-services",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-11",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "ec8b82d61dad",
-   "company": "Amazon",
-   "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
-   "locations": [
-    "Arlington, Virginia, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-11",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "8125dba0e47c",
-   "company": "Amazon",
-   "title": "Creative Assistant Intern, Prime Video & Amazon MGM Studios – Summer 2027",
-   "locations": [
-    "Culver City, California, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10627301/creative-assistant-intern-prime-video-amazon-mgm-studios-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-11",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "ea65ceabc1c3",
-   "company": "Amazon",
-   "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
-   "locations": [
-    "Redmond, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
-   "source": "Amazon",
-   "category": "Hardware",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-11",
-   "pay": null,
    "regions": [
     "US"
    ],
@@ -17424,24 +17268,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "34d181f8f3fe",
-   "company": "Amazon",
-   "title": "Robotics - System Admin Engineer Intern 2027",
-   "locations": [
-    "Austin, Texas, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-03",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "34dc529b5152",
    "company": "Johnson Controls",
    "title": "Digital Engineering Intern",
@@ -17520,26 +17346,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "2d7c354b70ad",
-   "company": "Amazon",
-   "title": "Area Manager Intern - Summer 2027 (Colorado), University Recruiting",
-   "locations": [
-    "Loveland, Colorado, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10614085/area-manager-intern-summer-2027-colorado-university-recruiting",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-25",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "83f0c3ce9af8",
    "company": "Blueprint AI (Mental Health)",
    "title": "Product Engineering Intern",
@@ -17559,26 +17365,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "410aff5c6e33",
-   "company": "Amazon",
-   "title": "Human Resources Partner Intern, (Nationwide) - Summer 2027",
-   "locations": [
-    "Austin, Texas, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10612193/human-resources-partner-intern-nationwide-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-23",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "651ad40c4663",
    "company": "Bombardier",
    "title": "Software Engineer Intern",
@@ -17588,24 +17374,6 @@
    "url": "https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors",
    "source": "Simplify Summer 2027",
    "category": "Software",
-   "terms": [],
-   "posted": "2026-11-20",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "56b6af01d491",
-   "company": "Amazon",
-   "title": "Design Technologist Intern FY2027 (Summer)",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer",
-   "source": "Amazon",
-   "category": "Other",
    "terms": [],
    "posted": "2026-11-20",
    "pay": null,
@@ -17649,82 +17417,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "62131830468b",
-   "company": "Amazon",
-   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - East",
-   "locations": [
-    "Herndon, Virginia, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
-   "source": "Amazon",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "b80d6271d8a2",
-   "company": "Amazon",
-   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast",
-   "locations": [
-    "Umatilla, Oregon, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
-   "source": "Amazon",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "21871682033e",
-   "company": "Amazon",
-   "title": "2027 Applied Science Internship - Robotics - United States",
-   "locations": [
-    "North Reading, Massachusetts, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states",
-   "source": "Amazon",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-13",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "51af2e3395db",
-   "company": "Amazon",
-   "title": "Stagiaire consultant associé en livraison – AIML, Associate Delivery Consultant Intern – AIML, AWS Professional Services",
-   "locations": [
-    "Montreal, Quebec, CAN"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10602927/stagiaire-consultant-associe-en-livraison-aiml-associate-delivery-consultant-intern-aiml-aws-professional-services",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-11-12",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-15"
   },
@@ -17783,26 +17475,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "d331a7a22d7b",
-   "company": "Amazon",
-   "title": "Pathways Operations Manager Intern – Summer 2027 (Canada-Wide Opportunities)",
-   "locations": [
-    "Toronto, Ontario, CAN"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10601090/pathways-operations-manager-intern-summer-2027-canada-wide-opportunities",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-10",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-15"
   },
@@ -17883,178 +17555,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "ae960444c986",
-   "company": "Amazon",
-   "title": "Graduate Pharmacist Intern, Amazon Pharmacy",
-   "locations": [
-    "Plainfield, Indiana, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10593569/graduate-pharmacist-intern-amazon-pharmacy",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-10-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "146a80532bfb",
-   "company": "Amazon",
-   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
-   "locations": [
-    "Austin, Texas, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
-   "source": "Amazon",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-29",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "5c3ec3bed90a",
-   "company": "Amazon",
-   "title": "UX Researcher Intern – Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10592767/ux-researcher-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-29",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "74ee68d150e4",
-   "company": "Amazon",
-   "title": "UX Designer Intern – Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-29",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "a7a1ad61e32c",
-   "company": "Amazon",
-   "title": "Customer Acquisition Representative Intern – Summer 2027 (CAN)",
-   "locations": [
-    "Toronto, Ontario, CAN"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10590674/customer-acquisition-representative-intern-summer-2027-can",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-27",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "f9cb5e6a03ba",
-   "company": "Amazon",
-   "title": "Network Development Engineer Intern, 2027 Summer",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-27",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "2618707c46d7",
-   "company": "Amazon",
-   "title": "Tech Ops Engineer Intern, 2027 Tech Ops Intern",
-   "locations": [
-    "San Diego, California, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10588969/tech-ops-engineer-intern-2027-tech-ops-intern",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-10-26",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "1156e6529078",
-   "company": "Amazon",
-   "title": "2027 Amazon Air (Network Control Center) Supply Chain Manager Intern",
-   "locations": [
-    "Erlanger, Kentucky, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10587855/2027-amazon-air-network-control-center-supply-chain-manager-intern",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-10-23",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "62119d79c564",
-   "company": "Amazon",
-   "title": "2027 Amazon Air Supply Chain Manager Intern",
-   "locations": [
-    "Bellevue, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10587854/2027-amazon-air-supply-chain-manager-intern",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-10-23",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "97d82cff2d3e",
    "company": "KLA Corporation",
    "title": "Engineer Intern",
@@ -18064,24 +17564,6 @@
    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-Intern_2642277",
    "source": "Simplify Summer 2027",
    "category": "Hardware",
-   "terms": [],
-   "posted": "2026-10-22",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "ef1ecc8a98e9",
-   "company": "Amazon",
-   "title": "System Development Engineer Intern/Co-op, ROBOTICS - 2027",
-   "locations": [
-    "North Reading, Massachusetts, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027",
-   "source": "Amazon",
-   "category": "Software",
    "terms": [],
    "posted": "2026-10-22",
    "pay": null,
@@ -18110,102 +17592,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "c933b9f9f173",
-   "company": "Amazon",
-   "title": "Associate Delivery Consultant Intern, National Security, AWS Professional Services",
-   "locations": [
-    "Arlington, Virginia, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10585775/associate-delivery-consultant-intern-national-security-aws-professional-services",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-10-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "138abd2a069d",
-   "company": "Amazon",
-   "title": "Associate Delivery Consultant Intern, AWS Professional Services",
-   "locations": [
-    "Arlington, Virginia, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-10-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "6fd4ba133e59",
-   "company": "Amazon",
-   "title": "Creative Marketing Intern – Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10584130/creative-marketing-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-20",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "458daf91b288",
-   "company": "Amazon",
-   "title": "Industrial Design Engineer Intern , Summer 2027",
-   "locations": [
-    "Bellevue, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10584122/industrial-design-engineer-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-20",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "928570cc0123",
-   "company": "Amazon",
-   "title": "PDE Intern (Summer), Summer 2027",
-   "locations": [
-    "Sunnyvale, California, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10584152/pde-intern-summer-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-20",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "a9ad930c0cfe",
    "company": "RTX",
    "title": "Software Engineer Co-op",
@@ -18217,166 +17603,6 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-10-19",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "8fd0ce1e037d",
-   "company": "Amazon",
-   "title": "Customer Acquisition Representative Intern – Summer 2027",
-   "locations": [
-    "Arlington, Virginia, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10580807/customer-acquisition-representative-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-19",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "a051f578f340",
-   "company": "Amazon",
-   "title": "Communications Assistant Summer Intern – Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10578771/communications-assistant-summer-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "1e6169708c84",
-   "company": "Amazon",
-   "title": "Hardware Development Engineer Intern, Summer 2027",
-   "locations": [
-    "Sunnyvale, California, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Hardware",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-13",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "90b38e0cf0ca",
-   "company": "Amazon",
-   "title": "Supply Chain Manager Intern - Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10575291/supply-chain-manager-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "49d3470e81a3",
-   "company": "Amazon",
-   "title": "Sourcing Recruiter Intern – Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10575252/sourcing-recruiter-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "5ea0b08f8777",
-   "company": "Amazon",
-   "title": "Risk Specialist Intern – Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10575251/risk-specialist-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "6719c9f133c6",
-   "company": "Amazon",
-   "title": "General Marketing Specialist Intern – Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10575256/general-marketing-specialist-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "fc8d31490cb3",
-   "company": "Amazon",
-   "title": "Program Manager Intern – Summer 2027",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10575248/program-manager-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Product",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-09",
    "pay": null,
    "regions": [
     "US"
@@ -18400,24 +17626,6 @@
    "pay": null,
    "regions": [
     "Canada"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "4b5882ec57c2",
-   "company": "Amazon",
-   "title": "2027 Applied Science Internship - United States - Master's Student Science Recruiting",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
-   "source": "Amazon",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-09-30",
-   "pay": null,
-   "regions": [
-    "US"
    ],
    "first_seen": "2026-12-15"
   },
@@ -18455,42 +17663,6 @@
     "Summer 2027"
    ],
    "posted": "2026-09-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "148ce480c4e7",
-   "company": "Amazon",
-   "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
-   "locations": [
-    "North Reading, Massachusetts, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-09-10",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "cf9bc7016be8",
-   "company": "Amazon",
-   "title": "Supply Chain Manager Intern/Co-op, ROBOTICS - 2027",
-   "locations": [
-    "North Reading, Massachusetts, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10535281/supply-chain-manager-intern-co-op-robotics-2027",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-09-09",
    "pay": null,
    "regions": [
     "US"
@@ -25949,12 +25121,12 @@
   {
    "id": "92ed6b9f1ff3",
    "company": "Amazon",
-   "title": "Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test, Vehicle Design & Test, Prime Air-Dev",
+   "title": "Applied Scientist Intern - Prime Air Flight Sciences — Vehicle Design - Modeling - & Test - Vehicle Design & Test - Prime Air-Dev",
    "locations": [
-    "Seattle, Washington, USA"
+    "Seattle, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
-   "source": "Amazon",
+   "url": "https://www.amazon.jobs/jobs/10623992/apply",
+   "source": "SpeedyApply AI/ML",
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-12-04",
@@ -44784,6 +43956,24 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "d13c1cab20e5",
+   "company": "Amazon",
+   "title": "Associate Delivery Consultant Intern, AIML, AWS Professional Services",
+   "locations": [
+    "Toronto, Canada"
+   ],
+   "url": "https://go.vansh.nyc/1M0",
+   "source": "CSCareers (vanshb03)",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-11-27",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-11-26"
+  },
+  {
    "id": "d0f07a5667cc",
    "company": "Atoms",
    "title": "Software Engineer Intern",
@@ -45256,24 +44446,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "d13c1cab20e5",
-   "company": "Amazon",
-   "title": "Associate Delivery Consultant Intern – AIML, AWS Professional Services",
-   "locations": [
-    "Toronto, Ontario, CAN"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10601560/associate-delivery-consultant-intern-aiml-aws-professional-services",
-   "source": "Amazon",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-11-10",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-11-26"
   },
@@ -47026,12 +46198,14 @@
   {
    "id": "88192fd99ba9",
    "company": "Amazon",
-   "title": "Front-End Engineer Internship – 2027 (US)",
+   "title": "Front-End Engineer Intern",
    "locations": [
-    "Seattle, Washington, USA"
+    "Seattle, WA",
+    "Chicago, IL",
+    "Bellevue, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
-   "source": "Amazon",
+   "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+   "source": "Simplify Summer 2027",
    "category": "Software",
    "terms": [
     "Winter 2027",
@@ -47126,13 +46300,13 @@
   {
    "id": "40d4c5e484a9",
    "company": "Amazon",
-   "title": "Business Analyst Intern – Summer 2027",
+   "title": "Business Analyst Intern",
    "locations": [
-    "Bellevue, Washington, USA"
+    "Bellevue, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Product",
+   "url": "https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
@@ -52615,14 +51789,14 @@
   },
   {
    "id": "a44a2dad573a",
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
+   "company": "Western Digital",
+   "title": "Hardware Engineering Intern",
    "locations": [
-    "San Francisco, California, USA"
+    "San Jose, CA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
-   "source": "Amazon",
-   "category": "Software",
+   "url": "https://go.vansh.nyc/1sa",
+   "source": "CSCareers (vanshb03)",
+   "category": "Hardware",
    "terms": [],
    "posted": "2026-11-10",
    "pay": "$53/hr",
@@ -60669,12 +59843,12 @@
   {
    "id": "9cbb7c0bb4ac",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern, Amazon Leo - Summer 2027 (USA)",
+   "title": "Software Development Engineer Intern, Amazon Leo",
    "locations": [
-    "Redmond, Washington, USA"
+    "Redmond, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
-   "source": "Amazon",
+   "url": "https://go.vansh.nyc/hR",
+   "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -62212,12 +61386,12 @@
   {
    "id": "db5cae02343e",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
+   "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning",
    "locations": [
-    "Seattle, Washington, USA"
+    "Seattle, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
-   "source": "Amazon",
+   "url": "https://go.vansh.nyc/10y",
+   "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
@@ -63405,12 +62579,12 @@
   {
    "id": "99d86f3c4e6f",
    "company": "Amazon",
-   "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
+   "title": "Software Development Engineer Intern, Amazon Leo, Embedded Systems",
    "locations": [
-    "Redmond, Washington, USA"
+    "Redmond, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
-   "source": "Amazon",
+   "url": "https://go.vansh.nyc/g6",
+   "source": "CSCareers (vanshb03)",
    "category": "Hardware",
    "terms": [
     "Summer 2027"
@@ -64358,12 +63532,12 @@
   {
    "id": "e303f9cea3fd",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
+   "title": "Software Development Engineer Intern, Embedded Systems",
    "locations": [
-    "Seattle, Washington, USA"
+    "Seattle, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
-   "source": "Amazon",
+   "url": "https://go.vansh.nyc/g0",
+   "source": "CSCareers (vanshb03)",
    "category": "Hardware",
    "terms": [
     "Summer 2027"
@@ -64713,12 +63887,12 @@
   {
    "id": "2fae575e29cd",
    "company": "Amazon",
-   "title": "2027 Frontier AI & Robotics Internship (Undergraduate) - United States, Frontier AI & Robotics, Frontier AI & Robotics",
+   "title": "2027 Frontier AI & Robotics Internship - Undergraduate - United States - Frontier AI & Robotics - Frontier AI & Robotics",
    "locations": [
-    "San Francisco, California, USA"
+    "San Francisco, CA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
-   "source": "Amazon",
+   "url": "https://www.amazon.jobs/jobs/10564599/apply",
+   "source": "SpeedyApply AI/ML",
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-09-26",
@@ -65170,12 +64344,12 @@
   {
    "id": "de80f1d7958f",
    "company": "Amazon",
-   "title": "Security Engineer Internship – 2027 (US)",
+   "title": "Security Engineer Intern",
    "locations": [
-    "Seattle, Washington, USA"
+    "Seattle, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us",
-   "source": "Amazon",
+   "url": "https://go.vansh.nyc/1yo",
+   "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [],
    "posted": "2026-09-21",
@@ -65508,12 +64682,12 @@
   {
    "id": "597ee66ebd95",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern - Summer 2027 (CAN)",
+   "title": "Software Development Engineer Intern - Summer 2027 - CAN",
    "locations": [
-    "Vancouver, British Columbia, CAN"
+    "Vancouver, Canada"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
-   "source": "Amazon",
+   "url": "https://www.amazon.jobs/jobs/10553947/apply",
+   "source": "SpeedyApply International",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -84591,6 +83765,26 @@
    "first_seen": "2026-10-29"
   },
   {
+   "id": "19e604b7acf3",
+   "company": "Amazon",
+   "title": "ASIC Engineer Intern",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "url": "https://amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-10-22",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-10-29"
+  },
+  {
    "id": "bbb824d53086",
    "company": "Amazon",
    "title": "Applied Scientist Intern - Automated Reasoning",
@@ -85351,26 +84545,6 @@
     "Summer 2027"
    ],
    "posted": "2026-10-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "19e604b7acf3",
-   "company": "Amazon",
-   "title": "ASIC Engineer Intern, Summer 2027",
-   "locations": [
-    "Sunnyvale, California, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027",
-   "source": "Amazon",
-   "category": "Hardware",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-13",
    "pay": null,
    "regions": [
     "US"
@@ -88441,6 +87615,29 @@
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-10-14",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-10-21"
+  },
+  {
+   "id": "03067d76d3a4",
+   "company": "Amazon",
+   "title": "Hardware Development Engineer Intern Co-op - Robotics",
+   "locations": [
+    "North Reading, MA",
+    "Westborough, MA"
+   ],
+   "url": "https://amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-10-13",
    "pay": null,
    "regions": [
     "US"
@@ -92956,12 +92153,12 @@
   {
    "id": "27b67341ba50",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern, AWS Database - 2027 (US)",
+   "title": "Software Development Engineer Intern - AWS Database - 2027 - US",
    "locations": [
-    "Seattle, Washington, USA"
+    "Seattle, WA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
-   "source": "Amazon",
+   "url": "https://www.amazon.jobs/jobs/10565667/apply",
+   "source": "SpeedyApply US",
    "category": "Software",
    "terms": [],
    "posted": "2026-09-30",
@@ -93609,6 +92806,26 @@
    "first_seen": "2026-10-21"
   },
   {
+   "id": "02df0980a73c",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Summer 2027 - USA - Amazon Dedicated Cloud - ADC",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10559746/apply",
+   "source": "SpeedyApply US",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-25",
+   "pay": "$53/hr",
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-10-21"
+  },
+  {
    "id": "cee0bf695690",
    "company": "Reflect Orbital",
    "title": "Ground Software Engineering Intern",
@@ -93759,26 +92976,6 @@
    ],
    "posted": "2026-09-24",
    "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "02df0980a73c",
-   "company": "Amazon",
-   "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)",
-   "locations": [
-    "Seattle, Washington, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
-   "source": "Amazon",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-24",
-   "pay": "$53/hr",
    "regions": [
     "US"
    ],
@@ -97011,13 +96208,13 @@
   {
    "id": "4174c9cf335f",
    "company": "Amazon",
-   "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
+   "title": "Machine Learning Systems Software Development Engineer Intern - Annapurna Labs",
    "locations": [
-    "Toronto, Ontario, CAN"
+    "Toronto, ON, Canada"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
-   "source": "Amazon",
-   "category": "Data & ML",
+   "url": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
    "terms": [
     "Winter 2027",
     "Summer 2027",
@@ -97256,12 +96453,13 @@
   {
    "id": "399f8a1215ea",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern - Summer 2027 (USA)",
+   "title": "Software Development Engineer Intern - Summer",
    "locations": [
-    "Seattle, Washington, USA"
+    "Seattle, WA",
+    "Arlington County, Arlington, VA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
-   "source": "Amazon",
+   "url": "https://amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa",
+   "source": "Simplify Summer 2027",
    "category": "Software",
    "terms": [
     "Winter 2027",
@@ -97832,28 +97030,6 @@
    "terms": [],
    "posted": "2026-09-09",
    "pay": "$50/hr",
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "03067d76d3a4",
-   "company": "Amazon",
-   "title": "Hardware Development Engineer Intern/Co-Op, ROBOTICS - 2027",
-   "locations": [
-    "North Reading, Massachusetts, USA"
-   ],
-   "url": "https://www.amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027",
-   "source": "Amazon",
-   "category": "Hardware",
-   "terms": [
-    "Winter 2027",
-    "Summer 2027",
-    "Fall 2027"
-   ],
-   "posted": "2026-09-09",
-   "pay": null,
    "regions": [
     "US"
    ],
@@ -98590,12 +97766,12 @@
   {
    "id": "c1d9ecadb29b",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern/Co-Op, ROBOTICS - 2027",
+   "title": "Software Development Engineer Intern/Co-Op - ROBOTICS - 2027",
    "locations": [
-    "North Reading, Massachusetts, USA"
+    "North Reading, MA"
    ],
-   "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
-   "source": "Amazon",
+   "url": "https://www.amazon.jobs/jobs/10529525/apply",
+   "source": "SpeedyApply US",
    "category": "Software",
    "terms": [],
    "posted": "2026-09-04",
