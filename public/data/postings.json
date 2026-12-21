@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-20T20:41:10+00:00",
- "count": 5255,
+ "updated_at": "2026-12-21T00:20:11+00:00",
+ "count": 5259,
  "sources": {
-  "greenhouse:stripe": {
-   "ok": true,
-   "fetched": 740
-  },
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 621
+  },
+  "list:SpeedyApply International": {
+   "ok": true,
+   "fetched": 57
   },
   "list:SpeedyApply US": {
    "ok": true,
@@ -18,41 +18,37 @@
    "ok": true,
    "fetched": 224
   },
-  "greenhouse:databricks": {
-   "ok": true,
-   "fetched": 744
-  },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 4519
-  },
-  "list:SpeedyApply International": {
-   "ok": true,
-   "fetched": 57
-  },
   "greenhouse:figma": {
    "ok": true,
    "fetched": 152
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 560
   },
   "greenhouse:faire": {
    "ok": true,
    "fetched": 69
   },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 560
+  },
   "greenhouse:samsara": {
    "ok": true,
    "fetched": 309
+  },
+  "greenhouse:stripe": {
+   "ok": true,
+   "fetched": 740
   },
   "greenhouse:dropbox": {
    "ok": true,
    "fetched": 78
   },
-  "greenhouse:airbnb": {
+  "greenhouse:databricks": {
    "ok": true,
-   "fetched": 190
+   "fetched": 744
+  },
+  "list:CSCareers (vanshb03)": {
+   "ok": true,
+   "fetched": 2936
   },
   "greenhouse:affirm": {
    "ok": true,
@@ -60,7 +56,19 @@
   },
   "greenhouse:pinterest": {
    "ok": true,
-   "fetched": 129
+   "fetched": 128
+  },
+  "greenhouse:airbnb": {
+   "ok": true,
+   "fetched": 190
+  },
+  "greenhouse:coinbase": {
+   "ok": true,
+   "fetched": 221
+  },
+  "greenhouse:instacart": {
+   "ok": true,
+   "fetched": 82
   },
   "greenhouse:lyft": {
    "ok": true,
@@ -74,65 +82,57 @@
    "ok": true,
    "fetched": 18
   },
-  "greenhouse:instacart": {
-   "ok": true,
-   "fetched": 82
-  },
-  "greenhouse:coinbase": {
-   "ok": true,
-   "fetched": 221
-  },
-  "list:CSCareers (vanshb03)": {
-   "ok": true,
-   "fetched": 2933
-  },
   "greenhouse:okta": {
    "ok": true,
    "fetched": 330
   },
-  "greenhouse:doordashusa": {
+  "list:Simplify Summer 2027": {
    "ok": true,
-   "fetched": 388
-  },
-  "greenhouse:discord": {
-   "ok": true,
-   "fetched": 23
-  },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 725
+   "fetched": 4520
   },
   "greenhouse:scaleai": {
    "ok": true,
    "fetched": 152
   },
-  "greenhouse:reddit": {
+  "greenhouse:roblox": {
    "ok": true,
-   "fetched": 175
+   "fetched": 257
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 724
+  },
+  "greenhouse:discord": {
+   "ok": true,
+   "fetched": 23
   },
   "greenhouse:duolingo": {
    "ok": true,
    "fetched": 61
   },
-  "greenhouse:roblox": {
+  "greenhouse:asana": {
    "ok": true,
-   "fetched": 257
+   "fetched": 116
+  },
+  "greenhouse:reddit": {
+   "ok": true,
+   "fetched": 175
   },
   "greenhouse:datadog": {
    "ok": true,
    "fetched": 392
   },
-  "greenhouse:asana": {
+  "greenhouse:doordashusa": {
    "ok": true,
-   "fetched": 116
-  },
-  "greenhouse:brex": {
-   "ok": true,
-   "fetched": 278
+   "fetched": 388
   },
   "greenhouse:twitch": {
    "ok": true,
    "fetched": 46
+  },
+  "greenhouse:brex": {
+   "ok": true,
+   "fetched": 278
   },
   "greenhouse:mongodb": {
    "ok": true,
@@ -142,29 +142,33 @@
    "ok": true,
    "fetched": 228
   },
-  "greenhouse:elastic": {
-   "ok": true,
-   "fetched": 323
-  },
   "greenhouse:verkada": {
    "ok": true,
    "fetched": 361
   },
-  "ashby:ramp": {
+  "greenhouse:elastic": {
    "ok": true,
-   "fetched": 183
+   "fetched": 323
+  },
+  "ashby:cohere": {
+   "ok": true,
+   "fetched": 135
   },
   "ashby:linear": {
    "ok": true,
    "fetched": 32
   },
+  "ashby:1password": {
+   "ok": true,
+   "fetched": 62
+  },
   "ashby:wealthsimple": {
    "ok": true,
    "fetched": 21
   },
-  "ashby:1password": {
+  "ashby:snowflake": {
    "ok": true,
-   "fetched": 62
+   "fetched": 405
   },
   "ashby:notion": {
    "ok": true,
@@ -174,17 +178,13 @@
    "ok": true,
    "fetched": 129
   },
-  "ashby:snowflake": {
+  "ashby:ramp": {
    "ok": true,
-   "fetched": 404
+   "fetched": 183
   },
   "ashby:openai": {
    "ok": true,
    "fetched": 904
-  },
-  "ashby:cohere": {
-   "ok": true,
-   "fetched": 135
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -194,19 +194,11 @@
    "ok": true,
    "fetched": 33
   },
-  "workday:Capital One": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
   },
-  "workday:Salesforce": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:Motorola Solutions": {
+  "workday:Capital One": {
    "ok": true,
    "fetched": 200
   },
@@ -222,6 +214,14 @@
    "ok": true,
    "fetched": 5
   },
+  "workday:Motorola Solutions": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:NVIDIA": {
    "ok": true,
    "fetched": 200
@@ -234,15 +234,15 @@
    "ok": true,
    "fetched": 200
   },
+  "workday:TD Bank": {
+   "ok": true,
+   "fetched": 200
+  },
   "amazon": {
    "ok": true,
    "fetched": 123
   },
   "workday:Intel": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:TD Bank": {
    "ok": true,
    "fetched": 200
   },
@@ -252,6 +252,26 @@
   }
  },
  "postings": [
+  {
+   "id": "2d5243dc7f25",
+   "company": "AbbVie",
+   "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
+   "locations": [
+    "North Chicago, IL"
+   ],
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-20",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
   {
    "id": "201bbef05f67",
    "company": "iA Financial Group",
@@ -371,6 +391,60 @@
    "url": "https://go.vansh.nyc/26p",
    "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "9078f86fcfb5",
+   "company": "Chicago Transit Authority",
+   "title": "Transportation Planning Analytics Intern",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://go.vansh.nyc/26r",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "042b425b5ae3",
+   "company": "Indiana Department of Correction",
+   "title": "Governor's Intern, Office of Data and Analytics",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://go.vansh.nyc/26s",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "15dbe3e1a196",
+   "company": "SPX Technologies",
+   "title": "IT Intern",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://go.vansh.nyc/26t",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
    "terms": [],
    "posted": "2026-12-19",
    "pay": null,
@@ -1628,6 +1702,28 @@
     "Fall 2027"
    ],
    "posted": "2026-09-24",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "e6b2de8972a7",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-21",
    "pay": null,
    "regions": [
     "US"
@@ -29128,28 +29224,6 @@
    "source": "Simplify Summer 2027",
    "category": "Hardware",
    "terms": [],
-   "posted": "2026-12-06",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "e5aadfb15d37",
-   "company": "PNC Financial Services",
-   "title": "Data, Modeling, and Analytics Intern - Modeling",
-   "locations": [
-    "Tysons, VA",
-    "Pittsburgh, PA",
-    "East Brunswick, NJ"
-   ],
-   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
    "posted": "2026-12-06",
    "pay": null,
    "regions": [
@@ -99306,9 +99380,9 @@
    "company": "Stripe",
    "title": "Data Analyst, Intern",
    "locations": [
-    "New York, Seattle, South San Francisco HQ"
+    "Toronto"
    ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194287",
    "source": "Greenhouse",
    "category": "Data & ML",
    "terms": [
@@ -99319,7 +99393,7 @@
    "posted": "2026-08-31",
    "pay": "$60/hr",
    "regions": [
-    "US"
+    "Canada"
    ],
    "first_seen": "2026-10-21"
   },
