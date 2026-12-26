@@ -1,62 +1,66 @@
 {
- "updated_at": "2026-12-25T22:08:25+00:00",
- "count": 5368,
+ "updated_at": "2026-12-26T02:35:21+00:00",
+ "count": 5370,
  "sources": {
   "list:SpeedyApply International": {
    "ok": true,
    "fetched": 56
   },
-  "list:Canadian Tech Internships (negarprh)": {
+  "list:SpeedyApply US": {
    "ok": true,
-   "fetched": 209
+   "fetched": 647
   },
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 612
   },
-  "list:SpeedyApply US": {
+  "greenhouse:stripe": {
    "ok": true,
-   "fetched": 647
-  },
-  "greenhouse:figma": {
-   "ok": true,
-   "fetched": 152
-  },
-  "list:CSCareers (vanshb03)": {
-   "ok": true,
-   "fetched": 3035
-  },
-  "greenhouse:faire": {
-   "ok": true,
-   "fetched": 69
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 542
+   "fetched": 721
   },
   "greenhouse:databricks": {
    "ok": true,
    "fetched": 719
   },
-  "greenhouse:stripe": {
+  "greenhouse:figma": {
    "ok": true,
-   "fetched": 721
+   "fetched": 152
   },
-  "greenhouse:affirm": {
+  "greenhouse:faire": {
    "ok": true,
-   "fetched": 202
+   "fetched": 69
+  },
+  "list:Canadian Tech Internships (negarprh)": {
+   "ok": true,
+   "fetched": 209
+  },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 542
   },
   "greenhouse:dropbox": {
    "ok": true,
    "fetched": 82
   },
-  "greenhouse:samsara": {
-   "ok": true,
-   "fetched": 312
-  },
   "greenhouse:pinterest": {
    "ok": true,
    "fetched": 136
+  },
+  "greenhouse:affirm": {
+   "ok": true,
+   "fetched": 202
+  },
+  "list:CSCareers (vanshb03)": {
+   "ok": true,
+   "fetched": 3039
+  },
+  "greenhouse:samsara": {
+   "ok": true,
+   "fetched": 311
+  },
+  "greenhouse:instacart": {
+   "ok": true,
+   "fetched": 67
   },
   "greenhouse:airbnb": {
    "ok": true,
@@ -66,10 +70,6 @@
    "ok": true,
    "fetched": 218
   },
-  "greenhouse:lyft": {
-   "ok": true,
-   "fetched": 154
-  },
   "greenhouse:coinbase": {
    "ok": true,
    "fetched": 214
@@ -78,37 +78,37 @@
    "ok": true,
    "fetched": 21
   },
-  "greenhouse:instacart": {
-   "ok": true,
-   "fetched": 67
-  },
   "greenhouse:okta": {
    "ok": true,
    "fetched": 314
   },
+  "greenhouse:lyft": {
+   "ok": true,
+   "fetched": 154
+  },
   "list:Simplify Summer 2027": {
    "ok": true,
-   "fetched": 4675
-  },
-  "greenhouse:discord": {
-   "ok": true,
-   "fetched": 27
-  },
-  "greenhouse:duolingo": {
-   "ok": true,
-   "fetched": 61
+   "fetched": 4678
   },
   "greenhouse:scaleai": {
    "ok": true,
    "fetched": 145
   },
+  "greenhouse:discord": {
+   "ok": true,
+   "fetched": 27
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 736
+  },
   "greenhouse:reddit": {
    "ok": true,
    "fetched": 170
   },
-  "greenhouse:roblox": {
+  "greenhouse:duolingo": {
    "ok": true,
-   "fetched": 254
+   "fetched": 61
   },
   "greenhouse:doordashusa": {
    "ok": true,
@@ -118,10 +118,6 @@
    "ok": true,
    "fetched": 375
   },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 736
-  },
   "greenhouse:asana": {
    "ok": true,
    "fetched": 117
@@ -130,37 +126,41 @@
    "ok": true,
    "fetched": 46
   },
-  "greenhouse:brex": {
+  "greenhouse:roblox": {
    "ok": true,
-   "fetched": 283
-  },
-  "greenhouse:verkada": {
-   "ok": true,
-   "fetched": 364
-  },
-  "greenhouse:gitlab": {
-   "ok": true,
-   "fetched": 246
-  },
-  "greenhouse:elastic": {
-   "ok": true,
-   "fetched": 316
-  },
-  "ashby:linear": {
-   "ok": true,
-   "fetched": 30
+   "fetched": 254
   },
   "greenhouse:mongodb": {
    "ok": true,
    "fetched": 441
   },
-  "ashby:notion": {
+  "greenhouse:gitlab": {
    "ok": true,
-   "fetched": 174
+   "fetched": 246
+  },
+  "greenhouse:verkada": {
+   "ok": true,
+   "fetched": 364
+  },
+  "ashby:linear": {
+   "ok": true,
+   "fetched": 30
+  },
+  "greenhouse:brex": {
+   "ok": true,
+   "fetched": 283
   },
   "ashby:cohere": {
    "ok": true,
    "fetched": 141
+  },
+  "greenhouse:elastic": {
+   "ok": true,
+   "fetched": 316
+  },
+  "ashby:notion": {
+   "ok": true,
+   "fetched": 174
   },
   "ashby:ramp": {
    "ok": true,
@@ -180,7 +180,7 @@
   },
   "ashby:snowflake": {
    "ok": true,
-   "fetched": 399
+   "fetched": 398
   },
   "ashby:openai": {
    "ok": true,
@@ -194,11 +194,19 @@
    "ok": true,
    "fetched": 36
   },
+  "workday:Capital One": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
   },
-  "workday:Capital One": {
+  "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
@@ -210,21 +218,17 @@
    "ok": true,
    "fetched": 167
   },
-  "workday:Motorola Solutions": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:Autodesk": {
    "ok": true,
    "fetched": 5
   },
-  "workday:Salesforce": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:NVIDIA": {
    "ok": true,
    "fetched": 200
+  },
+  "amazon": {
+   "ok": true,
+   "fetched": 124
   },
   "workday:RBC": {
    "ok": true,
@@ -237,10 +241,6 @@
   "workday:TD Bank": {
    "ok": true,
    "fetched": 200
-  },
-  "amazon": {
-   "ok": true,
-   "fetched": 124
   },
   "workday:Intel": {
    "ok": true,
@@ -499,24 +499,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "313e4ee27c9a",
-   "company": "Ipsos",
-   "title": "Research Analyst Co-op - Channel Performance",
-   "locations": [
-    "Toronto, ON, Canada"
-   ],
-   "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-12-25",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-25"
   },
@@ -1693,6 +1675,64 @@
    "first_seen": "2026-12-25"
   },
   {
+   "id": "0b4f05bd0616",
+   "company": "District Municipality of Muskoka",
+   "title": "Summer Student - 911 Verification Intern - Verification",
+   "locations": [
+    "Bracebridge, ON, Canada"
+   ],
+   "url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-25",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "d8bf824709b4",
+   "company": "Municipality of Chatham-Kent",
+   "title": "Student Geographic Information Systems Intern - GIS",
+   "locations": [
+    "Chatham-Kent, ON, Canada"
+   ],
+   "url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-25",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "b6e804f68e5f",
+   "company": "Astera Labs",
+   "title": "Applications Engineer Intern - Custom Silicon",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-25",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "9c7575e37a87",
    "company": "Siemens",
    "title": "Software Development Intern, Simulation and Test Solutions",
@@ -2451,6 +2491,42 @@
    "first_seen": "2026-12-25"
   },
   {
+   "id": "476efc5f6b6d",
+   "company": "Klein Tools",
+   "title": "Product Management Intern",
+   "locations": [
+    "Mansfield, TX"
+   ],
+   "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "15fecd455be5",
+   "company": "Klein Tools",
+   "title": "Product Management Intern",
+   "locations": [
+    "Lincolnshire, IL"
+   ],
+   "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "f570f248d724",
    "company": "KLA",
    "title": "Installation OpEx Intern - Systems Modernization & AI Analytics",
@@ -2634,6 +2710,24 @@
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-11-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "2dbf7b0e1345",
+   "company": "ConnectPrep",
+   "title": "Data Analyst Intern",
+   "locations": [
+    "Washington"
+   ],
+   "url": "https://apply.workable.com/connectprep/j/620BFD5091/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-11-24",
    "pay": null,
    "regions": [
     "US"
@@ -3065,28 +3159,6 @@
     "Summer 2027"
    ],
    "posted": "2026-09-22",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "e6b2de8972a7",
-   "company": "Tyler Technologies",
-   "title": "Software Development Intern - Summer 2027",
-   "locations": [
-    "Yarmouth, ME",
-    "Orono, ME",
-    "Falmouth, ME"
-   ],
-   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-21",
    "pay": null,
    "regions": [
     "US"
@@ -23811,27 +23883,6 @@
     "Burlington, MA"
    ],
    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Winter 2027",
-    "Summer 2027"
-   ],
-   "posted": "2026-11-17",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "4017839d1383",
-   "company": "State Street",
-   "title": "AI Engineer Intern",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
    "source": "Simplify Summer 2027",
    "category": "Software",
    "terms": [
@@ -51373,24 +51424,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "fd49f1a030f6",
-   "company": "ConnectPrep",
-   "title": "Data Analyst Intern",
-   "locations": [
-    "Washington"
-   ],
-   "url": "https://apply.workable.com/connectprep/j/9F465A2E1A/apply",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-24",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "60172e5718b4",
    "company": "University of St. Thomas",
    "title": "Graduate Assistant for Data Analytics Intern - Center for Well-Being",
@@ -54362,6 +54395,24 @@
     "Holyoke, MA"
    ],
    "url": "https://go.vansh.nyc/1OX",
+   "source": "CSCareers (vanshb03)",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-01",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "73e9bd81b7e7",
+   "company": "Verition Group",
+   "title": "Technology Intern",
+   "locations": [
+    "Chicago, CT"
+   ],
+   "url": "https://go.vansh.nyc/1OY",
    "source": "CSCareers (vanshb03)",
    "category": "Other",
    "terms": [],
@@ -58357,24 +58408,6 @@
     "Laurel, MD"
    ],
    "url": "https://go.vansh.nyc/1oQ",
-   "source": "CSCareers (vanshb03)",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "73e9bd81b7e7",
-   "company": "Lila Sciences",
-   "title": "Applied AI Platform Engineer Co-op, Software",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "url": "https://go.vansh.nyc/1oY",
    "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
    "terms": [],
@@ -70599,26 +70632,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "7838fb8a2c3e",
-   "company": "ATB Technologies",
-   "title": "AI Agent & Data Quality Intern - Full Time - Summer 2027",
-   "locations": [
-    "Chesterfield, MO"
-   ],
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169",
-   "source": "SpeedyApply AI/ML",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-16",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "2492f086c2ed",
    "company": "Gecko Robotics",
    "title": "AI/Machine Learning Engineering Intern",
@@ -70668,6 +70681,26 @@
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-09-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "7838fb8a2c3e",
+   "company": "ATB Technologies",
+   "title": "AI Agent & Data Quality Intern",
+   "locations": [
+    "Chesterfield, MO"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-15",
    "pay": null,
    "regions": [
     "US"
