@@ -1,26 +1,30 @@
 {
- "updated_at": "2026-12-27T10:01:59+00:00",
- "count": 5625,
+ "updated_at": "2026-12-27T16:54:01+00:00",
+ "count": 5635,
  "sources": {
-  "list:SpeedyApply AI/ML": {
-   "ok": true,
-   "fetched": 611
-  },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 209
-  },
   "list:SpeedyApply US": {
    "ok": true,
    "fetched": 638
+  },
+  "list:SpeedyApply AI/ML": {
+   "ok": true,
+   "fetched": 611
   },
   "list:SpeedyApply International": {
    "ok": true,
    "fetched": 56
   },
-  "list:CSCareers (vanshb03)": {
+  "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
-   "fetched": 3095
+   "fetched": 209
+  },
+  "greenhouse:databricks": {
+   "ok": true,
+   "fetched": 716
+  },
+  "greenhouse:stripe": {
+   "ok": true,
+   "fetched": 722
   },
   "greenhouse:faire": {
    "ok": true,
@@ -30,33 +34,21 @@
    "ok": true,
    "fetched": 152
   },
-  "greenhouse:stripe": {
+  "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 721
-  },
-  "greenhouse:databricks": {
-   "ok": true,
-   "fetched": 717
-  },
-  "greenhouse:samsara": {
-   "ok": true,
-   "fetched": 324
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 541
+   "fetched": 3099
   },
   "greenhouse:dropbox": {
    "ok": true,
    "fetched": 82
   },
-  "list:Simplify Summer 2027": {
+  "greenhouse:cloudflare": {
    "ok": true,
-   "fetched": 5018
+   "fetched": 541
   },
-  "greenhouse:pinterest": {
+  "greenhouse:samsara": {
    "ok": true,
-   "fetched": 135
+   "fetched": 319
   },
   "greenhouse:affirm": {
    "ok": true,
@@ -66,25 +58,29 @@
    "ok": true,
    "fetched": 198
   },
-  "greenhouse:robinhood": {
+  "greenhouse:pinterest": {
    "ok": true,
-   "fetched": 218
+   "fetched": 135
   },
-  "greenhouse:coinbase": {
+  "greenhouse:instacart": {
    "ok": true,
-   "fetched": 214
-  },
-  "greenhouse:okta": {
-   "ok": true,
-   "fetched": 313
+   "fetched": 67
   },
   "greenhouse:lyft": {
    "ok": true,
    "fetched": 154
   },
-  "greenhouse:instacart": {
+  "list:Simplify Summer 2027": {
    "ok": true,
-   "fetched": 67
+   "fetched": 5029
+  },
+  "greenhouse:coinbase": {
+   "ok": true,
+   "fetched": 214
+  },
+  "greenhouse:robinhood": {
+   "ok": true,
+   "fetched": 218
   },
   "greenhouse:hootsuite": {
    "ok": true,
@@ -94,6 +90,10 @@
    "ok": true,
    "fetched": 395
   },
+  "greenhouse:okta": {
+   "ok": true,
+   "fetched": 313
+  },
   "greenhouse:discord": {
    "ok": true,
    "fetched": 27
@@ -102,17 +102,13 @@
    "ok": true,
    "fetched": 150
   },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 738
-  },
-  "greenhouse:datadog": {
-   "ok": true,
-   "fetched": 375
-  },
   "greenhouse:reddit": {
    "ok": true,
    "fetched": 170
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 738
   },
   "greenhouse:duolingo": {
    "ok": true,
@@ -130,37 +126,33 @@
    "ok": true,
    "fetched": 46
   },
-  "greenhouse:brex": {
+  "greenhouse:mongodb": {
    "ok": true,
-   "fetched": 283
+   "fetched": 441
   },
   "greenhouse:verkada": {
    "ok": true,
    "fetched": 364
   },
+  "greenhouse:brex": {
+   "ok": true,
+   "fetched": 283
+  },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 246
   },
-  "greenhouse:mongodb": {
+  "greenhouse:datadog": {
    "ok": true,
-   "fetched": 441
-  },
-  "ashby:linear": {
-   "ok": true,
-   "fetched": 30
+   "fetched": 375
   },
   "greenhouse:elastic": {
    "ok": true,
    "fetched": 316
   },
-  "ashby:cohere": {
+  "ashby:linear": {
    "ok": true,
-   "fetched": 141
-  },
-  "ashby:ramp": {
-   "ok": true,
-   "fetched": 178
+   "fetched": 30
   },
   "ashby:notion": {
    "ok": true,
@@ -170,21 +162,29 @@
    "ok": true,
    "fetched": 26
   },
-  "ashby:1password": {
+  "ashby:ramp": {
    "ok": true,
-   "fetched": 61
+   "fetched": 178
   },
-  "ashby:plaid": {
+  "ashby:cohere": {
    "ok": true,
-   "fetched": 126
+   "fetched": 141
   },
   "ashby:snowflake": {
    "ok": true,
    "fetched": 398
   },
+  "ashby:1password": {
+   "ok": true,
+   "fetched": 61
+  },
   "ashby:openai": {
    "ok": true,
    "fetched": 878
+  },
+  "ashby:plaid": {
+   "ok": true,
+   "fetched": 126
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -194,19 +194,11 @@
    "ok": true,
    "fetched": 36
   },
-  "workday:Capital One": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
   },
-  "workday:Salesforce": {
-   "ok": true,
-   "fetched": 200
-  },
-  "workday:Motorola Solutions": {
+  "workday:Capital One": {
    "ok": true,
    "fetched": 200
   },
@@ -217,6 +209,14 @@
   "workday:Clio": {
    "ok": true,
    "fetched": 167
+  },
+  "workday:Motorola Solutions": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
   },
   "workday:Autodesk": {
    "ok": true,
@@ -234,13 +234,13 @@
    "ok": true,
    "fetched": 200
   },
-  "amazon": {
-   "ok": true,
-   "fetched": 124
-  },
   "workday:TD Bank": {
    "ok": true,
    "fetched": 200
+  },
+  "amazon": {
+   "ok": true,
+   "fetched": 124
   },
   "workday:Intel": {
    "ok": true,
@@ -280,6 +280,186 @@
     "Houston, TX"
    ],
    "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "3d6fe8ac46ce",
+   "company": "ENGIE",
+   "title": "AI Governance & Agent Development Intern",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "41aa2f69ba95",
+   "company": "ENGIE",
+   "title": "Application Integration Intern",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "1b4c99a1d169",
+   "company": "ENGIE",
+   "title": "Performance Analytics Intern",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "62eb3fe7f28c",
+   "company": "ENGIE",
+   "title": "Application Development Intern - Grid Scale Renewables GIS",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "64ec5c5e0d04",
+   "company": "CLEAR",
+   "title": "Product Intern - Travel",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "edbf6443fea9",
+   "company": "CLEAR",
+   "title": "Product Intern",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "c113a179731b",
+   "company": "CLEAR",
+   "title": "Engineering Intern",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "8c7281a85398",
+   "company": "ENGIE",
+   "title": "Performance Reporting Intern",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "7bceb92c128f",
+   "company": "ENGIE",
+   "title": "Data Transformation Intern",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors",
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
    "terms": [
@@ -387,6 +567,44 @@
    "first_seen": "2026-12-27"
   },
   {
+   "id": "c617f2a63e22",
+   "company": "ManTech",
+   "title": "C++ Developer Intern",
+   "locations": [
+    "Lexington Park, MD"
+   ],
+   "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-25",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "d90ce76e4163",
+   "company": "Eridu AI",
+   "title": "ASIC Architecture Intern",
+   "locations": [
+    "Saratoga, CA"
+   ],
+   "url": "https://ats.rippling.com/eridu-ai/jobs/681e2e82-20b9-4145-b235-38196a64097f",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-11-19",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
    "id": "d5b0ac37c4ef",
    "company": "Bank of Montreal",
    "title": "Data Analyst Co-op Intern",
@@ -403,28 +621,6 @@
    "pay": null,
    "regions": [
     "Canada"
-   ],
-   "first_seen": "2026-12-27"
-  },
-  {
-   "id": "e6b2de8972a7",
-   "company": "Tyler Technologies",
-   "title": "Software Development Intern - Summer 2027",
-   "locations": [
-    "Yarmouth, ME",
-    "Orono, ME",
-    "Falmouth, ME"
-   ],
-   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-21",
-   "pay": null,
-   "regions": [
-    "US"
    ],
    "first_seen": "2026-12-27"
   },
@@ -26204,24 +26400,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "c4e7e6cd1f5c",
-   "company": "Netradyne",
-   "title": "AI Research & Engineering Intern",
-   "locations": [
-    "San Diego, CA"
-   ],
-   "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
-   "source": "SpeedyApply AI/ML",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "e221a3010259",
    "company": "Collaborative Robotics",
    "title": "SWE Intern - Platform",
@@ -26521,6 +26699,24 @@
    "terms": [
     "Summer 2027"
    ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "c4e7e6cd1f5c",
+   "company": "NetraDyne",
+   "title": "AI Research & Engineering Intern",
+   "locations": [
+    "San Diego, CA"
+   ],
+   "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [],
    "posted": "2026-12-16",
    "pay": null,
    "regions": [
