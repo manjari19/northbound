@@ -1,34 +1,30 @@
 {
- "updated_at": "2026-12-26T23:33:08+00:00",
- "count": 5620,
+ "updated_at": "2026-12-27T02:47:17+00:00",
+ "count": 5628,
  "sources": {
-  "list:SpeedyApply US": {
-   "ok": true,
-   "fetched": 638
-  },
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 611
-  },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 209
   },
   "list:SpeedyApply International": {
    "ok": true,
    "fetched": 56
   },
-  "greenhouse:faire": {
+  "list:SpeedyApply US": {
    "ok": true,
-   "fetched": 69
+   "fetched": 638
+  },
+  "list:Canadian Tech Internships (negarprh)": {
+   "ok": true,
+   "fetched": 209
   },
   "greenhouse:figma": {
    "ok": true,
    "fetched": 152
   },
-  "greenhouse:dropbox": {
+  "greenhouse:faire": {
    "ok": true,
-   "fetched": 82
+   "fetched": 69
   },
   "greenhouse:stripe": {
    "ok": true,
@@ -36,35 +32,31 @@
   },
   "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 3090
+   "fetched": 3094
   },
   "greenhouse:cloudflare": {
    "ok": true,
-   "fetched": 542
-  },
-  "greenhouse:affirm": {
-   "ok": true,
-   "fetched": 202
+   "fetched": 541
   },
   "greenhouse:databricks": {
    "ok": true,
    "fetched": 719
   },
+  "greenhouse:dropbox": {
+   "ok": true,
+   "fetched": 82
+  },
   "greenhouse:samsara": {
    "ok": true,
-   "fetched": 313
+   "fetched": 312
+  },
+  "greenhouse:affirm": {
+   "ok": true,
+   "fetched": 202
   },
   "greenhouse:pinterest": {
    "ok": true,
    "fetched": 135
-  },
-  "greenhouse:okta": {
-   "ok": true,
-   "fetched": 313
-  },
-  "greenhouse:instacart": {
-   "ok": true,
-   "fetched": 67
   },
   "greenhouse:airbnb": {
    "ok": true,
@@ -74,33 +66,45 @@
    "ok": true,
    "fetched": 154
   },
-  "greenhouse:robinhood": {
+  "greenhouse:instacart": {
    "ok": true,
-   "fetched": 217
+   "fetched": 67
   },
   "greenhouse:coinbase": {
    "ok": true,
    "fetched": 214
   },
+  "greenhouse:okta": {
+   "ok": true,
+   "fetched": 313
+  },
   "greenhouse:hootsuite": {
    "ok": true,
    "fetched": 21
   },
-  "greenhouse:discord": {
+  "greenhouse:robinhood": {
    "ok": true,
-   "fetched": 27
+   "fetched": 217
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 5020
   },
   "greenhouse:scaleai": {
    "ok": true,
    "fetched": 145
   },
+  "greenhouse:discord": {
+   "ok": true,
+   "fetched": 27
+  },
+  "greenhouse:doordashusa": {
+   "ok": true,
+   "fetched": 395
+  },
   "greenhouse:reddit": {
    "ok": true,
    "fetched": 170
-  },
-  "greenhouse:roblox": {
-   "ok": true,
-   "fetched": 254
   },
   "greenhouse:duolingo": {
    "ok": true,
@@ -110,49 +114,49 @@
    "ok": true,
    "fetched": 738
   },
-  "greenhouse:asana": {
+  "greenhouse:roblox": {
    "ok": true,
-   "fetched": 117
-  },
-  "greenhouse:twitch": {
-   "ok": true,
-   "fetched": 46
-  },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 5008
+   "fetched": 254
   },
   "greenhouse:datadog": {
    "ok": true,
    "fetched": 375
   },
+  "greenhouse:twitch": {
+   "ok": true,
+   "fetched": 46
+  },
+  "greenhouse:asana": {
+   "ok": true,
+   "fetched": 117
+  },
   "greenhouse:brex": {
    "ok": true,
    "fetched": 283
-  },
-  "greenhouse:doordashusa": {
-   "ok": true,
-   "fetched": 395
-  },
-  "greenhouse:verkada": {
-   "ok": true,
-   "fetched": 364
   },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 246
   },
+  "greenhouse:verkada": {
+   "ok": true,
+   "fetched": 364
+  },
   "greenhouse:elastic": {
    "ok": true,
    "fetched": 316
+  },
+  "ashby:notion": {
+   "ok": true,
+   "fetched": 174
   },
   "ashby:linear": {
    "ok": true,
    "fetched": 30
   },
-  "greenhouse:mongodb": {
+  "ashby:ramp": {
    "ok": true,
-   "fetched": 441
+   "fetched": 178
   },
   "ashby:1password": {
    "ok": true,
@@ -162,25 +166,21 @@
    "ok": true,
    "fetched": 141
   },
-  "ashby:ramp": {
+  "ashby:snowflake": {
    "ok": true,
-   "fetched": 178
+   "fetched": 398
   },
   "ashby:wealthsimple": {
    "ok": true,
    "fetched": 26
   },
-  "ashby:notion": {
-   "ok": true,
-   "fetched": 174
-  },
   "ashby:plaid": {
    "ok": true,
    "fetched": 126
   },
-  "ashby:snowflake": {
+  "greenhouse:mongodb": {
    "ok": true,
-   "fetched": 398
+   "fetched": 441
   },
   "ashby:openai": {
    "ok": true,
@@ -194,11 +194,19 @@
    "ok": true,
    "fetched": 36
   },
+  "workday:Capital One": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
   },
-  "workday:Capital One": {
+  "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
@@ -210,17 +218,9 @@
    "ok": true,
    "fetched": 167
   },
-  "workday:Motorola Solutions": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:Autodesk": {
    "ok": true,
    "fetched": 5
-  },
-  "workday:Salesforce": {
-   "ok": true,
-   "fetched": 200
   },
   "workday:NVIDIA": {
    "ok": true,
@@ -234,17 +234,17 @@
    "ok": true,
    "fetched": 200
   },
-  "workday:TD Bank": {
+  "amazon": {
    "ok": true,
-   "fetched": 200
+   "fetched": 124
   },
   "workday:Intel": {
    "ok": true,
    "fetched": 200
   },
-  "amazon": {
+  "workday:TD Bank": {
    "ok": true,
-   "fetched": 124
+   "fetched": 200
   },
   "workday:BMO": {
    "ok": true,
@@ -3699,6 +3699,138 @@
    "first_seen": "2026-12-26"
   },
   {
+   "id": "c3d8340efb79",
+   "company": "Cuyahoga Community College",
+   "title": "Computer Science Intern",
+   "locations": [
+    "Parma, OH"
+   ],
+   "url": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "74648ae3d5ae",
+   "company": "Data Device Corporation",
+   "title": "Software Engineer Intern - Software",
+   "locations": [
+    "Poway, CA"
+   ],
+   "url": "https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "c2444b816339",
+   "company": "Data Device Corporation",
+   "title": "Electrical Engineer Intern",
+   "locations": [
+    "Poway, CA"
+   ],
+   "url": "https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "9ce66361bb7a",
+   "company": "Kentucky Personnel Cabinet",
+   "title": "Team Kentucky Internship - Transportation, Department of Highways",
+   "locations": [
+    "Frankfort, KY"
+   ],
+   "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "9e25b449e749",
+   "company": "Kentucky Personnel Cabinet",
+   "title": "Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics",
+   "locations": [
+    "Frankfort, KY"
+   ],
+   "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "36a8441b2ca6",
+   "company": "Kentucky Personnel Cabinet",
+   "title": "Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division",
+   "locations": [
+    "Frankfort, KY"
+   ],
+   "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "eee203dd6f60",
+   "company": "Kentucky Personnel Cabinet",
+   "title": "Team Kentucky Internship Program - Public Protection, Office of Information Technology",
+   "locations": [
+    "Frankfort, KY"
+   ],
+   "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "36a05a4f00f5",
    "company": "MIT Lincoln Laboratory",
    "title": "Research Program Intern, Embedded and AI Systems",
@@ -3778,6 +3910,24 @@
     "United States"
    ],
    "url": "https://go.vansh.nyc/2aY",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-25",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "63e8fb648bc7",
+   "company": "Ventrilo.ai",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://go.vansh.nyc/2b2",
    "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [],
@@ -3968,6 +4118,26 @@
     "Mountain View, CA"
    ],
    "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "618e08762766",
+   "company": "Village of Hoffman Estates",
+   "title": "Spatial Technology Intern",
+   "locations": [
+    "Hoffman Estates, IL"
+   ],
+   "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
    "terms": [
@@ -4592,6 +4762,24 @@
    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173",
    "source": "Simplify Summer 2027",
    "category": "Product",
+   "terms": [],
+   "posted": "2026-12-14",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "1fa2fd897318",
+   "company": "Tampa Bay Water",
+   "title": "Demand Management Co-op",
+   "locations": [
+    "Clearwater, FL"
+   ],
+   "url": "https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
    "terms": [],
    "posted": "2026-12-14",
    "pay": null,
@@ -5923,28 +6111,6 @@
     "Summer 2027"
    ],
    "posted": "2026-09-24",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-26"
-  },
-  {
-   "id": "e6b2de8972a7",
-   "company": "Tyler Technologies",
-   "title": "Software Development Intern - Summer 2027",
-   "locations": [
-    "Yarmouth, ME",
-    "Orono, ME",
-    "Falmouth, ME"
-   ],
-   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-21",
    "pay": null,
    "regions": [
     "US"
@@ -7728,24 +7894,6 @@
    "url": "https://go.vansh.nyc/29R",
    "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-12-25",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "417bbc1fd38c",
-   "company": "Ventrilo.ai",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://ventrilo.rippling-ats.com/job/690576",
-   "source": "SpeedyApply US",
-   "category": "Software",
    "terms": [],
    "posted": "2026-12-25",
    "pay": null,
