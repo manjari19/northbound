@@ -1,15 +1,7 @@
 {
- "updated_at": "2026-12-27T21:21:42+00:00",
- "count": 5649,
+ "updated_at": "2026-12-28T01:34:45+00:00",
+ "count": 5654,
  "sources": {
-  "list:SpeedyApply International": {
-   "ok": true,
-   "fetched": 57
-  },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 209
-  },
   "list:SpeedyApply US": {
    "ok": true,
    "fetched": 661
@@ -18,41 +10,45 @@
    "ok": true,
    "fetched": 626
   },
-  "greenhouse:figma": {
-   "ok": true,
-   "fetched": 152
-  },
-  "greenhouse:faire": {
-   "ok": true,
-   "fetched": 69
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 540
-  },
-  "list:CSCareers (vanshb03)": {
-   "ok": true,
-   "fetched": 3102
-  },
   "greenhouse:stripe": {
    "ok": true,
    "fetched": 722
-  },
-  "greenhouse:samsara": {
-   "ok": true,
-   "fetched": 321
-  },
-  "greenhouse:dropbox": {
-   "ok": true,
-   "fetched": 82
   },
   "greenhouse:databricks": {
    "ok": true,
    "fetched": 716
   },
+  "greenhouse:figma": {
+   "ok": true,
+   "fetched": 152
+  },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 540
+  },
+  "list:Canadian Tech Internships (negarprh)": {
+   "ok": true,
+   "fetched": 209
+  },
+  "greenhouse:faire": {
+   "ok": true,
+   "fetched": 69
+  },
+  "greenhouse:dropbox": {
+   "ok": true,
+   "fetched": 82
+  },
   "greenhouse:affirm": {
    "ok": true,
    "fetched": 202
+  },
+  "list:SpeedyApply International": {
+   "ok": true,
+   "fetched": 57
+  },
+  "greenhouse:samsara": {
+   "ok": true,
+   "fetched": 319
   },
   "greenhouse:pinterest": {
    "ok": true,
@@ -62,37 +58,33 @@
    "ok": true,
    "fetched": 198
   },
+  "list:CSCareers (vanshb03)": {
+   "ok": true,
+   "fetched": 3104
+  },
   "greenhouse:coinbase": {
    "ok": true,
    "fetched": 214
   },
-  "greenhouse:robinhood": {
+  "greenhouse:okta": {
    "ok": true,
-   "fetched": 218
+   "fetched": 312
   },
   "greenhouse:instacart": {
    "ok": true,
    "fetched": 67
   },
-  "greenhouse:okta": {
-   "ok": true,
-   "fetched": 313
-  },
   "greenhouse:lyft": {
    "ok": true,
    "fetched": 153
   },
+  "greenhouse:robinhood": {
+   "ok": true,
+   "fetched": 218
+  },
   "greenhouse:hootsuite": {
    "ok": true,
    "fetched": 21
-  },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 5029
-  },
-  "greenhouse:scaleai": {
-   "ok": true,
-   "fetched": 150
   },
   "greenhouse:doordashusa": {
    "ok": true,
@@ -102,13 +94,9 @@
    "ok": true,
    "fetched": 27
   },
-  "greenhouse:roblox": {
+  "greenhouse:scaleai": {
    "ok": true,
-   "fetched": 254
-  },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 738
+   "fetched": 150
   },
   "greenhouse:reddit": {
    "ok": true,
@@ -118,6 +106,18 @@
    "ok": true,
    "fetched": 61
   },
+  "greenhouse:roblox": {
+   "ok": true,
+   "fetched": 254
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 738
+  },
+  "greenhouse:twitch": {
+   "ok": true,
+   "fetched": 46
+  },
   "greenhouse:asana": {
    "ok": true,
    "fetched": 117
@@ -126,65 +126,65 @@
    "ok": true,
    "fetched": 283
   },
-  "greenhouse:mongodb": {
-   "ok": true,
-   "fetched": 441
-  },
-  "greenhouse:twitch": {
-   "ok": true,
-   "fetched": 46
-  },
   "greenhouse:datadog": {
    "ok": true,
    "fetched": 375
-  },
-  "greenhouse:elastic": {
-   "ok": true,
-   "fetched": 315
-  },
-  "greenhouse:gitlab": {
-   "ok": true,
-   "fetched": 246
   },
   "greenhouse:verkada": {
    "ok": true,
    "fetched": 364
   },
+  "greenhouse:gitlab": {
+   "ok": true,
+   "fetched": 246
+  },
+  "greenhouse:elastic": {
+   "ok": true,
+   "fetched": 315
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 5049
+  },
+  "greenhouse:mongodb": {
+   "ok": true,
+   "fetched": 441
+  },
   "ashby:linear": {
    "ok": true,
    "fetched": 30
+  },
+  "ashby:snowflake": {
+   "ok": true,
+   "fetched": 397
   },
   "ashby:notion": {
    "ok": true,
    "fetched": 174
   },
-  "ashby:ramp": {
-   "ok": true,
-   "fetched": 178
-  },
-  "ashby:1password": {
-   "ok": true,
-   "fetched": 61
-  },
   "ashby:wealthsimple": {
    "ok": true,
    "fetched": 26
   },
-  "ashby:openai": {
+  "ashby:ramp": {
    "ok": true,
-   "fetched": 877
+   "fetched": 178
   },
   "ashby:cohere": {
    "ok": true,
    "fetched": 141
   },
+  "ashby:1password": {
+   "ok": true,
+   "fetched": 61
+  },
   "ashby:plaid": {
    "ok": true,
    "fetched": 126
   },
-  "ashby:snowflake": {
+  "ashby:openai": {
    "ok": true,
-   "fetched": 398
+   "fetched": 877
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -194,33 +194,33 @@
    "ok": true,
    "fetched": 36
   },
-  "workday:Netflix": {
-   "ok": true,
-   "fetched": 0
-  },
   "workday:Capital One": {
    "ok": true,
    "fetched": 200
   },
-  "workday:RBC (students)": {
+  "workday:Netflix": {
    "ok": true,
-   "fetched": 122
-  },
-  "workday:Clio": {
-   "ok": true,
-   "fetched": 167
+   "fetched": 0
   },
   "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
+  "workday:Salesforce": {
+   "ok": true,
+   "fetched": 200
+  },
+  "workday:RBC (students)": {
+   "ok": true,
+   "fetched": 120
+  },
   "workday:Autodesk": {
    "ok": true,
    "fetched": 5
   },
-  "workday:Salesforce": {
+  "workday:Clio": {
    "ok": true,
-   "fetched": 200
+   "fetched": 167
   },
   "workday:NVIDIA": {
    "ok": true,
@@ -234,17 +234,17 @@
    "ok": true,
    "fetched": 200
   },
-  "workday:TD Bank": {
+  "amazon": {
    "ok": true,
-   "fetched": 200
+   "fetched": 124
   },
   "workday:Intel": {
    "ok": true,
    "fetched": 200
   },
-  "amazon": {
+  "workday:TD Bank": {
    "ok": true,
-   "fetched": 124
+   "fetched": 200
   },
   "workday:BMO": {
    "ok": true,
@@ -252,6 +252,119 @@
   }
  },
  "postings": [
+  {
+   "id": "95fb71cf9dab",
+   "company": "OceanFirst Bank",
+   "title": "Department Intern - Data and Engineering",
+   "locations": [
+    "Red Bank, NJ"
+   ],
+   "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "a889bbce7b6d",
+   "company": "Plymouth Rock Assurance",
+   "title": "Data Science Intern",
+   "locations": [
+    "Boston, MA"
+   ],
+   "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027"
+   ],
+   "posted": "2026-12-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "b6b6468c22a2",
+   "company": "Advantest",
+   "title": "Electrical Engineer Intern",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "cd3ac810de07",
+   "company": "Associated",
+   "title": "Lifecycle Analyst Intern",
+   "locations": [
+    "Hanover Park, IL"
+   ],
+   "url": "https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "5eeff2719d51",
+   "company": "Simmonds Precision Products",
+   "title": "Software Engineer Co-op",
+   "locations": [
+    "Vergennes, VT"
+   ],
+   "url": "https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "2b6e21a496a5",
+   "company": "Boston Public Health Commission",
+   "title": "AI Engineer Intern",
+   "locations": [
+    "Boston, MA"
+   ],
+   "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-27",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
   {
    "id": "108566253845",
    "company": "Tyler Technologies",
@@ -536,6 +649,24 @@
     "Greenwood Village, CO"
    ],
    "url": "https://go.vansh.nyc/2bi",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-26",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "f74bde3cdf46",
+   "company": "MiTek",
+   "title": "Software Engineering Intern, Production",
+   "locations": [
+    "Chesterfield, MO"
+   ],
+   "url": "https://go.vansh.nyc/2bj",
    "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [],
@@ -1139,28 +1270,6 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-09-22",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-27"
-  },
-  {
-   "id": "e6b2de8972a7",
-   "company": "Tyler Technologies",
-   "title": "Software Development Intern - Summer 2027",
-   "locations": [
-    "Yarmouth, ME",
-    "Orono, ME",
-    "Falmouth, ME"
-   ],
-   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-21",
    "pay": null,
    "regions": [
     "US"
@@ -17684,26 +17793,6 @@
     "ROUYN-NORANDA, Quebec, Canada"
    ],
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/ROUYN-NORANDA-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195006",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "2d492771e1dc",
-   "company": "RBC (students)",
-   "title": "2027 Summer - Client Advisor Student Intern",
-   "locations": [
-    "GATINEAU, Quebec, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/GATINEAU-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195003",
    "source": "Workday",
    "category": "Other",
    "terms": [
@@ -102063,7 +102152,8 @@
    "category": "Data & ML",
    "terms": [
     "Winter 2027",
-    "Summer 2027"
+    "Summer 2027",
+    "Fall 2027"
    ],
    "posted": "2026-09-25",
    "pay": null,
