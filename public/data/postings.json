@@ -1,126 +1,118 @@
 {
- "updated_at": "2026-12-29T10:44:04+00:00",
- "count": 5697,
+ "updated_at": "2026-12-29T18:42:53+00:00",
+ "count": 5726,
  "sources": {
-  "list:SpeedyApply AI/ML": {
-   "ok": true,
-   "fetched": 625
-  },
   "list:SpeedyApply US": {
    "ok": true,
    "fetched": 653
   },
-  "list:SpeedyApply International": {
+  "list:SpeedyApply AI/ML": {
    "ok": true,
-   "fetched": 60
-  },
-  "greenhouse:stripe": {
-   "ok": true,
-   "fetched": 720
-  },
-  "greenhouse:databricks": {
-   "ok": true,
-   "fetched": 695
-  },
-  "greenhouse:faire": {
-   "ok": true,
-   "fetched": 69
+   "fetched": 625
   },
   "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
    "fetched": 248
   },
+  "greenhouse:stripe": {
+   "ok": true,
+   "fetched": 720
+  },
+  "list:SpeedyApply International": {
+   "ok": true,
+   "fetched": 60
+  },
+  "greenhouse:databricks": {
+   "ok": true,
+   "fetched": 690
+  },
   "greenhouse:figma": {
    "ok": true,
    "fetched": 152
   },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 534
+  },
+  "greenhouse:faire": {
+   "ok": true,
+   "fetched": 69
+  },
   "greenhouse:samsara": {
    "ok": true,
-   "fetched": 317
+   "fetched": 315
   },
   "greenhouse:dropbox": {
    "ok": true,
-   "fetched": 84
-  },
-  "list:CSCareers (vanshb03)": {
-   "ok": true,
-   "fetched": 3139
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 536
-  },
-  "greenhouse:pinterest": {
-   "ok": true,
-   "fetched": 135
+   "fetched": 86
   },
   "greenhouse:affirm": {
    "ok": true,
    "fetched": 197
   },
+  "greenhouse:pinterest": {
+   "ok": true,
+   "fetched": 135
+  },
   "greenhouse:airbnb": {
    "ok": true,
    "fetched": 198
   },
+  "list:CSCareers (vanshb03)": {
+   "ok": true,
+   "fetched": 3144
+  },
   "greenhouse:robinhood": {
    "ok": true,
-   "fetched": 214
+   "fetched": 213
   },
   "greenhouse:coinbase": {
    "ok": true,
    "fetched": 211
   },
-  "list:Simplify Summer 2027": {
+  "greenhouse:okta": {
    "ok": true,
-   "fetched": 5120
-  },
-  "greenhouse:lyft": {
-   "ok": true,
-   "fetched": 149
+   "fetched": 309
   },
   "greenhouse:hootsuite": {
    "ok": true,
-   "fetched": 21
-  },
-  "greenhouse:okta": {
-   "ok": true,
-   "fetched": 308
+   "fetched": 20
   },
   "greenhouse:instacart": {
    "ok": true,
    "fetched": 69
   },
-  "greenhouse:discord": {
+  "greenhouse:lyft": {
    "ok": true,
-   "fetched": 26
+   "fetched": 149
   },
   "greenhouse:scaleai": {
    "ok": true,
    "fetched": 151
   },
-  "greenhouse:doordashusa": {
+  "greenhouse:discord": {
    "ok": true,
-   "fetched": 395
-  },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 737
-  },
-  "greenhouse:roblox": {
-   "ok": true,
-   "fetched": 252
-  },
-  "greenhouse:reddit": {
-   "ok": true,
-   "fetched": 167
+   "fetched": 26
   },
   "greenhouse:duolingo": {
    "ok": true,
    "fetched": 61
   },
-  "greenhouse:asana": {
+  "greenhouse:reddit": {
    "ok": true,
-   "fetched": 117
+   "fetched": 167
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 5114
+  },
+  "greenhouse:roblox": {
+   "ok": true,
+   "fetched": 253
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 737
   },
   "greenhouse:datadog": {
    "ok": true,
@@ -130,61 +122,69 @@
    "ok": true,
    "fetched": 46
   },
+  "greenhouse:asana": {
+   "ok": true,
+   "fetched": 117
+  },
   "greenhouse:brex": {
    "ok": true,
    "fetched": 283
   },
-  "greenhouse:mongodb": {
+  "greenhouse:doordashusa": {
    "ok": true,
-   "fetched": 433
+   "fetched": 395
+  },
+  "greenhouse:verkada": {
+   "ok": true,
+   "fetched": 365
   },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 244
   },
-  "greenhouse:verkada": {
+  "greenhouse:mongodb": {
    "ok": true,
-   "fetched": 364
+   "fetched": 433
   },
   "greenhouse:elastic": {
    "ok": true,
-   "fetched": 311
+   "fetched": 298
   },
   "ashby:linear": {
    "ok": true,
    "fetched": 31
   },
-  "ashby:wealthsimple": {
-   "ok": true,
-   "fetched": 26
-  },
   "ashby:cohere": {
    "ok": true,
    "fetched": 141
-  },
-  "ashby:1password": {
-   "ok": true,
-   "fetched": 62
-  },
-  "ashby:ramp": {
-   "ok": true,
-   "fetched": 178
   },
   "ashby:notion": {
    "ok": true,
    "fetched": 174
   },
+  "ashby:1password": {
+   "ok": true,
+   "fetched": 62
+  },
+  "ashby:wealthsimple": {
+   "ok": true,
+   "fetched": 26
+  },
   "ashby:snowflake": {
    "ok": true,
-   "fetched": 392
+   "fetched": 393
+  },
+  "ashby:ramp": {
+   "ok": true,
+   "fetched": 178
+  },
+  "ashby:plaid": {
+   "ok": true,
+   "fetched": 124
   },
   "ashby:openai": {
    "ok": true,
    "fetched": 874
-  },
-  "ashby:plaid": {
-   "ok": true,
-   "fetched": 126
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -202,10 +202,6 @@
    "ok": true,
    "fetched": 0
   },
-  "workday:RBC (students)": {
-   "ok": true,
-   "fetched": 120
-  },
   "workday:Salesforce": {
    "ok": true,
    "fetched": 200
@@ -214,9 +210,13 @@
    "ok": true,
    "fetched": 200
   },
+  "workday:RBC (students)": {
+   "ok": true,
+   "fetched": 128
+  },
   "workday:Clio": {
    "ok": true,
-   "fetched": 167
+   "fetched": 168
   },
   "workday:Autodesk": {
    "ok": true,
@@ -229,6 +229,10 @@
   "workday:RBC": {
    "ok": true,
    "fetched": 200
+  },
+  "amazon": {
+   "ok": true,
+   "fetched": 125
   },
   "workday:Adobe": {
    "ok": true,
@@ -245,28 +249,838 @@
   "workday:BMO": {
    "ok": true,
    "fetched": 200
-  },
-  "amazon": {
-   "ok": true,
-   "fetched": 125
   }
  },
  "postings": [
   {
-   "id": "7405a6352de2",
-   "company": "Bitdeer",
-   "title": "Research Engineer Intern, Model Efficiency",
+   "id": "55bb1dd12023",
+   "company": "Woven",
+   "title": "Software Engineer Intern - Embedded",
    "locations": [
-    "Austin, TX"
+    "Palo Alto, CA",
+    "Ann Arbor, MI"
    ],
-   "url": "https://go.vansh.nyc/2cd",
+   "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0d2c4cb04571",
+   "company": "Woven",
+   "title": "Software Engineer Intern - Tooling",
+   "locations": [
+    "Ann Arbor, MI"
+   ],
+   "url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "7950134c079c",
+   "company": "Jack Henry",
+   "title": "AI Platform Support Engineer Intern",
+   "locations": [
+    "Allen, TX",
+    "Springfield, MO"
+   ],
+   "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "763b3e1a71c5",
+   "company": "RidgeTech Automation",
+   "title": "Integrated Software Co-op",
+   "locations": [
+    "Cambridge, ON, Canada"
+   ],
+   "url": "https://ridgetech.bamboohr.com/careers/112/",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "131000da0a6d",
+   "company": "Magma Space",
+   "title": "Embedded Software Engineering Intern",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://go.vansh.nyc/2co",
+   "source": "CSCareers (vanshb03)",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "bccb65eb3a68",
+   "company": "Woven by Toyota",
+   "title": "Software Engineer Intern, Tooling",
+   "locations": [
+    "Ann Arbor, MI"
+   ],
+   "url": "https://go.vansh.nyc/2cq",
    "source": "CSCareers (vanshb03)",
    "category": "Software",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "07b520e295f5",
+   "company": "Woven by Toyota",
+   "title": "Software Engineer Intern, Embedded",
+   "locations": [
+    "Palo Alto, CA",
+    "Ann Arbor, MI"
+   ],
+   "url": "https://go.vansh.nyc/2cr",
+   "source": "CSCareers (vanshb03)",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "a4bc97890421",
+   "company": "RBC (students)",
+   "title": "2027 Enterprise Strategic Client Group, Sports Advisory Summer Intern (4 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise-Strategic-Client-Group--Sports-Advisory-Summer-Intern--4-months-_R-0000195694",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "63053102de5e",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Managed Solutions Group Summer Intern (4 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Managed-Solutions-Group-Summer-Intern--4-months-_R-0000194587",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0f872ee4ba72",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "COQUITLAM, British Columbia, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/COQUITLAM-British-Columbia-Canada/Client-Advisor-Intern_R-0000195776",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "617675c65c5b",
+   "company": "BMO",
+   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032965-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "d48d17432149",
+   "company": "BMO",
+   "title": "Risk Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Risk-Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032963-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "161bf836c152",
+   "company": "BMO",
+   "title": "Credit Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Credit-Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032960-1",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ca7a7ae673d8",
+   "company": "BMO",
+   "title": "Market Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Market-Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032959-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "c5951923a563",
+   "company": "BMO",
+   "title": "Analyst, Planning and Forecasting, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Analyst--Planning-and-Forecasting--Summer-2027--Co-op-Internship----4-Months_R260032955-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "4e7c27403b34",
+   "company": "BMO",
+   "title": "Data Science Analyst - Audit AI & Analytics, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0313af066a4e",
+   "company": "BMO",
+   "title": "Audit Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Audit-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032931-1",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0eff65aead31",
+   "company": "BMO",
+   "title": "Finance Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Finance-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032928-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "edfa603f1710",
+   "company": "BMO",
+   "title": "Financial Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Financial-Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032870-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "c3b5bef0246b",
+   "company": "BMO",
+   "title": "Analyst, Capital Markets Treasury, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Analyst--Capital-Markets-Treasury--Summer-2027--Co-op-Internship----4-Months_R260032869-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "2f7a32cf9949",
+   "company": "BMO",
+   "title": "Finance Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0f6777baf687",
+   "company": "BMO",
+   "title": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Enterprise-Risk-Management--Summer-2027--Co-op-Internship----10-Weeks_R260032867-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "452fa878752a",
+   "company": "BMO",
+   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032866-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ba783ef47fb8",
+   "company": "BMO",
+   "title": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Enterprise-Risk-Management--Summer-2027--Co-op-Internship----10-Weeks_R260032865-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "956bb1dd0e0a",
+   "company": "BMO",
+   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032864-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "3f90ad311ac2",
+   "company": "BMO",
+   "title": "Private Wealth Administrative Assistant - Regina, SK, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Regina, SK, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Regina-SK-CAN/Private-Wealth-Administrative-Assistant---Regina--SK--Summer-2027--Co-op-Internship----4-months_R260035120",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "4d9f9d157089",
+   "company": "BMO",
+   "title": "US Corporate Audit Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/US-Corporate-Audit-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032862-1",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "11892accba58",
+   "company": "BMO",
+   "title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "be3c38d89e41",
+   "company": "BMO",
+   "title": "Agent, gestion de portefeuille (Co-op/Stage), Été 2027 - 4 mois",
+   "locations": [
+    "MONTREAL, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Agent--gestion-de-portefeuille--Co-op-Stage---t-2027---4-mois_R260034678-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "a77101067dbe",
+   "company": "BMO",
+   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "MONTREAL, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034421-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "af0b9f1c8e7a",
+   "company": "BMO",
+   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "Laval, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Laval-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034430-3",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "d0b3a6256301",
+   "company": "BMO",
+   "title": "Agent, gestion de portefeuille (Co-op/Stage), Été 2027 - 4 mois",
+   "locations": [
+    "Brossard, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Brossard-QC-CAN/Agent--gestion-de-portefeuille--Co-op-Stage---t-2027---4-mois_R260034686-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "fff06fb67e47",
+   "company": "BMO",
+   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "Repentigny, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Repentigny-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034414-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ba4068f825ce",
+   "company": "BMO",
+   "title": "Coordonnateur(rice) marketing (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "MONTREAL, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Coordonnateur-rice--marketing--Co-op-Internship---t-2027---4-mois_R260034923-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "efe57d38cd0d",
+   "company": "BMO",
+   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "Dollard des Ormeaux, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Dollard-des-Ormeaux-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034425-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "f17a5a0ed4ce",
+   "company": "Bitdeer",
+   "title": "Research Engineer Model Efficiency Intern",
+   "locations": [
+    "Austin, TX",
+    "Singapore"
+   ],
+   "url": "https://bitdeer.breezy.hr/p/c45e44fa50c6/apply",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
    "terms": [],
    "posted": "2026-12-28",
    "pay": null,
    "regions": [
     "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "80a48640b99b",
+   "company": "OMERS",
+   "title": "Data Analyst Intern - Capital Market Finance",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "4c779e7f63a3",
+   "company": "OMERS",
+   "title": "Full-Stack Developer Intern",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "29b71d1c0a5e",
+   "company": "OMERS",
+   "title": "Investment Data Operations Analyst Intern",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "15a52878b9a0",
+   "company": "OMERS",
+   "title": "Data Engineering Student Intern - Analytics & AI, 8 Months",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "903b0076b81d",
+   "company": "OMERS",
+   "title": "Software Engineer Co-op",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "5bd09ace8244",
+   "company": "GlobalFoundries",
+   "title": "Design Engineer Intern - CPU IP Engineering",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1",
+   "source": "Simplify Summer 2027",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "97a378e4bc96",
+   "company": "BMO",
+   "title": "Valuation Product Controls Analyst, Summer 2027 (Co-op/Internship) - 8 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2",
+   "source": "Workday",
+   "category": "Quant",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2026-12-29"
   },
@@ -282,6 +1096,62 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "8efe5d085cd5",
+   "company": "BMO",
+   "title": "Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0eb5e87db3db",
+   "company": "General Dynamics Information Technology",
+   "title": "Technical Intern",
+   "locations": [
+    "Falls Church, VA"
+   ],
+   "url": "https://go.vansh.nyc/281",
+   "source": "CSCareers (vanshb03)",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "2973da673b91",
+   "company": "Riddell",
+   "title": "AI and Automation Intern",
+   "locations": [
+    "Irving, TX"
+   ],
+   "url": "https://go.vansh.nyc/27f",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-21",
    "pay": null,
    "regions": [
     "US"
@@ -307,6 +1177,24 @@
    "first_seen": "2026-12-29"
   },
   {
+   "id": "5e60af7a736f",
+   "company": "Klein Tools",
+   "title": "Product Management Intern",
+   "locations": [
+    "Lincolnshire, IL"
+   ],
+   "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13503",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "91786cc627c7",
    "company": "Cboe Global Markets",
    "title": "Data Analyst Co-op, Equities Execution Consulting",
@@ -318,6 +1206,107 @@
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-12-06",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "5d337b3f82f0",
+   "company": "NVIDIA",
+   "title": "Enterprise Platform Technical Marketing Engineer Intern - Summer 2027",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Enterprise-Platform-Technical-Marketing-Engineer-Intern---Summer-2027_JR2025907",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "1d9ff7903304",
+   "company": "NVIDIA",
+   "title": "Financial Analyst Intern, Hardware FP&A - Summer 2027",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1",
+   "source": "Workday",
+   "category": "Hardware",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "299b05548fc4",
+   "company": "NVIDIA",
+   "title": "Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "167ddfb5b974",
+   "company": "Salesforce",
+   "title": "Product Management Intern - Product Management",
+   "locations": [
+    "SF",
+    "NYC"
+   ],
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-05",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0dd6c94a5958",
+   "company": "Bank of Montreal",
+   "title": "Software Developer Co-op Intern",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-03",
    "pay": null,
    "regions": [
     "Canada"
@@ -374,6 +1363,24 @@
    "url": "https://gfs.wd5.myworkdayjobs.com/en-US/usprivate-gfs/job/Atlanta-Georgia/Data-Science-Engineer-Intern_R-58970",
    "source": "SpeedyApply AI/ML",
    "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "c94c5fdd90e5",
+   "company": "Motorola Solutions",
+   "title": "Enterprise Solution Specialist Co-Op",
+   "locations": [
+    "Chicago, IL, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525",
+   "source": "Workday",
+   "category": "Other",
    "terms": [],
    "posted": "2026-12-29",
    "pay": null,
@@ -470,26 +1477,6 @@
     "NYC"
    ],
    "url": "https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-28",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "7d78afc0e4df",
-   "company": "Port Authority NY NJ",
-   "title": "Revenue & Recovery Intern",
-   "locations": [
-    "NYC"
-   ],
-   "url": "https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false",
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
    "terms": [
@@ -1699,24 +2686,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "c94c5fdd90e5",
-   "company": "Motorola Solutions",
-   "title": "Enterprise Solution Specialist Co-Op",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-28",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
    "id": "1660bd32368a",
    "company": "BMO",
    "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
@@ -2017,26 +2986,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "550201081c9c",
-   "company": "BMO",
-   "title": "Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1",
-   "source": "Workday",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-28",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
    "id": "603f94aef93d",
    "company": "BMO",
    "title": "Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months",
@@ -2304,26 +3253,6 @@
     "Halifax, NS, CAN"
    ],
    "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Halifax-NS-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260033218",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-28",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "9f39a53646f2",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Halifax, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Halifax, NS, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Halifax-NS-CAN/Private-Wealth-Administrative-Assistant---Halifax--Summer-2027--Co-op-Internship----4-months_R260032709-1",
    "source": "Workday",
    "category": "Other",
    "terms": [
@@ -3771,26 +4700,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "51c8ba03b676",
-   "company": "Bank of Montreal",
-   "title": "Software Developer Co-op Intern",
-   "locations": [
-    "Toronto, ON, Canada"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-03",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-28"
   },
@@ -6811,26 +7720,6 @@
    "url": "https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false",
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-26",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-26"
-  },
-  {
-   "id": "32d865dc0de9",
-   "company": "Huntington Ingalls Industries",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Columbia, MD"
-   ],
-   "url": "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
    "terms": [
     "Summer 2027"
    ],
@@ -11732,26 +12621,6 @@
    "first_seen": "2026-12-25"
   },
   {
-   "id": "031e7788f234",
-   "company": "First Solar",
-   "title": "Data Science Intern - Device Characterization",
-   "locations": [
-    "Perrysburg, OH"
-   ],
-   "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Winter 2027"
-   ],
-   "posted": "2026-12-25",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "9ea68a5de3f6",
    "company": "First Solar",
    "title": "Product Strategy & AI Intern",
@@ -12839,24 +13708,6 @@
     "Mansfield, TX"
    ],
    "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549",
-   "source": "Simplify Summer 2027",
-   "category": "Product",
-   "terms": [],
-   "posted": "2026-12-08",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "15fecd455be5",
-   "company": "Klein Tools",
-   "title": "Product Management Intern",
-   "locations": [
-    "Lincolnshire, IL"
-   ],
-   "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506",
    "source": "Simplify Summer 2027",
    "category": "Product",
    "terms": [],
@@ -14289,18 +15140,17 @@
   {
    "id": "54d8919de777",
    "company": "Sunoco",
-   "title": "IT Product Intern - Data and Analytics",
+   "title": "IT Product Intern, Data and Analytics (Summer 2027)",
    "locations": [
-    "Calgary, AB, Canada"
+    "Calgary, AB"
    ],
    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1",
-   "source": "Simplify Summer 2027",
-   "category": "Product",
+   "source": "Canadian Tech Internships (negarprh)",
+   "category": "Data & ML",
    "terms": [
-    "Winter 2027",
     "Summer 2027"
    ],
-   "posted": "2026-12-20",
+   "posted": "2026-12-21",
    "pay": null,
    "regions": [
     "Canada"
@@ -14666,26 +15516,6 @@
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-10-11",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "92eadbf68083",
-   "company": "Lansing Board of Water & Light",
-   "title": "Geographical Information System Intern",
-   "locations": [
-    "Lansing, MI"
-   ],
-   "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-10-06",
    "pay": null,
    "regions": [
     "US"
@@ -18093,26 +18923,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "04ce9ecdf2c5",
-   "company": "General Dynamics Information Technology",
-   "title": "Technical Intern",
-   "locations": [
-    "Falls Church, VA"
-   ],
-   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "b21b1e18ea2d",
    "company": "T-Mobile",
    "title": "AI Engineer Intern",
@@ -18519,6 +19329,26 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "6357663e4b73",
+   "company": "Motorola Solutions",
+   "title": "Public Safety Product Operations Intern - Summer 2027 Internship",
+   "locations": [
+    "Chicago, IL, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "26798322ccbd",
    "company": "Marsh",
    "title": "Government Health Consulting Financial Intern",
@@ -18817,26 +19647,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "f7b8bf2c6c8c",
-   "company": "Entergy",
-   "title": "Student Intern - Data Scientist/Engineering",
-   "locations": [
-    "New Orleans, LA"
-   ],
-   "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "f325526dfc47",
    "company": "Echo Neurotechnologies",
    "title": "Machine Learning Intern",
@@ -18883,26 +19693,6 @@
    "source": "Simplify Summer 2027",
    "category": "Hardware",
    "terms": [],
-   "posted": "2026-12-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "ecf60c54aafd",
-   "company": "Riddell",
-   "title": "AI and Automation Intern",
-   "locations": [
-    "Irving, TX"
-   ],
-   "url": "https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
    "posted": "2026-12-21",
    "pay": null,
    "regions": [
@@ -19935,26 +20725,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "6a37ef28b634",
-   "company": "T-Mobile",
-   "title": "Product Manager Intern - AI Consumer Services",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
-   "source": "Simplify Summer 2027",
-   "category": "Product",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-20",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "6d0a12ab291c",
    "company": "ASML",
    "title": "Software Engineer Intern",
@@ -20674,26 +21444,6 @@
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-2027-Intern_R71544-1",
    "source": "Workday",
    "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-15",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "6357663e4b73",
-   "company": "Motorola Solutions",
-   "title": "Public Safety Product Operations Intern - Summer 2027 Internship",
-   "locations": [
-    "Chicago, IL, More..."
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225",
-   "source": "Workday",
-   "category": "Other",
    "terms": [
     "Summer 2027"
    ],
@@ -29112,37 +29862,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "794aeffdc99d",
-   "company": "Qualcomm",
-   "title": "Product Management Intern",
-   "locations": [
-    "Seattle, WA",
-    "Louisville, KY",
-    "Austin, TX",
-    "Irvine, CA",
-    "Raleigh, NC",
-    "Santa Clara, CA",
-    "Bridgewater, NJ",
-    "Boxborough, MA",
-    "NYC",
-    "Chandler, AZ",
-    "Boulder, CO",
-    "San Diego, CA"
-   ],
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720741706",
-   "source": "Simplify Summer 2027",
-   "category": "Product",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-17"
-  },
-  {
    "id": "c563d481aebb",
    "company": "Qualcomm",
    "title": "Machine Learning and Artificial Intelligence Engineering Intern",
@@ -29349,26 +30068,6 @@
    "source": "Simplify Summer 2027",
    "category": "Software",
    "terms": [],
-   "posted": "2026-12-16",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "5285616a232c",
-   "company": "CareSource",
-   "title": "AI Healthcare Operations Intern",
-   "locations": [
-    "Remote in USA"
-   ],
-   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
    "posted": "2026-12-16",
    "pay": null,
    "regions": [
@@ -31729,24 +32428,6 @@
    "terms": [
     "Winter 2027"
    ],
-   "posted": "2026-12-14",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "2dbe87013e3c",
-   "company": "Trinzic",
-   "title": "Planetary Sampling Automation Development Intern",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [],
    "posted": "2026-12-14",
    "pay": null,
    "regions": [
@@ -36054,26 +36735,6 @@
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
    "terms": [],
-   "posted": "2026-12-09",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "db0a2014a76d",
-   "company": "Landmark Credit Union",
-   "title": "Data Analytics Intern",
-   "locations": [
-    "Brookfield, WI"
-   ],
-   "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
    "posted": "2026-12-09",
    "pay": null,
    "regions": [
@@ -42415,26 +43076,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "a06a4d754c88",
-   "company": "Great American Insurance Company",
-   "title": "Data Engineer Intern",
-   "locations": [
-    "Cincinnati, OH"
-   ],
-   "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-17",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-09"
-  },
-  {
    "id": "5bddeb049f9a",
    "company": "Medpace",
    "title": "Software Development Co-op",
@@ -44821,26 +45462,6 @@
     "Summer 2027"
    ],
    "posted": "2026-09-08",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "b0c7db0cc388",
-   "company": "CACI",
-   "title": "Embedded Software Engineer Co-op",
-   "locations": [
-    "Danbury, CT"
-   ],
-   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [
-    "Winter 2027"
-   ],
-   "posted": "2026-08-31",
    "pay": null,
    "regions": [
     "US"
@@ -57806,22 +58427,19 @@
   {
    "id": "e724a3d294c3",
    "company": "NVIDIA",
-   "title": "Performance Engineering Intern - Platform Performance and Power",
+   "title": "Performance Engineering Intern, Platform Performance and Power - Spring 2027",
    "locations": [
-    "Canada",
-    "Santa Clara, CA",
-    "United States"
+    "US, CA, Santa Clara"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
+   "source": "Workday",
+   "category": "Software",
    "terms": [
     "Winter 2027"
    ],
    "posted": "2026-11-09",
    "pay": null,
    "regions": [
-    "Canada",
     "US"
    ],
    "first_seen": "2026-11-27"
@@ -57958,14 +58576,12 @@
   {
    "id": "62a11fc1e78d",
    "company": "NVIDIA",
-   "title": "Math Libraries Intern",
+   "title": "Math Libraries Intern, cuEST - Summer 2027",
    "locations": [
-    "Canada",
-    "Santa Clara, CA",
-    "United States"
+    "US, CA, Santa Clara"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -57973,7 +58589,6 @@
    "posted": "2026-11-01",
    "pay": null,
    "regions": [
-    "Canada",
     "US"
    ],
    "first_seen": "2026-11-27"
@@ -76213,24 +76828,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "f3d63e245f89",
-   "company": "First Solar (US)",
-   "title": "Data Science Intern, Device Characterization",
-   "locations": [
-    "Perrysburg, OH"
-   ],
-   "url": "https://go.vansh.nyc/H7",
-   "source": "CSCareers (vanshb03)",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-10-05",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "bb644cd94fed",
    "company": "Manitowoc",
    "title": "Cybersecurity Intern",
@@ -80510,26 +81107,6 @@
    "url": "https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217",
    "source": "Simplify Summer 2027",
    "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-20",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "6072f6b21107",
-   "company": "Resultant",
-   "title": "Data & Analytics Consultant Intern",
-   "locations": [
-    "Indianapolis, IN"
-   ],
-   "url": "https://jobs.smartrecruiters.com/Resultant/744000162782371",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
@@ -85901,26 +86478,6 @@
    "first_seen": "2026-11-11"
   },
   {
-   "id": "692bf1dcd8c0",
-   "company": "ICF International",
-   "title": "AI Engineer Intern",
-   "locations": [
-    "Reston, VA"
-   ],
-   "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-09-28",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
    "id": "101547faceb0",
    "company": "Wellmark",
    "title": "Software Engineer Intern",
@@ -87206,14 +87763,12 @@
   {
    "id": "613b8de7eb15",
    "company": "NVIDIA",
-   "title": "Systems Research Intern - Observability",
+   "title": "Systems Research Intern, Observability – Summer 2027",
    "locations": [
-    "Canada",
-    "Santa Clara, CA",
-    "United States"
+    "US, CA, Santa Clara"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Research-Intern--Observability---Summer-2027_JR2026644",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -87221,7 +87776,6 @@
    "posted": "2026-11-08",
    "pay": null,
    "regions": [
-    "Canada",
     "US"
    ],
    "first_seen": "2026-11-09"
@@ -89015,14 +89569,12 @@
   {
    "id": "ca11206f309e",
    "company": "NVIDIA",
-   "title": "Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI",
+   "title": "Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027",
    "locations": [
-    "Canada",
-    "Santa Clara, CA",
-    "United States"
+    "US, CA, Santa Clara"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
@@ -89030,7 +89582,6 @@
    "posted": "2026-11-03",
    "pay": null,
    "regions": [
-    "Canada",
     "US"
    ],
    "first_seen": "2026-11-05"
@@ -92410,12 +92961,12 @@
   {
    "id": "57cd92ea2876",
    "company": "NVIDIA",
-   "title": "Compiler Software Engineer Intern",
+   "title": "Compiler Software Engineering Intern - Summer 2027",
    "locations": [
-    "Redmond, WA"
+    "US, WA, Redmond"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -92430,14 +92981,13 @@
   {
    "id": "c36688e8ff6e",
    "company": "NVIDIA",
-   "title": "VLSI CAD Timing Intern - Applied AI",
+   "title": "VLSI CAD Timing Intern, Applied AI - Summer 2027",
    "locations": [
-    "Santa Clara, CA",
-    "United States"
+    "US, CA, Santa Clara"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
+   "source": "Workday",
+   "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
@@ -92881,27 +93431,6 @@
    "url": "https://jobs.lever.co/camstex/b4aac4f1-7f7e-4851-948b-bb61a30bc4d9/apply",
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-10-27",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "672ada710670",
-   "company": "Certa",
-   "title": "Frontend Engineer Intern",
-   "locations": [
-    "London, UK",
-    "Remote in India",
-    "SF",
-    "Jaipur, Rajasthan, India"
-   ],
-   "url": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/application?embed=true",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
    "terms": [],
    "posted": "2026-10-27",
    "pay": null,
@@ -99138,12 +99667,12 @@
   {
    "id": "ceddeae931d7",
    "company": "NVIDIA",
-   "title": "Sparse Linear Algebra Libraries Intern",
+   "title": "Sparse Linear Algebra Libraries Intern - Summer 2027",
    "locations": [
-    "Santa Clara, CA"
+    "US, CA, Santa Clara"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -100002,12 +100531,12 @@
   {
    "id": "123500d95d73",
    "company": "NVIDIA",
-   "title": "Research Intern - World Models and Synthetic Data for Autonomous Driving",
+   "title": "Research Intern, World Models and Synthetic Data for Autonomous Driving - Summer 2027",
    "locations": [
-    "Santa Clara, CA"
+    "US, CA, Santa Clara"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
@@ -100415,12 +100944,12 @@
   {
    "id": "b3f60dd7b5c9",
    "company": "NVIDIA",
-   "title": "Research Intern - Spatial Intelligence",
+   "title": "Research Intern, Spatial Intelligence - Summer 2027",
    "locations": [
-    "Santa Clara, CA"
+    "US, CA, Santa Clara"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Spatial-Intelligence---Summer-2027_JR2027305",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
@@ -101578,12 +102107,12 @@
   {
    "id": "4660d9262ea9",
    "company": "NVIDIA",
-   "title": "PCIe Design Verification Intern",
+   "title": "PCIe Design Verification Intern - Summer 2027",
    "locations": [
-    "Austin, TX"
+    "US, TX, Austin"
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708",
-   "source": "Simplify Summer 2027",
+   "source": "Workday",
    "category": "Hardware",
    "terms": [
     "Summer 2027"
@@ -106764,13 +107293,12 @@
   {
    "id": "399f8a1215ea",
    "company": "Amazon",
-   "title": "Software Development Engineer Intern - Summer",
+   "title": "Software Development Engineer Intern - Summer 2027 (USA)",
    "locations": [
-    "Seattle, WA",
-    "Arlington County, Arlington, VA"
+    "Seattle, Washington, USA"
    ],
-   "url": "https://amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa",
-   "source": "Simplify Summer 2027",
+   "url": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
+   "source": "Amazon",
    "category": "Software",
    "terms": [
     "Winter 2027",
