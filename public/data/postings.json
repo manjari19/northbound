@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T07:07:07+00:00",
- "count": 5699,
+ "updated_at": "2026-12-30T15:01:19+00:00",
+ "count": 5696,
  "sources": {
   "list:SpeedyApply International": {
    "ok": true,
@@ -14,18 +14,6 @@
    "ok": true,
    "fetched": 246
   },
-  "greenhouse:databricks": {
-   "ok": true,
-   "fetched": 686
-  },
-  "greenhouse:stripe": {
-   "ok": true,
-   "fetched": 720
-  },
-  "greenhouse:faire": {
-   "ok": true,
-   "fetched": 69
-  },
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 616
@@ -34,45 +22,45 @@
    "ok": true,
    "fetched": 152
   },
-  "greenhouse:cloudflare": {
+  "greenhouse:faire": {
    "ok": true,
-   "fetched": 534
+   "fetched": 69
+  },
+  "greenhouse:databricks": {
+   "ok": true,
+   "fetched": 685
+  },
+  "greenhouse:samsara": {
+   "ok": true,
+   "fetched": 313
+  },
+  "list:CSCareers (vanshb03)": {
+   "ok": true,
+   "fetched": 3161
+  },
+  "greenhouse:stripe": {
+   "ok": true,
+   "fetched": 720
   },
   "greenhouse:dropbox": {
    "ok": true,
    "fetched": 87
   },
-  "greenhouse:pinterest": {
-   "ok": true,
-   "fetched": 135
-  },
   "greenhouse:affirm": {
    "ok": true,
    "fetched": 199
   },
-  "greenhouse:samsara": {
+  "greenhouse:cloudflare": {
    "ok": true,
-   "fetched": 315
-  },
-  "list:CSCareers (vanshb03)": {
-   "ok": true,
-   "fetched": 3155
-  },
-  "greenhouse:airbnb": {
-   "ok": true,
-   "fetched": 197
+   "fetched": 535
   },
   "greenhouse:instacart": {
    "ok": true,
    "fetched": 69
   },
-  "greenhouse:okta": {
+  "greenhouse:pinterest": {
    "ok": true,
-   "fetched": 309
-  },
-  "greenhouse:hootsuite": {
-   "ok": true,
-   "fetched": 21
+   "fetched": 135
   },
   "greenhouse:robinhood": {
    "ok": true,
@@ -86,25 +74,29 @@
    "ok": true,
    "fetched": 211
   },
-  "greenhouse:discord": {
+  "greenhouse:airbnb": {
    "ok": true,
-   "fetched": 26
+   "fetched": 197
   },
-  "greenhouse:reddit": {
+  "greenhouse:okta": {
    "ok": true,
-   "fetched": 167
-  },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 5110
+   "fetched": 307
   },
   "greenhouse:scaleai": {
    "ok": true,
    "fetched": 151
   },
-  "greenhouse:duolingo": {
+  "greenhouse:hootsuite": {
    "ok": true,
-   "fetched": 61
+   "fetched": 21
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 5117
+  },
+  "greenhouse:discord": {
+   "ok": true,
+   "fetched": 26
   },
   "greenhouse:roblox": {
    "ok": true,
@@ -114,49 +106,49 @@
    "ok": true,
    "fetched": 735
   },
-  "greenhouse:doordashusa": {
+  "greenhouse:duolingo": {
    "ok": true,
-   "fetched": 395
+   "fetched": 61
   },
-  "greenhouse:twitch": {
+  "greenhouse:reddit": {
    "ok": true,
-   "fetched": 46
+   "fetched": 167
   },
   "greenhouse:asana": {
    "ok": true,
    "fetched": 117
   },
-  "greenhouse:brex": {
-   "ok": true,
-   "fetched": 283
-  },
-  "greenhouse:verkada": {
-   "ok": true,
-   "fetched": 366
-  },
-  "greenhouse:mongodb": {
-   "ok": true,
-   "fetched": 431
-  },
   "greenhouse:datadog": {
    "ok": true,
-   "fetched": 374
+   "fetched": 373
+  },
+  "greenhouse:twitch": {
+   "ok": true,
+   "fetched": 46
   },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 244
   },
-  "ashby:ramp": {
+  "greenhouse:brex": {
    "ok": true,
-   "fetched": 176
+   "fetched": 283
+  },
+  "greenhouse:doordashusa": {
+   "ok": true,
+   "fetched": 395
+  },
+  "greenhouse:mongodb": {
+   "ok": true,
+   "fetched": 430
   },
   "greenhouse:elastic": {
    "ok": true,
    "fetched": 296
   },
-  "ashby:notion": {
+  "ashby:ramp": {
    "ok": true,
-   "fetched": 174
+   "fetched": 176
   },
   "ashby:linear": {
    "ok": true,
@@ -166,37 +158,41 @@
    "ok": true,
    "fetched": 140
   },
-  "ashby:wealthsimple": {
+  "ashby:notion": {
    "ok": true,
-   "fetched": 27
-  },
-  "ashby:plaid": {
-   "ok": true,
-   "fetched": 123
-  },
-  "ashby:1password": {
-   "ok": true,
-   "fetched": 64
-  },
-  "ashby:openai": {
-   "ok": true,
-   "fetched": 875
+   "fetched": 174
   },
   "ashby:snowflake": {
    "ok": true,
    "fetched": 392
   },
+  "ashby:wealthsimple": {
+   "ok": true,
+   "fetched": 27
+  },
+  "ashby:1password": {
+   "ok": true,
+   "fetched": 64
+  },
+  "ashby:plaid": {
+   "ok": true,
+   "fetched": 123
+  },
+  "ashby:openai": {
+   "ok": true,
+   "fetched": 875
+  },
   "smartrecruiters:BoschGroup": {
    "ok": true,
    "fetched": 100
   },
-  "workday:SOTI": {
-   "ok": true,
-   "fetched": 36
-  },
   "workday:Capital One": {
    "ok": true,
    "fetched": 200
+  },
+  "workday:SOTI": {
+   "ok": true,
+   "fetched": 36
   },
   "workday:Netflix": {
    "ok": true,
@@ -214,19 +210,23 @@
    "ok": true,
    "fetched": 128
   },
+  "workday:Clio": {
+   "ok": true,
+   "fetched": 167
+  },
   "workday:Autodesk": {
    "ok": true,
    "fetched": 5
-  },
-  "workday:Clio": {
-   "ok": true,
-   "fetched": 168
   },
   "workday:NVIDIA": {
    "ok": true,
    "fetched": 200
   },
-  "workday:RBC": {
+  "greenhouse:verkada": {
+   "ok": true,
+   "fetched": 366
+  },
+  "workday:Adobe": {
    "ok": true,
    "fetched": 200
   },
@@ -234,7 +234,7 @@
    "ok": true,
    "fetched": 125
   },
-  "workday:Adobe": {
+  "workday:RBC": {
    "ok": true,
    "fetched": 200
   },
@@ -252,6 +252,282 @@
   }
  },
  "postings": [
+  {
+   "id": "3e3e0dc02675",
+   "company": "DC Water",
+   "title": "Engineering and Technical Services Planning Intern - Multiple Teams",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "cc2c9aacd781",
+   "company": "DC Water",
+   "title": "Summer Intern - LFDC Inventory Data",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "b3fa8bc07ac1",
+   "company": "DC Water",
+   "title": "Summer Intern - IT-Data and Analytics",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "cd3167a635dc",
+   "company": "DC Water",
+   "title": "Summer Intern Project Management Information Systems Analyst",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "94d49c26586b",
+   "company": "DC Water",
+   "title": "Water Infrastructure Intern",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "030d0e29c671",
+   "company": "DC Water",
+   "title": "Summer Intern - Innovation",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "d74ef11f1df2",
+   "company": "DC Water",
+   "title": "Summer Intern - Pumping Data Analytics",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "17b923129193",
+   "company": "DC Water",
+   "title": "Summer Intern - Operations Asset Management",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "4f894cbfeb43",
+   "company": "DC Water",
+   "title": "GIS Intern - GIS",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "a138b0e9e427",
+   "company": "DC Water",
+   "title": "Facilities Asset Data Analytics Intern",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "654d8acdd36d",
+   "company": "DC Water",
+   "title": "Engineering and Technical Services Planning Intern",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://go.vansh.nyc/2cZ",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "0a3f7f13b02b",
+   "company": "Bosch Group",
+   "title": "Sales Admin Intern",
+   "locations": [
+    "South Jakarta, DKI Jakarta, ID"
+   ],
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169362975",
+   "source": "SmartRecruiters",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "ab2913de0f3a",
+   "company": "BMO",
+   "title": "Quantitative Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097",
+   "source": "Workday",
+   "category": "Quant",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "e21633e5d49d",
+   "company": "BMO",
+   "title": "Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260035185",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "e507dd359ede",
    "company": "ENGIE",
@@ -563,580 +839,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "a4bc97890421",
-   "company": "RBC (students)",
-   "title": "2027 Enterprise Strategic Client Group, Sports Advisory Summer Intern (4 months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise-Strategic-Client-Group--Sports-Advisory-Summer-Intern--4-months-_R-0000195694",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "63053102de5e",
-   "company": "RBC (students)",
-   "title": "2027 Wealth Management, Managed Solutions Group Summer Intern (4 months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Managed-Solutions-Group-Summer-Intern--4-months-_R-0000194587",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "57b4abb0cdbc",
-   "company": "RBC",
-   "title": "Client Advisor Intern",
-   "locations": [
-    "ABBOTSFORD, British Columbia, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/ABBOTSFORD-British-Columbia-Canada/Client-Advisor-Intern_R-0000196034",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "6ff1c9e222bc",
-   "company": "RBC",
-   "title": "Client Advisor Intern",
-   "locations": [
-    "SPARWOOD, British Columbia, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/SPARWOOD-British-Columbia-Canada/Client-Advisor-Intern_R-0000196172",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "24ed584cefcd",
-   "company": "RBC",
-   "title": "Relationship Manager, Commercial Financial Services Intern",
-   "locations": [
-    "BURLINGTON, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BURLINGTON-Ontario-Canada/Relationship-Manager--Commercial-Financial-Services-Intern_R-0000196140-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "0f872ee4ba72",
-   "company": "RBC",
-   "title": "Client Advisor Intern",
-   "locations": [
-    "COQUITLAM, British Columbia, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/COQUITLAM-British-Columbia-Canada/Client-Advisor-Intern_R-0000195776",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "617675c65c5b",
-   "company": "BMO",
-   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032965-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "d48d17432149",
-   "company": "BMO",
-   "title": "Risk Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Risk-Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032963-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "161bf836c152",
-   "company": "BMO",
-   "title": "Credit Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Credit-Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032960-1",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "ca7a7ae673d8",
-   "company": "BMO",
-   "title": "Market Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Market-Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032959-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "c5951923a563",
-   "company": "BMO",
-   "title": "Analyst, Planning and Forecasting, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Analyst--Planning-and-Forecasting--Summer-2027--Co-op-Internship----4-Months_R260032955-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "0313af066a4e",
-   "company": "BMO",
-   "title": "Audit Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Audit-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032931-1",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "0eff65aead31",
-   "company": "BMO",
-   "title": "Finance Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Finance-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032928-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "edfa603f1710",
-   "company": "BMO",
-   "title": "Financial Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Financial-Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032870-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "c3b5bef0246b",
-   "company": "BMO",
-   "title": "Analyst, Capital Markets Treasury, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Analyst--Capital-Markets-Treasury--Summer-2027--Co-op-Internship----4-Months_R260032869-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "2f7a32cf9949",
-   "company": "BMO",
-   "title": "Finance Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "0f6777baf687",
-   "company": "BMO",
-   "title": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
-   "locations": [
-    "New York, NY, USA"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Enterprise-Risk-Management--Summer-2027--Co-op-Internship----10-Weeks_R260032867-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "452fa878752a",
-   "company": "BMO",
-   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
-   "locations": [
-    "New York, NY, USA"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032866-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "ba783ef47fb8",
-   "company": "BMO",
-   "title": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Enterprise-Risk-Management--Summer-2027--Co-op-Internship----10-Weeks_R260032865-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "956bb1dd0e0a",
-   "company": "BMO",
-   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032864-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "3f90ad311ac2",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Regina, SK, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Regina, SK, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Regina-SK-CAN/Private-Wealth-Administrative-Assistant---Regina--SK--Summer-2027--Co-op-Internship----4-months_R260035120",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "4d9f9d157089",
-   "company": "BMO",
-   "title": "US Corporate Audit Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/US-Corporate-Audit-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032862-1",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "11892accba58",
-   "company": "BMO",
-   "title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2",
-   "source": "Workday",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "be3c38d89e41",
-   "company": "BMO",
-   "title": "Agent, gestion de portefeuille (Co-op/Stage), Été 2027 - 4 mois",
-   "locations": [
-    "MONTREAL, QC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Agent--gestion-de-portefeuille--Co-op-Stage---t-2027---4-mois_R260034678-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "a77101067dbe",
-   "company": "BMO",
-   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
-   "locations": [
-    "MONTREAL, QC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034421-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "af0b9f1c8e7a",
-   "company": "BMO",
-   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
-   "locations": [
-    "Laval, QC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Laval-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034430-3",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "d0b3a6256301",
-   "company": "BMO",
-   "title": "Agent, gestion de portefeuille (Co-op/Stage), Été 2027 - 4 mois",
-   "locations": [
-    "Brossard, QC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Brossard-QC-CAN/Agent--gestion-de-portefeuille--Co-op-Stage---t-2027---4-mois_R260034686-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "fff06fb67e47",
-   "company": "BMO",
-   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
-   "locations": [
-    "Repentigny, QC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Repentigny-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034414-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "ba4068f825ce",
-   "company": "BMO",
-   "title": "Coordonnateur(rice) marketing (Co-op/Internship), Été 2027 - 4 mois",
-   "locations": [
-    "MONTREAL, QC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Coordonnateur-rice--marketing--Co-op-Internship---t-2027---4-mois_R260034923-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "efe57d38cd0d",
-   "company": "BMO",
-   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
-   "locations": [
-    "Dollard des Ormeaux, QC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Dollard-des-Ormeaux-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034425-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-29"
   },
@@ -1676,18 +1378,572 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "8efe5d085cd5",
+   "id": "a4bc97890421",
+   "company": "RBC (students)",
+   "title": "2027 Enterprise Strategic Client Group, Sports Advisory Summer Intern (4 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise-Strategic-Client-Group--Sports-Advisory-Summer-Intern--4-months-_R-0000195694",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "63053102de5e",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Managed Solutions Group Summer Intern (4 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Managed-Solutions-Group-Summer-Intern--4-months-_R-0000194587",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "57b4abb0cdbc",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "ABBOTSFORD, British Columbia, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/ABBOTSFORD-British-Columbia-Canada/Client-Advisor-Intern_R-0000196034",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "6ff1c9e222bc",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "SPARWOOD, British Columbia, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/SPARWOOD-British-Columbia-Canada/Client-Advisor-Intern_R-0000196172",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "24ed584cefcd",
+   "company": "RBC",
+   "title": "Relationship Manager, Commercial Financial Services Intern",
+   "locations": [
+    "BURLINGTON, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BURLINGTON-Ontario-Canada/Relationship-Manager--Commercial-Financial-Services-Intern_R-0000196140-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0f872ee4ba72",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "COQUITLAM, British Columbia, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/COQUITLAM-British-Columbia-Canada/Client-Advisor-Intern_R-0000195776",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "617675c65c5b",
    "company": "BMO",
-   "title": "Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
    "locations": [
     "Toronto, ON, CAN"
    ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032965-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "d48d17432149",
+   "company": "BMO",
+   "title": "Risk Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Risk-Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032963-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "161bf836c152",
+   "company": "BMO",
+   "title": "Credit Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Credit-Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032960-1",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ca7a7ae673d8",
+   "company": "BMO",
+   "title": "Market Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Market-Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032959-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "c5951923a563",
+   "company": "BMO",
+   "title": "Analyst, Planning and Forecasting, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Analyst--Planning-and-Forecasting--Summer-2027--Co-op-Internship----4-Months_R260032955-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0313af066a4e",
+   "company": "BMO",
+   "title": "Audit Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Audit-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032931-1",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0eff65aead31",
+   "company": "BMO",
+   "title": "Finance Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Finance-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032928-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "edfa603f1710",
+   "company": "BMO",
+   "title": "Financial Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Financial-Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032870-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "c3b5bef0246b",
+   "company": "BMO",
+   "title": "Analyst, Capital Markets Treasury, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Analyst--Capital-Markets-Treasury--Summer-2027--Co-op-Internship----4-Months_R260032869-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "2f7a32cf9949",
+   "company": "BMO",
+   "title": "Finance Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "0f6777baf687",
+   "company": "BMO",
+   "title": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Enterprise-Risk-Management--Summer-2027--Co-op-Internship----10-Weeks_R260032867-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "452fa878752a",
+   "company": "BMO",
+   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032866-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ba783ef47fb8",
+   "company": "BMO",
+   "title": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Enterprise-Risk-Management--Summer-2027--Co-op-Internship----10-Weeks_R260032865-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "956bb1dd0e0a",
+   "company": "BMO",
+   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032864-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "3f90ad311ac2",
+   "company": "BMO",
+   "title": "Private Wealth Administrative Assistant - Regina, SK, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Regina, SK, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Regina-SK-CAN/Private-Wealth-Administrative-Assistant---Regina--SK--Summer-2027--Co-op-Internship----4-months_R260035120",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "4d9f9d157089",
+   "company": "BMO",
+   "title": "US Corporate Audit Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/US-Corporate-Audit-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032862-1",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "11892accba58",
+   "company": "BMO",
+   "title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2",
    "source": "Workday",
    "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "be3c38d89e41",
+   "company": "BMO",
+   "title": "Agent, gestion de portefeuille (Co-op/Stage), Été 2027 - 4 mois",
+   "locations": [
+    "MONTREAL, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Agent--gestion-de-portefeuille--Co-op-Stage---t-2027---4-mois_R260034678-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "a77101067dbe",
+   "company": "BMO",
+   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "MONTREAL, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034421-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "af0b9f1c8e7a",
+   "company": "BMO",
+   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "Laval, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Laval-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034430-3",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "d0b3a6256301",
+   "company": "BMO",
+   "title": "Agent, gestion de portefeuille (Co-op/Stage), Été 2027 - 4 mois",
+   "locations": [
+    "Brossard, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Brossard-QC-CAN/Agent--gestion-de-portefeuille--Co-op-Stage---t-2027---4-mois_R260034686-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "fff06fb67e47",
+   "company": "BMO",
+   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "Repentigny, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Repentigny-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034414-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ba4068f825ce",
+   "company": "BMO",
+   "title": "Coordonnateur(rice) marketing (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "MONTREAL, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Coordonnateur-rice--marketing--Co-op-Internship---t-2027---4-mois_R260034923-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-29",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "efe57d38cd0d",
+   "company": "BMO",
+   "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+   "locations": [
+    "Dollard des Ormeaux, QC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Dollard-des-Ormeaux-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034425-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
    "posted": "2026-12-29",
    "pay": null,
    "regions": [
@@ -1967,6 +2223,26 @@
    "pay": null,
    "regions": [
     "US"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "8efe5d085cd5",
+   "company": "BMO",
+   "title": "Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2026-12-29"
   },
@@ -2947,24 +3223,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "c94c5fdd90e5",
-   "company": "Motorola Solutions",
-   "title": "Enterprise Solution Specialist Co-Op",
-   "locations": [
-    "Chicago, IL, More..."
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-30",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
    "id": "241158a2bb14",
    "company": "Intel",
    "title": "AI Software Engineering Summer Intern",
@@ -3003,522 +3261,20 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "1660bd32368a",
-   "company": "BMO",
-   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
+   "id": "c94c5fdd90e5",
+   "company": "Motorola Solutions",
+   "title": "Enterprise Solution Specialist Co-Op",
    "locations": [
-    "Vancouver, BC, CAN"
+    "Chicago, IL, More..."
    ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031135-1",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525",
    "source": "Workday",
    "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "d4ccdd36c2bd",
-   "company": "BMO",
-   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Victoria, BC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Victoria-BC-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031137-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "867149d6948a",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Kamloops BC, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Kamloops, BC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Kamloops-BC-CAN/Private-Wealth-Administrative-Assistant---Kamloops-BC--Summer-2027--Co-op-Internship----4-months_R260034409",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "d0e48fe99577",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Kelowna BC, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Kelowna, BC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Kelowna-BC-CAN/Private-Wealth-Administrative-Assistant---Kelowna-BC--Summer-2027--Co-op-Internship----4-months_R260034408",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "d0831c8ea414",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Vancouver, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Vancouver, BC, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Private-Wealth-Administrative-Assistant---Vancouver--Summer-2027--Co-op-Internship----4-months_R260032712-3",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "dc30c124ab99",
-   "company": "BMO",
-   "title": "AI Intern, Summer 2027 (Internship) - 10 weeks",
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1",
-   "source": "Workday",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
+   "terms": [],
    "posted": "2026-12-29",
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "3a9eb69ae317",
-   "company": "BMO",
-   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Edmonton, AB, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Edmonton-AB-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031128-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "fbec509bd47a",
-   "company": "BMO",
-   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Calgary, AB, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Calgary-AB-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031131-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "00cb650bdcf3",
-   "company": "BMO",
-   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Saskatoon, SK, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Saskatoon-SK-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031132-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "f69fab29abc8",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Calgary, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Calgary, AB, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Calgary-AB-CAN/Private-Wealth-Administrative-Assistant---Calgary--Summer-2027--Co-op-Internship----4-months_R260032710-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "7c7b22b01a61",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Edmonton AB, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Edmonton, AB, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Edmonton-AB-CAN/Private-Wealth-Administrative-Assistant---Edmonton-AB--Summer-2027--Co-op-Internship----4-months_R260034781-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "b67a046f45ba",
-   "company": "BMO",
-   "title": "Actuarial Analyst, Pricing, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Actuarial-Analyst--Pricing--Summer-2027--Co-op-Internship----4-months_R260034410",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "9da0f41e4901",
-   "company": "BMO",
-   "title": "Agile Center of Excellence, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "721e5e73c3b7",
-   "company": "BMO",
-   "title": "Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----12-Months_R260031604",
-   "source": "Workday",
-   "category": "Product",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "71fbe626db1f",
-   "company": "BMO",
-   "title": "Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1",
-   "source": "Workday",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "603f94aef93d",
-   "company": "BMO",
-   "title": "Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1",
-   "source": "Workday",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "b93079cfb34f",
-   "company": "BMO",
-   "title": "Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "686bd08e8b67",
-   "company": "BMO",
-   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Winnipeg, MB, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Winnipeg-MB-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031133",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "61b64b053462",
-   "company": "BMO",
-   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031144-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "f398db7dd8d6",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Oakville, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Oakville, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Oakville-ON-CAN/Private-Wealth-Administrative-Assistant---Oakville--Summer-2027--Co-op-Internship----4-months_R260032711-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "63800e9a1fef",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant - Winnipeg MB, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Winnipeg, MB, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Winnipeg-MB-CAN/Private-Wealth-Administrative-Assistant---Winnipeg-MB--Summer-2027--Co-op-Internship----4-months_R260034422",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "10b9fc71675b",
-   "company": "BMO",
-   "title": "Private Wealth Administrative Assistant, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Private-Wealth-Administrative-Assistant--Summer-2027--Co-op-Internship----4-months_R260032820-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "cdf99844f843",
-   "company": "BMO",
-   "title": "Process Analyst, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Process-Analyst--Summer-2027--Co-op-Internship----4-months_R260033116",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "1dce6ea98147",
-   "company": "BMO",
-   "title": "Product Associate, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-3",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "730830060e0c",
-   "company": "BMO",
-   "title": "Product Control Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-Control-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031607-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "70492c57d0e1",
-   "company": "BMO",
-   "title": "Product and Strategy Intern, Summer 2027 (Co-op/Internship) - 4 months",
-   "locations": [
-    "Toronto, ON, CAN"
-   ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-29",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-28"
   },
@@ -4359,24 +4115,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "7d77e14d6259",
-   "company": "Oak Ridge National Laboratory",
-   "title": "Postdoctoral Research Associate Intern - AI for Lab Operations",
-   "locations": [
-    "Oak Ridge, TN"
-   ],
-   "url": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Lab-Operations-TN-37830/1446358200/?ats=successfactors",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-12-28",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-28"
-  },
-  {
    "id": "5fa79215c36e",
    "company": "National Research Council Canada",
    "title": "Postdoctoral Research Intern - Uncertainty Quantification in Large Language Models",
@@ -4815,6 +4553,326 @@
    "pay": null,
    "regions": [
     "US"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "1660bd32368a",
+   "company": "BMO",
+   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Vancouver, BC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031135-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "d4ccdd36c2bd",
+   "company": "BMO",
+   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Victoria, BC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Victoria-BC-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031137-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "867149d6948a",
+   "company": "BMO",
+   "title": "Private Wealth Administrative Assistant - Kamloops BC, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Kamloops, BC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Kamloops-BC-CAN/Private-Wealth-Administrative-Assistant---Kamloops-BC--Summer-2027--Co-op-Internship----4-months_R260034409",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "d0e48fe99577",
+   "company": "BMO",
+   "title": "Private Wealth Administrative Assistant - Kelowna BC, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Kelowna, BC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Kelowna-BC-CAN/Private-Wealth-Administrative-Assistant---Kelowna-BC--Summer-2027--Co-op-Internship----4-months_R260034408",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "d0831c8ea414",
+   "company": "BMO",
+   "title": "Private Wealth Administrative Assistant - Vancouver, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Vancouver, BC, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Private-Wealth-Administrative-Assistant---Vancouver--Summer-2027--Co-op-Internship----4-months_R260032712-3",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dc30c124ab99",
+   "company": "BMO",
+   "title": "AI Intern, Summer 2027 (Internship) - 10 weeks",
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "3a9eb69ae317",
+   "company": "BMO",
+   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Edmonton, AB, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Edmonton-AB-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031128-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "fbec509bd47a",
+   "company": "BMO",
+   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Calgary, AB, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Calgary-AB-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031131-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "00cb650bdcf3",
+   "company": "BMO",
+   "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Saskatoon, SK, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Saskatoon-SK-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031132-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "f69fab29abc8",
+   "company": "BMO",
+   "title": "Private Wealth Administrative Assistant - Calgary, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Calgary, AB, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Calgary-AB-CAN/Private-Wealth-Administrative-Assistant---Calgary--Summer-2027--Co-op-Internship----4-months_R260032710-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "7c7b22b01a61",
+   "company": "BMO",
+   "title": "Private Wealth Administrative Assistant - Edmonton AB, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Edmonton, AB, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Edmonton-AB-CAN/Private-Wealth-Administrative-Assistant---Edmonton-AB--Summer-2027--Co-op-Internship----4-months_R260034781-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "b67a046f45ba",
+   "company": "BMO",
+   "title": "Actuarial Analyst, Pricing, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Actuarial-Analyst--Pricing--Summer-2027--Co-op-Internship----4-months_R260034410",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "9da0f41e4901",
+   "company": "BMO",
+   "title": "Agile Center of Excellence, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "721e5e73c3b7",
+   "company": "BMO",
+   "title": "Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----12-Months_R260031604",
+   "source": "Workday",
+   "category": "Product",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "71fbe626db1f",
+   "company": "BMO",
+   "title": "Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "603f94aef93d",
+   "company": "BMO",
+   "title": "Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months",
+   "locations": [
+    "Toronto, ON, CAN"
+   ],
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-28",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2026-12-28"
   },
@@ -10932,24 +10990,6 @@
    "first_seen": "2026-12-26"
   },
   {
-   "id": "23d96167d97f",
-   "company": "Intel",
-   "title": "Facilities Services Undergraduate Intern",
-   "locations": [
-    "US, Arizona, Phoenix"
-   ],
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-19",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-26"
-  },
-  {
    "id": "098a2ab9452c",
    "company": "Teleflex",
    "title": "Software Engineer Intern",
@@ -10962,6 +11002,24 @@
    "terms": [
     "Summer 2027"
    ],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "23d96167d97f",
+   "company": "Intel",
+   "title": "Facilities Services Undergraduate Intern",
+   "locations": [
+    "US, Arizona, Phoenix"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
    "posted": "2026-12-18",
    "pay": null,
    "regions": [
@@ -11143,24 +11201,6 @@
    "first_seen": "2026-12-26"
   },
   {
-   "id": "7b99093013d3",
-   "company": "Intel",
-   "title": "Facilities Technician Intern",
-   "locations": [
-    "US, Arizona, Phoenix"
-   ],
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-17",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-26"
-  },
-  {
    "id": "f476d67d45be",
    "company": "Dallas Mavericks",
    "title": "Business Analytics Intern",
@@ -11231,6 +11271,24 @@
    "url": "https://www.governmentjobs.com/careers/merced/jobs/5583123-0",
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "7b99093013d3",
+   "company": "Intel",
+   "title": "Facilities Technician Intern",
+   "locations": [
+    "US, Arizona, Phoenix"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975",
+   "source": "Workday",
+   "category": "Other",
    "terms": [],
    "posted": "2026-12-16",
    "pay": null,
@@ -15401,24 +15459,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "b76a174470fd",
-   "company": "RBC",
-   "title": "Client Advisor Intern",
-   "locations": [
-    "VANCOUVER, British Columbia, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/VANCOUVER-British-Columbia-Canada/Client-Advisor-Intern_R-0000196109",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-25",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": "ef87877b5d51",
    "company": "Summit Credit Union",
    "title": "Software/Application Engineer Intern",
@@ -15682,6 +15722,24 @@
    "pay": null,
    "regions": [
     "US"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "b76a174470fd",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "VANCOUVER, British Columbia, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/VANCOUVER-British-Columbia-Canada/Client-Advisor-Intern_R-0000196109",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-24",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2026-12-24"
   },
@@ -16542,42 +16600,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "f4f1ed1e59f5",
-   "company": "Motorola Solutions",
-   "title": "Global Sales Operations, Accounting (2027 Internship)",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Global-Sales-Operations--Accounting--2027-Internship-_R71708",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-24",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "90e758a436cb",
-   "company": "SOTI",
-   "title": "Performance Engineer Intern - (May 2027 ,12 Months)",
-   "locations": [
-    "Mississauga, Canada – Meadowvale Office (HQ)"
-   ],
-   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Engineer-Intern----May-2027--12-months-_R10823",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-24",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "4e4dfb017ad7",
    "company": "Honda",
    "title": "Information Technology/Data Analytics Co-op Intern",
@@ -17250,6 +17272,42 @@
    "terms": [
     "Winter 2027"
    ],
+   "posted": "2026-12-23",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "f4f1ed1e59f5",
+   "company": "Motorola Solutions",
+   "title": "Global Sales Operations, Accounting (2027 Internship)",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Global-Sales-Operations--Accounting--2027-Internship-_R71708",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-23",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "90e758a436cb",
+   "company": "SOTI",
+   "title": "Performance Engineer Intern - (May 2027 ,12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Engineer-Intern----May-2027--12-months-_R10823",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
    "posted": "2026-12-23",
    "pay": null,
    "regions": [
@@ -18351,184 +18409,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "67bdc1f2ba8e",
-   "company": "Salesforce",
-   "title": "Summer 2027 Intern - Slack Research, Undergrad",
-   "locations": [
-    "California - San Francisco"
-   ],
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "2bf89be40656",
-   "company": "RBC",
-   "title": "2027 Summer - ECOO, Strategic Execution AML Transformation Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Strategic-Execution-AML-Transformation-Intern--4-Months-_R-0000195881",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "8d672b71e26e",
-   "company": "RBC",
-   "title": "2027 Summer - GRM, AML Investigations Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--AML-Investigations-Intern--4-Months-_R-0000195853",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "474fcc4063dd",
-   "company": "RBC",
-   "title": "Summer 2027 – GRM, Financial Crimes Reporting Intern (8 months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "bfa6bb656f60",
-   "company": "RBC",
-   "title": "2027 Summer - GRM, AML Analyst Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--AML-Analyst-Intern--4-Months-_R-0000195845-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "27b39eaeb184",
-   "company": "RBC",
-   "title": "Client Advisor Intern",
-   "locations": [
-    "BAIE-COMEAU, Quebec, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BAIE-COMEAU-Quebec-Canada/Client-Advisor-Intern_R-0000194018-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "6a629730e842",
-   "company": "RBC",
-   "title": "2027 Summer - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673",
-   "source": "Workday",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "d3db8ca260db",
-   "company": "RBC",
-   "title": "2027 Summer - CRE, Canada Retail Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CRE--Canada-Retail-Intern--4-Months-_R-0000195482",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "d8836397be85",
-   "company": "RBC",
-   "title": "2027 Summer GRM, AML/FIU Investigations Analyst Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer--GRM--AML-FIU-Investigations-Analyst-Intern--4-Months-_R-0000195626-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-23",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "3b3000d8dd06",
    "company": "Bosch Home Comfort",
    "title": "Software Engineer Intern - Agentic AI Platform",
@@ -19163,6 +19043,184 @@
    "pay": null,
    "regions": [
     "US"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "67bdc1f2ba8e",
+   "company": "Salesforce",
+   "title": "Summer 2027 Intern - Slack Research, Undergrad",
+   "locations": [
+    "California - San Francisco"
+   ],
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "2bf89be40656",
+   "company": "RBC",
+   "title": "2027 Summer - ECOO, Strategic Execution AML Transformation Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Strategic-Execution-AML-Transformation-Intern--4-Months-_R-0000195881",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "8d672b71e26e",
+   "company": "RBC",
+   "title": "2027 Summer - GRM, AML Investigations Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--AML-Investigations-Intern--4-Months-_R-0000195853",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "474fcc4063dd",
+   "company": "RBC",
+   "title": "Summer 2027 – GRM, Financial Crimes Reporting Intern (8 months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "bfa6bb656f60",
+   "company": "RBC",
+   "title": "2027 Summer - GRM, AML Analyst Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--AML-Analyst-Intern--4-Months-_R-0000195845-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "27b39eaeb184",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "BAIE-COMEAU, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BAIE-COMEAU-Quebec-Canada/Client-Advisor-Intern_R-0000194018-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "6a629730e842",
+   "company": "RBC",
+   "title": "2027 Summer - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "d3db8ca260db",
+   "company": "RBC",
+   "title": "2027 Summer - CRE, Canada Retail Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CRE--Canada-Retail-Intern--4-Months-_R-0000195482",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "d8836397be85",
+   "company": "RBC",
+   "title": "2027 Summer GRM, AML/FIU Investigations Analyst Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer--GRM--AML-FIU-Investigations-Analyst-Intern--4-Months-_R-0000195626-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-22",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2026-12-22"
   },
@@ -20204,182 +20262,10 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-30",
+   "posted": "2026-12-29",
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "1070b706bd3d",
-   "company": "RBC",
-   "title": "Branch Manager Intern",
-   "locations": [
-    "KINGSTON, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/KINGSTON-Ontario-Canada/Branch-Manager-Intern_R-0000195858",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "a3e1d3b9db15",
-   "company": "RBC",
-   "title": "Client Advisor Intern",
-   "locations": [
-    "WINDSOR, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/WINDSOR-Ontario-Canada/Client-Advisor-Intern_R-0000195755",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "d96465a2d839",
-   "company": "RBC",
-   "title": "2027 Summer Student Opportunities Technology & Operations - Process Engineering Analyst, 12 Months",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Process-Engineering-Analyst--12-Months_R-0000195827",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "362f22527dbc",
-   "company": "RBC",
-   "title": "2027 Summer - GRM, Credit Modeling & Methodology, Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "9f46ee451040",
-   "company": "RBC",
-   "title": "2027 Summer - GRM, Investigation Analyst Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Investigation-Analyst-Intern--4-Months-_R-0000195717-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "9fd0f91e702c",
-   "company": "RBC",
-   "title": "2027 Summer - GRM, FC/AML Analyst Intern (8 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--FC-AML-Analyst-Intern--4-Months-_R-0000195610",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "8165e9a5d885",
-   "company": "RBC",
-   "title": "2027 Summer - GRM, High Risk Client Management Analyst Intern (4 Months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--High-Risk-Client-Management-Analyst-Intern--4-Months-_R-0000195560",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "4da6be5e009f",
-   "company": "RBC",
-   "title": "Financial Planner Relationship Intern",
-   "locations": [
-    "GATINEAU, Quebec, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/GATINEAU-Quebec-Canada/Financial-Planner-Relationship-Intern_R-0000190805-1",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "defac52c2061",
-   "company": "RBC",
-   "title": "Financial Planner Relationship Intern",
-   "locations": [
-    "MONTRÉAL, Quebec, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MONTRAL-Quebec-Canada/Financial-Planner-Relationship-Intern_R-0000192909-2",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-22",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-21"
   },
@@ -20435,26 +20321,6 @@
    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006",
    "source": "Simplify Summer 2027",
    "category": "Product",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-21",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "f66bb0011ecd",
-   "company": "Paccar",
-   "title": "Pricing & Sales Analytics Intern",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
@@ -21330,6 +21196,178 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "1070b706bd3d",
+   "company": "RBC",
+   "title": "Branch Manager Intern",
+   "locations": [
+    "KINGSTON, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/KINGSTON-Ontario-Canada/Branch-Manager-Intern_R-0000195858",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "a3e1d3b9db15",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
+   "locations": [
+    "WINDSOR, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/WINDSOR-Ontario-Canada/Client-Advisor-Intern_R-0000195755",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "d96465a2d839",
+   "company": "RBC",
+   "title": "2027 Summer Student Opportunities Technology & Operations - Process Engineering Analyst, 12 Months",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Process-Engineering-Analyst--12-Months_R-0000195827",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "362f22527dbc",
+   "company": "RBC",
+   "title": "2027 Summer - GRM, Credit Modeling & Methodology, Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "9f46ee451040",
+   "company": "RBC",
+   "title": "2027 Summer - GRM, Investigation Analyst Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Investigation-Analyst-Intern--4-Months-_R-0000195717-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "9fd0f91e702c",
+   "company": "RBC",
+   "title": "2027 Summer - GRM, FC/AML Analyst Intern (8 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--FC-AML-Analyst-Intern--4-Months-_R-0000195610",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "8165e9a5d885",
+   "company": "RBC",
+   "title": "2027 Summer - GRM, High Risk Client Management Analyst Intern (4 Months)",
+   "locations": [
+    "TORONTO, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--High-Risk-Client-Management-Analyst-Intern--4-Months-_R-0000195560",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "4da6be5e009f",
+   "company": "RBC",
+   "title": "Financial Planner Relationship Intern",
+   "locations": [
+    "GATINEAU, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/GATINEAU-Quebec-Canada/Financial-Planner-Relationship-Intern_R-0000190805-1",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "defac52c2061",
+   "company": "RBC",
+   "title": "Financial Planner Relationship Intern",
+   "locations": [
+    "MONTRÉAL, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MONTRAL-Quebec-Canada/Financial-Planner-Relationship-Intern_R-0000192909-2",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-21",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "b4662a47ff03",
    "company": "RBC",
    "title": "2027 Summer - GRM, Quantitative Risk Intern (4 Months)",
@@ -21927,60 +21965,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "2f3f4ffa287d",
-   "company": "RBC (students)",
-   "title": "2027 Enterprise Strategic Client Group, Sports Advisory & Global Investment Office Summer Intern (3 months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise-Strategic-Client-Group--Sports-Advisory---Global-Investment-Office-Summer-Intern--3-months-_R-0000195696",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-19",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "59379ad712fa",
-   "company": "RBC",
-   "title": "Client Advisor Intern",
-   "locations": [
-    "EDMONTON, Alberta, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/EDMONTON-Alberta-Canada/Client-Advisor-Intern_R-0000195351",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-19",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "111b88f649ed",
-   "company": "RBC",
-   "title": "Client Advisor Intern",
-   "locations": [
-    "BURLINGTON, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BURLINGTON-Ontario-Canada/Client-Advisor-Intern_R-0000195615",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-19",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "1f2774412697",
    "company": "Corbion",
    "title": "Data Lab Intern",
@@ -22001,13 +21985,13 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "e7cf9ee667f3",
+   "id": "2f3f4ffa287d",
    "company": "RBC (students)",
-   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (WAM)",
+   "title": "2027 Enterprise Strategic Client Group, Sports Advisory & Global Investment Office Summer Intern (3 months)",
    "locations": [
     "TORONTO, Ontario, Canada"
    ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--WAM-_R-0000195478",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise-Strategic-Client-Group--Sports-Advisory---Global-Investment-Office-Summer-Intern--3-months-_R-0000195696",
    "source": "Workday",
    "category": "Other",
    "terms": [],
@@ -22019,13 +22003,13 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "58935ed23b85",
-   "company": "RBC (students)",
-   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (8 months)",
+   "id": "59379ad712fa",
+   "company": "RBC",
+   "title": "Client Advisor Intern",
    "locations": [
-    "TORONTO, Ontario, Canada"
+    "EDMONTON, Alberta, Canada"
    ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--8-months-_R-0000195442",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/EDMONTON-Alberta-Canada/Client-Advisor-Intern_R-0000195351",
    "source": "Workday",
    "category": "Other",
    "terms": [],
@@ -22033,60 +22017,6 @@
    "pay": null,
    "regions": [
     "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "594a12364400",
-   "company": "RBC (students)",
-   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (4 months)",
-   "locations": [
-    "VANCOUVER, British Columbia, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--4-months-_R-0000195476",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "6da82c717426",
-   "company": "RBC (students)",
-   "title": "2027 Wealth Management, Summer Student (4 months)",
-   "locations": [
-    "SASKATOON, Saskatchewan, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/SASKATOON-Saskatchewan-Canada/XMLNAME-2027-Wealth-Management--Summer-Student--4-months-_R-0000195543",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "e8a032e2f4d7",
-   "company": "Adobe",
-   "title": "2027 Intern - User Researcher",
-   "locations": [
-    "San Jose"
-   ],
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "US"
    ],
    "first_seen": "2026-12-21"
   },
@@ -22149,15 +22079,15 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "c9aa9cb2657d",
-   "company": "Motorola Solutions",
-   "title": "Systems Engineering Intern - 2027 Internship (Hybrid) / Stagiaire en ingénierie des systèmes - Stage pratique 2027 (Hybride)",
+   "id": "e7cf9ee667f3",
+   "company": "RBC (students)",
+   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (WAM)",
    "locations": [
-    "Gatineau, Canada, More..."
+    "TORONTO, Ontario, Canada"
    ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Systems-Engineering-Intern---2027-Internship--Hybrid----Stagiaire-en-ingnierie-des-systmes---Stage-pratique-2027--Hybride-_R70706",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--WAM-_R-0000195478",
    "source": "Workday",
-   "category": "Software",
+   "category": "Other",
    "terms": [],
    "posted": "2026-12-17",
    "pay": null,
@@ -22167,97 +22097,74 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "23923c1e49e9",
-   "company": "Motorola Solutions",
-   "title": "Presale Business Manager - Summer 2027 Internship",
+   "id": "58935ed23b85",
+   "company": "RBC (students)",
+   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (8 months)",
    "locations": [
-    "Linthicum, MD, More..."
+    "TORONTO, Ontario, Canada"
    ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Linthicum-MD/Presale-Business-Manager---Summer-2027-Internship_R69724",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--8-months-_R-0000195442",
    "source": "Workday",
    "category": "Other",
-   "terms": [
-    "Summer 2027"
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "594a12364400",
+   "company": "RBC (students)",
+   "title": "2027 PH&N Institutional, RBC GAM, Summer Institutional Analyst-Intern (4 months)",
+   "locations": [
+    "VANCOUVER, British Columbia, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--4-months-_R-0000195476",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "6da82c717426",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Summer Student (4 months)",
+   "locations": [
+    "SASKATOON, Saskatchewan, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/SASKATOON-Saskatchewan-Canada/XMLNAME-2027-Wealth-Management--Summer-Student--4-months-_R-0000195543",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "e8a032e2f4d7",
+   "company": "Adobe",
+   "title": "2027 Intern - User Researcher",
+   "locations": [
+    "San Jose"
+   ],
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
    "posted": "2026-12-17",
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "b5dfae7c3ba6",
-   "company": "TD Bank",
-   "title": "Actuarial Intern/Co-op (Summer 2027)",
-   "locations": [
-    "Toronto, Ontario"
-   ],
-   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Summer-2027-_R_1528168",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [
-    "Summer 2027",
-    "Fall 2027"
-   ],
-   "posted": "2026-12-17",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "cabb97b9f2c8",
-   "company": "RBC (students)",
-   "title": "2027 Wealth Management , Summer Intern",
-   "locations": [
-    "VAUGHAN, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VAUGHAN-Ontario-Canada/XMLNAME-2027-Wealth-Management---Summer-Intern_R-0000194622",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-17",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "107578e3662c",
-   "company": "RBC (students)",
-   "title": "2027 Wealth Management, Summer Co-Op (4 months)",
-   "locations": [
-    "170 BLOOR ST W:TORONTO"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/170-BLOOR-ST-WTORONTO/XMLNAME-2027-Wealth-Management--Summer-Co-Op--4-months-_R-0000195380",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-17",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "cdca7a25ceba",
-   "company": "RBC (students)",
-   "title": "2027 Wealth Management, Summer Student (4 months)",
-   "locations": [
-    "NORTH BATTLEFORD, Saskatchewan, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/NORTH-BATTLEFORD-Saskatchewan-Canada/XMLNAME-2027-Wealth-Management--Summer-Student--4-months-_R-0000195310",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-17",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-12-21"
   },
@@ -22298,6 +22205,119 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "c9aa9cb2657d",
+   "company": "Motorola Solutions",
+   "title": "Systems Engineering Intern - 2027 Internship (Hybrid) / Stagiaire en ingénierie des systèmes - Stage pratique 2027 (Hybride)",
+   "locations": [
+    "Gatineau, Canada, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Systems-Engineering-Intern---2027-Internship--Hybrid----Stagiaire-en-ingnierie-des-systmes---Stage-pratique-2027--Hybride-_R70706",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "23923c1e49e9",
+   "company": "Motorola Solutions",
+   "title": "Presale Business Manager - Summer 2027 Internship",
+   "locations": [
+    "Linthicum, MD, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Linthicum-MD/Presale-Business-Manager---Summer-2027-Internship_R69724",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "b5dfae7c3ba6",
+   "company": "TD Bank",
+   "title": "Actuarial Intern/Co-op (Summer 2027)",
+   "locations": [
+    "Toronto, Ontario"
+   ],
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Summer-2027-_R_1528168",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "cabb97b9f2c8",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management , Summer Intern",
+   "locations": [
+    "VAUGHAN, Ontario, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VAUGHAN-Ontario-Canada/XMLNAME-2027-Wealth-Management---Summer-Intern_R-0000194622",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "107578e3662c",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Summer Co-Op (4 months)",
+   "locations": [
+    "170 BLOOR ST W:TORONTO"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/170-BLOOR-ST-WTORONTO/XMLNAME-2027-Wealth-Management--Summer-Co-Op--4-months-_R-0000195380",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "cdca7a25ceba",
+   "company": "RBC (students)",
+   "title": "2027 Wealth Management, Summer Student (4 months)",
+   "locations": [
+    "NORTH BATTLEFORD, Saskatchewan, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/NORTH-BATTLEFORD-Saskatchewan-Canada/XMLNAME-2027-Wealth-Management--Summer-Student--4-months-_R-0000195310",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "fb7af15aad76",
    "company": "Motorola Solutions",
    "title": "Upgrade Operations Engineering 2027 Intern",
@@ -22310,7 +22330,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "pay": null,
    "regions": [
     "US"
@@ -22330,7 +22350,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "pay": null,
    "regions": [
     "Canada"
@@ -22348,7 +22368,7 @@
    "source": "Workday",
    "category": "Other",
    "terms": [],
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "pay": null,
    "regions": [
     "US"
@@ -22368,7 +22388,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "pay": null,
    "regions": [
     "Canada"
@@ -22388,7 +22408,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "pay": null,
    "regions": [
     "Canada"
@@ -22406,7 +22426,7 @@
    "source": "Workday",
    "category": "Other",
    "terms": [],
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "pay": null,
    "regions": [
     "Canada"
@@ -22426,7 +22446,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "pay": null,
    "regions": [
     "Canada"
@@ -22446,7 +22466,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "pay": null,
    "regions": [
     "Canada"
@@ -22466,7 +22486,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "pay": null,
    "regions": [
     "Canada"
@@ -22492,42 +22512,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "2bacc45b47f9",
-   "company": "RBC (students)",
-   "title": "2027 PH&N IC, Investment Strategy & Solutions Summer Co-Op (4 months)",
-   "locations": [
-    "TORONTO, Ontario, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-IC--Investment-Strategy---Solutions-Summer-Co-Op--4-months-_R-0000194282",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-12",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "91ec5335c0e7",
-   "company": "RBC (students)",
-   "title": "2027 PH&N IC, Investment Strategy & Solutions Summer Co-Op (4 months)",
-   "locations": [
-    "MONTRÉAL, Quebec, Canada"
-   ],
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/XMLNAME-2027-PH-N-IC--Investment-Strategy---Solutions-Summer-Co-Op--4-months-_R-0000194321",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-12",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "cba6f711c026",
    "company": "Pennon",
    "title": "Data Analytics Intern",
@@ -22548,20 +22532,38 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "a18605cdb657",
-   "company": "Motorola Solutions",
-   "title": "Test Engineering Summer Internship 2027",
+   "id": "2bacc45b47f9",
+   "company": "RBC (students)",
+   "title": "2027 PH&N IC, Investment Strategy & Solutions Summer Co-Op (4 months)",
    "locations": [
-    "Greater Chicago Area"
+    "TORONTO, Ontario, Canada"
    ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-IC--Investment-Strategy---Solutions-Summer-Co-Op--4-months-_R-0000194282",
    "source": "Workday",
-   "category": "Software",
+   "category": "Other",
    "terms": [],
    "posted": "2026-12-11",
    "pay": null,
    "regions": [
-    "US"
+    "Canada"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "91ec5335c0e7",
+   "company": "RBC (students)",
+   "title": "2027 PH&N IC, Investment Strategy & Solutions Summer Co-Op (4 months)",
+   "locations": [
+    "MONTRÉAL, Quebec, Canada"
+   ],
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/XMLNAME-2027-PH-N-IC--Investment-Strategy---Solutions-Summer-Co-Op--4-months-_R-0000194321",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-11",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2026-12-21"
   },
@@ -22605,6 +22607,24 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "a18605cdb657",
+   "company": "Motorola Solutions",
+   "title": "Test Engineering Summer Internship 2027",
+   "locations": [
+    "Greater Chicago Area"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-10",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "46b358a8dada",
    "company": "RBC (students)",
    "title": "Summer 2027- Indigenous Student Internship, Quebec",
@@ -22617,7 +22637,7 @@
    "terms": [
     "Summer 2027"
    ],
-   "posted": "2026-12-10",
+   "posted": "2026-12-09",
    "pay": null,
    "regions": [
     "Canada"
@@ -22663,26 +22683,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "956babc2b1ab",
-   "company": "Motorola Solutions",
-   "title": "Cyber Security - 2027 Summer Internship (Chicago Hybrid)",
-   "locations": [
-    "Chicago, IL, More..."
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-03",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "e593b6d4ec05",
    "company": "Synopsys",
    "title": "Computational Mechanics & Meshing Intern",
@@ -22691,6 +22691,26 @@
    ],
    "url": "https://synopsys.avature.net/careers/JobDetail/19909",
    "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-02",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "956babc2b1ab",
+   "company": "Motorola Solutions",
+   "title": "Cyber Security - 2027 Summer Internship (Chicago Hybrid)",
+   "locations": [
+    "Chicago, IL, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344",
+   "source": "Workday",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -24807,24 +24827,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "da055ddf9ff5",
-   "company": "Motorola Solutions",
-   "title": "Firmware Validation, Co-Op",
-   "locations": [
-    "Vancouver, Canada"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836",
-   "source": "Workday",
-   "category": "Hardware",
-   "terms": [],
-   "posted": "2026-12-19",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
    "id": "99a257906045",
    "company": "Accenture",
    "title": "AI/ML Computational Scientist - Advanced Degree Intern - NAELFY27",
@@ -24939,6 +24941,24 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "da055ddf9ff5",
+   "company": "Motorola Solutions",
+   "title": "Firmware Validation, Co-Op",
+   "locations": [
+    "Vancouver, Canada"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836",
+   "source": "Workday",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "5520f33df0c7",
    "company": "7-Eleven",
    "title": "Software Engineer Intern",
@@ -25045,7 +25065,7 @@
    "source": "Workday",
    "category": "Other",
    "terms": [],
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "pay": null,
    "regions": [
     "Canada"
@@ -25063,79 +25083,7 @@
    "source": "Workday",
    "category": "Other",
    "terms": [],
-   "posted": "2026-12-11",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "20b594a3b59a",
-   "company": "SOTI",
-   "title": "Quality Assurance Specialist Intern - (January 2027 - 12 Months)",
-   "locations": [
-    "Mississauga, Canada – Meadowvale Office (HQ)"
-   ],
-   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern----January-27--12--Months-_R10770",
-   "source": "Workday",
-   "category": "Other",
-   "terms": [],
-   "posted": "2026-12-09",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "b1f242249126",
-   "company": "SOTI",
-   "title": "Software Developer in Test Intern (May 2027 12 Months)",
-   "locations": [
-    "Mississauga, Canada – Meadowvale Office (HQ)"
-   ],
-   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-in-Test-Intern--May-2027-12-Months-_R10676",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-09",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "fb5103ed54cb",
-   "company": "SOTI",
-   "title": "Software Developer Intern - Android (May 2027 - 12 Months)",
-   "locations": [
-    "Mississauga, Canada – Meadowvale Office (HQ)"
-   ],
-   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-09",
-   "pay": null,
-   "regions": [
-    "Canada"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "58b45fbdc122",
-   "company": "SOTI",
-   "title": "Software Developer Intern (May 2027 - 12 months)",
-   "locations": [
-    "Mississauga, Canada – Meadowvale Office (HQ)"
-   ],
-   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-09",
+   "posted": "2026-12-10",
    "pay": null,
    "regions": [
     "Canada"
@@ -25162,6 +25110,78 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "20b594a3b59a",
+   "company": "SOTI",
+   "title": "Quality Assurance Specialist Intern - (January 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern----January-27--12--Months-_R10770",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "b1f242249126",
+   "company": "SOTI",
+   "title": "Software Developer in Test Intern (May 2027 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-in-Test-Intern--May-2027-12-Months-_R10676",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "fb5103ed54cb",
+   "company": "SOTI",
+   "title": "Software Developer Intern - Android (May 2027 - 12 Months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "58b45fbdc122",
+   "company": "SOTI",
+   "title": "Software Developer Intern (May 2027 - 12 months)",
+   "locations": [
+    "Mississauga, Canada – Meadowvale Office (HQ)"
+   ],
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "61ae24bb317d",
    "company": "SOTI",
    "title": "Software Developer Intern - SOTI XSight (May 2027 12 Months)",
@@ -25172,7 +25192,7 @@
    "source": "Workday",
    "category": "Software",
    "terms": [],
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "pay": null,
    "regions": [
     "Canada"
@@ -25190,7 +25210,7 @@
    "source": "Workday",
    "category": "Other",
    "terms": [],
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "pay": null,
    "regions": [
     "Canada"
@@ -25208,7 +25228,7 @@
    "source": "Workday",
    "category": "Software",
    "terms": [],
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "pay": null,
    "regions": [
     "Canada"
@@ -25246,7 +25266,7 @@
    "source": "Workday",
    "category": "Other",
    "terms": [],
-   "posted": "2026-12-01",
+   "posted": "2026-11-30",
    "pay": null,
    "regions": [
     "Canada"
@@ -26541,46 +26561,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "5c60963a0bf0",
-   "company": "Motorola Solutions",
-   "title": "Android Platform Software Engineering Intern - Summer 2027",
-   "locations": [
-    "Plantation, FL, More..."
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "8b517e2735e4",
-   "company": "Motorola Solutions",
-   "title": "Intern - Applications Engineer I - Software (Spring 2027)",
-   "locations": [
-    "Los Angeles, CA"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752",
-   "source": "Workday",
-   "category": "Software",
-   "terms": [
-    "Winter 2027"
-   ],
-   "posted": "2026-12-18",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "aa8304a06ef1",
    "company": "Proofpoint",
    "title": "AI Engineer Intern",
@@ -27804,6 +27784,46 @@
    "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "5c60963a0bf0",
+   "company": "Motorola Solutions",
+   "title": "Android Platform Software Engineering Intern - Summer 2027",
+   "locations": [
+    "Plantation, FL, More..."
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-17",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "8b517e2735e4",
+   "company": "Motorola Solutions",
+   "title": "Intern - Applications Engineer I - Software (Spring 2027)",
+   "locations": [
+    "Los Angeles, CA"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
+   ],
    "posted": "2026-12-17",
    "pay": null,
    "regions": [
@@ -32033,26 +32053,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "31550a81cfd4",
-   "company": "Genentech",
-   "title": "2027 Summer Intern - AI Biology & Translation",
-   "locations": [
-    "South SF"
-   ],
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-15",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "b598c8f7fb2d",
    "company": "General Dynamics Mission Systems",
    "title": "Electrical Engineer Intern",
@@ -32080,26 +32080,6 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761",
    "source": "Simplify Summer 2027",
    "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-15",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "cbfe8b05910c",
-   "company": "Roche",
-   "title": "Digital Pathology Intern",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
    "terms": [
     "Summer 2027"
    ],
@@ -32272,46 +32252,6 @@
     "Westminster, CO"
    ],
    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286",
-   "source": "Simplify Summer 2027",
-   "category": "Product",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-15",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "cc7b4a294bd9",
-   "company": "Genentech",
-   "title": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
-   "locations": [
-    "South SF"
-   ],
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040",
-   "source": "Simplify Summer 2027",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-15",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "7276e46d5ce7",
-   "company": "Genentech",
-   "title": "Data and Digital Catalysts Intern",
-   "locations": [
-    "South SF"
-   ],
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043",
    "source": "Simplify Summer 2027",
    "category": "Product",
    "terms": [
@@ -47972,26 +47912,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "0d99ec6acf09",
-   "company": "Motorola Solutions",
-   "title": "Data Scientist Intern (Summer 2027 Internship Program)",
-   "locations": [
-    "Schaumburg, IL"
-   ],
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
-   "source": "Workday",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-04",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "a4c35c351df7",
    "company": "Snap",
    "title": "Research Intern",
@@ -48065,6 +47985,26 @@
    "source": "CSCareers (vanshb03)",
    "category": "Data & ML",
    "terms": [],
+   "posted": "2026-12-03",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "0d99ec6acf09",
+   "company": "Motorola Solutions",
+   "title": "Data Scientist Intern (Summer 2027 Internship Program)",
+   "locations": [
+    "Schaumburg, IL"
+   ],
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+   "source": "Workday",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
    "posted": "2026-12-03",
    "pay": null,
    "regions": [
@@ -55692,13 +55632,13 @@
   },
   {
    "id": "65c4389fa690",
-   "company": "BMO",
-   "title": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+   "company": "Eversource Energy",
+   "title": "IT Security Intern, Artificial Intelligence",
    "locations": [
-    "Toronto, ON, CAN"
+    "Westwood, MA"
    ],
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1",
-   "source": "Workday",
+   "url": "https://go.vansh.nyc/1Ny",
+   "source": "CSCareers (vanshb03)",
    "category": "Software",
    "terms": [
     "Summer 2027"
@@ -55706,7 +55646,7 @@
    "posted": "2026-11-30",
    "pay": null,
    "regions": [
-    "Canada"
+    "US"
    ],
    "first_seen": "2026-12-01"
   },
@@ -73837,19 +73777,21 @@
   },
   {
    "id": "ce306076b16e",
-   "company": "Booz Allen Hamilton",
-   "title": "Systems Engineer Intern",
+   "company": "BMO",
+   "title": "Software Developer, Summer 2027 (Co-op/Internship) - 12 Months",
    "locations": [
-    "Dayton, OH"
+    "Toronto, ON, CAN"
    ],
-   "url": "https://go.vansh.nyc/1mV",
-   "source": "CSCareers (vanshb03)",
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1",
+   "source": "Workday",
    "category": "Software",
-   "terms": [],
+   "terms": [
+    "Summer 2027"
+   ],
    "posted": "2026-10-25",
    "pay": null,
    "regions": [
-    "US"
+    "Canada"
    ],
    "first_seen": "2026-11-21"
   },
