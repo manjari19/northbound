@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T20:23:54+00:00",
- "count": 5598,
+ "updated_at": "2027-01-02T01:31:17+00:00",
+ "count": 5601,
  "sources": {
   "list:SpeedyApply International": {
    "ok": true,
@@ -10,49 +10,41 @@
    "ok": true,
    "fetched": 691
   },
-  "list:Canadian Tech Internships (negarprh)": {
-   "ok": true,
-   "fetched": 242
-  },
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 675
   },
-  "list:CSCareers (vanshb03)": {
+  "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
-   "fetched": 3156
-  },
-  "greenhouse:dropbox": {
-   "ok": true,
-   "fetched": 88
-  },
-  "greenhouse:faire": {
-   "ok": true,
-   "fetched": 70
-  },
-  "list:Simplify Summer 2027": {
-   "ok": true,
-   "fetched": 5069
+   "fetched": 241
   },
   "greenhouse:figma": {
    "ok": true,
    "fetched": 152
   },
-  "greenhouse:cloudflare": {
+  "greenhouse:stripe": {
    "ok": true,
-   "fetched": 531
+   "fetched": 716
   },
   "greenhouse:databricks": {
    "ok": true,
    "fetched": 683
   },
+  "greenhouse:faire": {
+   "ok": true,
+   "fetched": 70
+  },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 531
+  },
   "greenhouse:samsara": {
    "ok": true,
-   "fetched": 306
+   "fetched": 311
   },
-  "greenhouse:stripe": {
+  "greenhouse:dropbox": {
    "ok": true,
-   "fetched": 717
+   "fetched": 88
   },
   "greenhouse:affirm": {
    "ok": true,
@@ -66,17 +58,13 @@
    "ok": true,
    "fetched": 197
   },
-  "greenhouse:okta": {
+  "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 306
+   "fetched": 3160
   },
   "greenhouse:robinhood": {
    "ok": true,
    "fetched": 201
-  },
-  "greenhouse:instacart": {
-   "ok": true,
-   "fetched": 69
   },
   "greenhouse:coinbase": {
    "ok": true,
@@ -85,6 +73,14 @@
   "greenhouse:lyft": {
    "ok": true,
    "fetched": 155
+  },
+  "greenhouse:okta": {
+   "ok": true,
+   "fetched": 306
+  },
+  "greenhouse:instacart": {
+   "ok": true,
+   "fetched": 69
   },
   "greenhouse:hootsuite": {
    "ok": true,
@@ -98,13 +94,13 @@
    "ok": true,
    "fetched": 152
   },
+  "greenhouse:roblox": {
+   "ok": true,
+   "fetched": 247
+  },
   "greenhouse:reddit": {
    "ok": true,
    "fetched": 167
-  },
-  "greenhouse:roblox": {
-   "ok": true,
-   "fetched": 249
   },
   "greenhouse:duolingo": {
    "ok": true,
@@ -112,15 +108,7 @@
   },
   "greenhouse:anthropic": {
    "ok": true,
-   "fetched": 736
-  },
-  "greenhouse:doordashusa": {
-   "ok": true,
-   "fetched": 394
-  },
-  "greenhouse:datadog": {
-   "ok": true,
-   "fetched": 373
+   "fetched": 737
   },
   "greenhouse:asana": {
    "ok": true,
@@ -130,61 +118,73 @@
    "ok": true,
    "fetched": 283
   },
-  "greenhouse:verkada": {
+  "list:Simplify Summer 2027": {
    "ok": true,
-   "fetched": 366
+   "fetched": 5072
   },
   "greenhouse:twitch": {
    "ok": true,
    "fetched": 46
   },
-  "greenhouse:mongodb": {
+  "greenhouse:datadog": {
    "ok": true,
-   "fetched": 426
+   "fetched": 373
+  },
+  "greenhouse:doordashusa": {
+   "ok": true,
+   "fetched": 394
+  },
+  "greenhouse:verkada": {
+   "ok": true,
+   "fetched": 366
   },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 242
   },
+  "greenhouse:mongodb": {
+   "ok": true,
+   "fetched": 426
+  },
   "greenhouse:elastic": {
    "ok": true,
    "fetched": 293
-  },
-  "ashby:linear": {
-   "ok": true,
-   "fetched": 31
   },
   "ashby:cohere": {
    "ok": true,
    "fetched": 139
   },
-  "ashby:1password": {
+  "ashby:linear": {
    "ok": true,
-   "fetched": 65
-  },
-  "ashby:notion": {
-   "ok": true,
-   "fetched": 174
+   "fetched": 31
   },
   "ashby:ramp": {
    "ok": true,
    "fetched": 175
   },
-  "ashby:plaid": {
+  "ashby:notion": {
    "ok": true,
-   "fetched": 123
+   "fetched": 174
   },
   "ashby:wealthsimple": {
    "ok": true,
    "fetched": 28
   },
-  "ashby:openai": {
+  "ashby:1password": {
    "ok": true,
-   "fetched": 875
+   "fetched": 65
+  },
+  "ashby:plaid": {
+   "ok": true,
+   "fetched": 123
   },
   "ashby:snowflake": {
    "ok": true,
    "fetched": 390
+  },
+  "ashby:openai": {
+   "ok": true,
+   "fetched": 875
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -194,29 +194,29 @@
    "ok": true,
    "fetched": 36
   },
-  "workday:Capital One": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
+  },
+  "workday:Capital One": {
+   "ok": true,
+   "fetched": 200
   },
   "workday:RBC (students)": {
    "ok": true,
    "fetched": 88
   },
-  "workday:Salesforce": {
+  "workday:Clio": {
    "ok": true,
-   "fetched": 200
+   "fetched": 167
   },
   "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
-  "workday:Clio": {
+  "workday:Salesforce": {
    "ok": true,
-   "fetched": 167
+   "fetched": 200
   },
   "workday:Autodesk": {
    "ok": true,
@@ -234,21 +234,21 @@
    "ok": true,
    "fetched": 200
   },
-  "amazon": {
-   "ok": true,
-   "fetched": 126
-  },
-  "workday:Intel": {
+  "workday:TD Bank": {
    "ok": true,
    "fetched": 200
   },
-  "workday:TD Bank": {
+  "workday:Intel": {
    "ok": true,
    "fetched": 200
   },
   "workday:BMO": {
    "ok": true,
    "fetched": 200
+  },
+  "amazon": {
+   "ok": true,
+   "fetched": 126
   }
  },
  "postings": [
@@ -307,6 +307,26 @@
    "terms": [
     "Summer 2027",
     "Fall 2027"
+   ],
+   "posted": "2027-01-01",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "14c73e225efe",
+   "company": "WingSwept",
+   "title": "Full Stack Web Developer Intern",
+   "locations": [
+    "Garner, NC"
+   ],
+   "url": "https://wingswept.bamboohr.com/careers/10/",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Winter 2027"
    ],
    "posted": "2027-01-01",
    "pay": null,
@@ -428,6 +448,24 @@
    "first_seen": "2027-01-01"
   },
   {
+   "id": "8b9b2f08d151",
+   "company": "Asbury Automotive Group",
+   "title": "Software Development Intern",
+   "locations": [
+    "Sandy Springs, GA"
+   ],
+   "url": "https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-31",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "057bf4f61dc4",
    "company": "NVIDIA",
    "title": "Technical Program Management Intern",
@@ -437,6 +475,24 @@
    "url": "https://go.vansh.nyc/2e5",
    "source": "CSCareers (vanshb03)",
    "category": "Product",
+   "terms": [],
+   "posted": "2026-12-31",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "d0bf092e0504",
+   "company": "Applied Technical Services",
+   "title": "Cyber Security Intern",
+   "locations": [
+    "Colorado Springs, CO"
+   ],
+   "url": "https://go.vansh.nyc/2e9",
+   "source": "CSCareers (vanshb03)",
+   "category": "Software",
    "terms": [],
    "posted": "2026-12-31",
    "pay": null,
@@ -529,6 +585,24 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "0dbccad85f69",
+   "company": "Great American Insurance Group",
+   "title": "Technical Analyst Intern",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "url": "https://go.vansh.nyc/2eb",
+   "source": "CSCareers (vanshb03)",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-17",
    "pay": null,
    "regions": [
     "US"
@@ -775,6 +849,26 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-11-30",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "444cba97e880",
+   "company": "Greenheck Group",
+   "title": "Data Analyst Co-op",
+   "locations": [
+    "Schofield, WI"
+   ],
+   "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
+   "source": "Simplify Summer 2027",
+   "category": "Data & ML",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-11-19",
    "pay": null,
    "regions": [
     "US"
@@ -1096,6 +1190,28 @@
    "category": "Data & ML",
    "terms": [],
    "posted": "2026-10-02",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "e6b2de8972a7",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-09-21",
    "pay": null,
    "regions": [
     "US"
@@ -63129,24 +63245,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "id": "14b487b4ccda",
-   "company": "Greenheck Group",
-   "title": "Data Analyst Co-op",
-   "locations": [
-    "Schofield, WI"
-   ],
-   "url": "https://greenheckgroup.wd504.myworkdayjobs.com/en-US/external/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
-   "source": "SpeedyApply AI/ML",
-   "category": "Data & ML",
-   "terms": [],
-   "posted": "2026-11-20",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-22"
-  },
-  {
    "id": "66d7c92c8c74",
    "company": "UMB Bank",
    "title": "AI Intern",
@@ -81640,24 +81738,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "id": "2cb4162a9487",
-   "company": "Tarana Wireless",
-   "title": "Hardware Test Engineer Intern",
-   "locations": [
-    "Milpitas, CA"
-   ],
-   "url": "https://taranawireless.applytojob.com/apply/qLnpfwLHew/Hardware-Test-Engineer-Intern",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [],
-   "posted": "2026-11-19",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
    "id": "5d3584c43d52",
    "company": "LinkedIn",
    "title": "AI/ML Engineer Intern - Generative AI",
@@ -83946,16 +84026,13 @@
    "company": "Camping World",
    "title": "Data Engineering Intern",
    "locations": [
-    "Chicago, IL",
-    "Lincolnshire, IL"
+    "Chicago, IL"
    ],
-   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297",
-   "source": "Simplify Summer 2027",
+   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297",
+   "source": "SpeedyApply AI/ML",
    "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-11-12",
+   "terms": [],
+   "posted": "2026-11-13",
    "pay": null,
    "regions": [
     "US"
@@ -88075,24 +88152,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "e76f64ea6ea5",
-   "company": "DataRobot",
-   "title": "Software Design Engineer Intern",
-   "locations": [
-    "Remote, Canada"
-   ],
-   "url": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
-   "source": "Canadian Tech Internships (negarprh)",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-11-06",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-11-06"
   },
