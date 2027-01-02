@@ -1,14 +1,10 @@
 {
- "updated_at": "2027-01-02T08:22:28+00:00",
- "count": 5573,
+ "updated_at": "2027-01-02T15:44:06+00:00",
+ "count": 5576,
  "sources": {
   "list:SpeedyApply AI/ML": {
    "ok": true,
    "fetched": 675
-  },
-  "list:SpeedyApply US": {
-   "ok": true,
-   "fetched": 691
   },
   "list:Canadian Tech Internships (negarprh)": {
    "ok": true,
@@ -18,45 +14,49 @@
    "ok": true,
    "fetched": 64
   },
-  "greenhouse:stripe": {
+  "list:SpeedyApply US": {
    "ok": true,
-   "fetched": 716
+   "fetched": 691
   },
   "greenhouse:databricks": {
    "ok": true,
    "fetched": 683
   },
-  "greenhouse:figma": {
+  "greenhouse:stripe": {
    "ok": true,
-   "fetched": 152
+   "fetched": 716
   },
   "greenhouse:faire": {
    "ok": true,
    "fetched": 70
   },
-  "greenhouse:samsara": {
+  "greenhouse:figma": {
    "ok": true,
-   "fetched": 311
-  },
-  "greenhouse:cloudflare": {
-   "ok": true,
-   "fetched": 531
+   "fetched": 152
   },
   "list:CSCareers (vanshb03)": {
    "ok": true,
-   "fetched": 3160
+   "fetched": 3158
   },
-  "greenhouse:pinterest": {
+  "greenhouse:samsara": {
    "ok": true,
-   "fetched": 136
+   "fetched": 310
+  },
+  "greenhouse:affirm": {
+   "ok": true,
+   "fetched": 194
   },
   "greenhouse:dropbox": {
    "ok": true,
    "fetched": 88
   },
-  "greenhouse:affirm": {
+  "greenhouse:pinterest": {
    "ok": true,
-   "fetched": 194
+   "fetched": 135
+  },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "fetched": 531
   },
   "greenhouse:airbnb": {
    "ok": true,
@@ -70,10 +70,6 @@
    "ok": true,
    "fetched": 155
   },
-  "greenhouse:hootsuite": {
-   "ok": true,
-   "fetched": 21
-  },
   "greenhouse:robinhood": {
    "ok": true,
    "fetched": 201
@@ -81,6 +77,14 @@
   "greenhouse:coinbase": {
    "ok": true,
    "fetched": 210
+  },
+  "greenhouse:hootsuite": {
+   "ok": true,
+   "fetched": 21
+  },
+  "list:Simplify Summer 2027": {
+   "ok": true,
+   "fetched": 5058
   },
   "greenhouse:okta": {
    "ok": true,
@@ -90,49 +94,41 @@
    "ok": true,
    "fetched": 152
   },
-  "list:Simplify Summer 2027": {
+  "greenhouse:discord": {
    "ok": true,
-   "fetched": 5059
+   "fetched": 26
   },
   "greenhouse:roblox": {
    "ok": true,
    "fetched": 247
   },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "fetched": 737
+  },
   "greenhouse:reddit": {
    "ok": true,
    "fetched": 167
-  },
-  "greenhouse:discord": {
-   "ok": true,
-   "fetched": 26
   },
   "greenhouse:duolingo": {
    "ok": true,
    "fetched": 61
   },
-  "greenhouse:anthropic": {
-   "ok": true,
-   "fetched": 737
-  },
   "greenhouse:doordashusa": {
    "ok": true,
    "fetched": 394
+  },
+  "greenhouse:asana": {
+   "ok": true,
+   "fetched": 116
   },
   "greenhouse:brex": {
    "ok": true,
    "fetched": 283
   },
-  "greenhouse:verkada": {
-   "ok": true,
-   "fetched": 366
-  },
   "greenhouse:datadog": {
    "ok": true,
-   "fetched": 373
-  },
-  "greenhouse:asana": {
-   "ok": true,
-   "fetched": 116
+   "fetched": 378
   },
   "greenhouse:twitch": {
    "ok": true,
@@ -142,6 +138,10 @@
    "ok": true,
    "fetched": 426
   },
+  "greenhouse:verkada": {
+   "ok": true,
+   "fetched": 366
+  },
   "greenhouse:gitlab": {
    "ok": true,
    "fetched": 240
@@ -150,41 +150,41 @@
    "ok": true,
    "fetched": 31
   },
-  "ashby:notion": {
+  "greenhouse:elastic": {
    "ok": true,
-   "fetched": 174
-  },
-  "ashby:ramp": {
-   "ok": true,
-   "fetched": 175
-  },
-  "ashby:wealthsimple": {
-   "ok": true,
-   "fetched": 28
+   "fetched": 293
   },
   "ashby:1password": {
    "ok": true,
    "fetched": 65
   },
-  "ashby:snowflake": {
-   "ok": true,
-   "fetched": 390
-  },
-  "greenhouse:elastic": {
-   "ok": true,
-   "fetched": 293
-  },
   "ashby:cohere": {
    "ok": true,
    "fetched": 139
   },
-  "ashby:openai": {
+  "ashby:notion": {
    "ok": true,
-   "fetched": 875
+   "fetched": 174
+  },
+  "ashby:wealthsimple": {
+   "ok": true,
+   "fetched": 28
   },
   "ashby:plaid": {
    "ok": true,
    "fetched": 123
+  },
+  "ashby:ramp": {
+   "ok": true,
+   "fetched": 175
+  },
+  "ashby:snowflake": {
+   "ok": true,
+   "fetched": 390
+  },
+  "ashby:openai": {
+   "ok": true,
+   "fetched": 875
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -194,11 +194,15 @@
    "ok": true,
    "fetched": 36
   },
+  "workday:Capital One": {
+   "ok": true,
+   "fetched": 200
+  },
   "workday:Netflix": {
    "ok": true,
    "fetched": 0
   },
-  "workday:Capital One": {
+  "workday:Salesforce": {
    "ok": true,
    "fetched": 200
   },
@@ -206,29 +210,25 @@
    "ok": true,
    "fetched": 88
   },
-  "workday:Clio": {
-   "ok": true,
-   "fetched": 167
-  },
-  "workday:Autodesk": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:Intel": {
-   "ok": false,
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  },
-  "workday:Salesforce": {
-   "ok": true,
-   "fetched": 200
-  },
   "workday:Motorola Solutions": {
    "ok": true,
    "fetched": 200
   },
+  "workday:Autodesk": {
+   "ok": true,
+   "fetched": 5
+  },
+  "workday:Clio": {
+   "ok": true,
+   "fetched": 167
+  },
   "workday:NVIDIA": {
    "ok": true,
    "fetched": 200
+  },
+  "amazon": {
+   "ok": true,
+   "fetched": 126
   },
   "workday:RBC": {
    "ok": true,
@@ -238,9 +238,9 @@
    "ok": true,
    "fetched": 200
   },
-  "amazon": {
+  "workday:Intel": {
    "ok": true,
-   "fetched": 126
+   "fetched": 200
   },
   "workday:TD Bank": {
    "ok": true,
@@ -253,6 +253,98 @@
  },
  "postings": [
   {
+   "id": "d1dc26e185d8",
+   "company": "WoodmenLife",
+   "title": "Product Owner Intern",
+   "locations": [
+    "Omaha, NE"
+   ],
+   "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050",
+   "source": "Simplify Summer 2027",
+   "category": "Product",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2027-01-01",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "3e8b075f0b65",
+   "company": "Textron",
+   "title": "Data Analyst Intern, Sales",
+   "locations": [
+    "Wichita, KS"
+   ],
+   "url": "https://go.vansh.nyc/2ed",
+   "source": "CSCareers (vanshb03)",
+   "category": "Data & ML",
+   "terms": [],
+   "posted": "2026-12-31",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "ea6f2dada28f",
+   "company": "Intel",
+   "title": "HR IT Software Engineer Intern",
+   "locations": [
+    "Costa Rica, San Jose"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/HR-IT-Software-Engineer-Intern_JR0288637",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-31",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "23d96167d97f",
+   "company": "Intel",
+   "title": "Facilities Services Undergraduate Intern",
+   "locations": [
+    "US, Arizona, Phoenix"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-18",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "7b99093013d3",
+   "company": "Intel",
+   "title": "Facilities Technician Intern",
+   "locations": [
+    "US, Arizona, Phoenix"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-16",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "c5bdc86a057b",
    "company": "Teradyne",
    "title": "Software Engineering Co-op",
@@ -264,6 +356,62 @@
    "category": "Software",
    "terms": [],
    "posted": "2026-12-08",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "f3c67baab04b",
+   "company": "WoodmenLife",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Omaha, NE"
+   ],
+   "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048",
+   "source": "Simplify Summer 2027",
+   "category": "Software",
+   "terms": [
+    "Summer 2027"
+   ],
+   "posted": "2026-12-04",
+   "pay": null,
+   "regions": [
+    "US"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "c14fd32925e4",
+   "company": "Intel",
+   "title": "Compiler Engineering Graduate Intern",
+   "locations": [
+    "Canada, Toronto"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+   "source": "Workday",
+   "category": "Software",
+   "terms": [],
+   "posted": "2026-12-03",
+   "pay": null,
+   "regions": [
+    "Canada"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "72745dd3f8e4",
+   "company": "Intel",
+   "title": "Intel Foundry/PCC Semiconductor Manufacturing Student Technician – ICE Program",
+   "locations": [
+    "US, Oregon, Hillsboro"
+   ],
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-PCC-Semiconductor-Manufacturing-Student-Technician---ICE-Program_JR0288600",
+   "source": "Workday",
+   "category": "Other",
+   "terms": [],
+   "posted": "2026-12-03",
    "pay": null,
    "regions": [
     "US"
@@ -288,6 +436,24 @@
    "pay": null,
    "regions": [
     "US"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "fc86c772d4e3",
+   "company": "Acuity",
+   "title": "Hardware Development Intern",
+   "locations": [
+    "Brossard, QC"
+   ],
+   "url": "https://careers.acuityinc.com/job/Brossard-Stagiaire-d%C3%A9veloppement-mat%C3%A9riel-(hardware",
+   "source": "Canadian Tech Internships (negarprh)",
+   "category": "Hardware",
+   "terms": [],
+   "posted": "2026-09-24",
+   "pay": null,
+   "regions": [
+    "Canada"
    ],
    "first_seen": "2027-01-02"
   },
@@ -10092,24 +10258,6 @@
    "first_seen": "2026-12-27"
   },
   {
-   "id": "8eaf647a2ad2",
-   "company": "MIT Lincoln Laboratory",
-   "title": "Cyber Security Co-op",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "url": "https://go.vansh.nyc/2be",
-   "source": "CSCareers (vanshb03)",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-12-25",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-27"
-  },
-  {
    "id": "a1e1369ccc3f",
    "company": "ITW",
    "title": "Software Development Intern- Summer 2027",
@@ -10714,26 +10862,6 @@
     "Lexington, MA"
    ],
    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors",
-   "source": "Simplify Summer 2027",
-   "category": "Data & ML",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-26",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-26"
-  },
-  {
-   "id": "27f092284230",
-   "company": "MIT Lincoln Laboratory",
-   "title": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
    "source": "Simplify Summer 2027",
    "category": "Data & ML",
    "terms": [
@@ -13667,24 +13795,6 @@
    "url": "https://go.vansh.nyc/2ab",
    "source": "CSCareers (vanshb03)",
    "category": "Hardware",
-   "terms": [],
-   "posted": "2026-12-26",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-26"
-  },
-  {
-   "id": "c90eccfce81c",
-   "company": "MIT Lincoln Laboratory",
-   "title": "Research Program Intern, AI & Machine Learning Researcher",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "url": "https://go.vansh.nyc/2ac",
-   "source": "CSCareers (vanshb03)",
-   "category": "Data & ML",
    "terms": [],
    "posted": "2026-12-26",
    "pay": null,
@@ -49494,26 +49604,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "a8ff2c589256",
-   "company": "WoodmenLife",
-   "title": "2027 Summer Software Engineer Intern",
-   "locations": [
-    "Omaha, NE"
-   ],
-   "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/candidateportal/jobs/3007",
-   "source": "SpeedyApply US",
-   "category": "Software",
-   "terms": [
-    "Summer 2027"
-   ],
-   "posted": "2026-12-04",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "bc9fa2e67ee7",
    "company": "4AG Robotics",
    "title": "Robotics Software Co-op",
@@ -73961,24 +74051,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "5684c2994c53",
-   "company": "Multiply Labs",
-   "title": "Software Intern",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "url": "https://go.vansh.nyc/hG",
-   "source": "CSCareers (vanshb03)",
-   "category": "Software",
-   "terms": [],
-   "posted": "2026-10-23",
-   "pay": null,
-   "regions": [
-    "US"
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "f099eab8d9d4",
    "company": "Microsoft",
    "title": "Software Engineer Intern, Security & Identity",
@@ -83969,24 +84041,6 @@
    "pay": null,
    "regions": [
     "US"
-   ],
-   "first_seen": "2026-11-14"
-  },
-  {
-   "id": "ea60e1604313",
-   "company": "Acuity",
-   "title": "Hardware Development Intern - Hardware",
-   "locations": [
-    "Brossard, QC, Canada"
-   ],
-   "url": "https://careers.acuityinc.com/job/Brossard-Stagiaire-d%C3%A9veloppement-mat%C3%A9riel-(hardware)-Qu%C3%A9b-J4Y-0C4/1433678100/?ats=successfactors",
-   "source": "Simplify Summer 2027",
-   "category": "Hardware",
-   "terms": [],
-   "posted": "2026-09-24",
-   "pay": null,
-   "regions": [
-    "Canada"
    ],
    "first_seen": "2026-11-14"
   },
